@@ -1,6 +1,6 @@
 {
  "name": "妞妞",
- "notice": "妞妞 · 328 个站点 · 每日更新 2026-11-28",
+ "notice": "妞妞 · 328 个站点 · 每日更新 2026-11-29",
  "logo": "https://cdn.jsdelivr.net/gh/zknjjjx/tvbox@main/assets/logo.png",
  "wallpaper": "https://cdn.jsdelivr.net/gh/zknjjjx/tvbox@main/assets/wallpaper.jpg",
  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/b8dd1a2814d9e09181f679d3ef09eb6e.jpg;md5;fa149671d3bfb3a718b98c77f47cef45",
@@ -612,7 +612,7 @@
    "api": "csp_YGP",
    "playerType": 2,
    "searchable": 0,
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_d6d5e463",
@@ -629,7 +629,7 @@
    "quickSearch": 0,
    "changeable": 0,
    "ext": "game",
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_5d815c88",
@@ -649,7 +649,7 @@
     },
     "url_key": "FeiMaoUC"
    },
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_8297dd93",
@@ -673,7 +673,7 @@
     },
     "url_key": "Duopan2"
    },
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_c8fec171",
@@ -681,7 +681,7 @@
    "type": 3,
    "api": "csp_AppRJ",
    "ext": "http://v.rbotv.cn",
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_cee01e5f",
@@ -699,7 +699,7 @@
     "version": "1.0.0.3",
     "decrypt": "0"
    },
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_72f78136",
@@ -707,7 +707,7 @@
    "type": 3,
    "api": "csp_AppQi",
    "ext": "http://103.217.190.91:5566|hagYExMdMkeWfemK",
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_9b4daa66",
@@ -725,7 +725,7 @@
     "version": "6.0.0.1",
     "decrypt": "1"
    },
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_e490c529",
@@ -743,7 +743,7 @@
     "version": "3.0.0.7",
     "decrypt": "0"
    },
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_8a3d518b",
@@ -761,14 +761,14 @@
     "version": "3.0.2.4",
     "decrypt": "1"
    },
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_c9f7730e",
    "name": "韩圈",
    "type": 3,
    "api": "csp_Hxq",
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_f99ca921",
@@ -778,7 +778,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_c796e04d",
@@ -788,7 +788,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_4020efc2",
@@ -796,7 +796,7 @@
    "type": 3,
    "api": "csp_AppGet",
    "ext": "https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt|88689667dce61725",
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_23c9f2d1",
@@ -804,7 +804,7 @@
    "type": 3,
    "api": "csp_Jpys",
    "ext": "https://y2s52n7.com",
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_15395749",
@@ -813,14 +813,14 @@
    "api": "csp_SaoHuo",
    "playerType": 2,
    "ext": "https://shdy5.us",
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_8641e3f1",
    "name": "360┃官源",
    "type": 3,
    "api": "csp_SP360",
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_9e4bed57",
@@ -836,7 +836,7 @@
     "type": "rect",
     "ratio": 1.333
    },
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_303b3ecf",
@@ -845,7 +845,7 @@
    "playerType": "2",
    "api": "csp_Dm84",
    "ext": "https://dm84.net",
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_bc19610c",
@@ -853,7 +853,7 @@
    "type": 3,
    "api": "csp_AppGet",
    "ext": "https://www.cyfz.top|e72cdfd629e8895d",
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_3e960815",
@@ -861,7 +861,7 @@
    "type": 3,
    "api": "csp_AppGet",
    "ext": "https://app.omofun1.top|66dc309cbeeca454",
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_1aefc1c4",
@@ -877,7 +877,7 @@
      }
     ]
    },
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_812b9fd8",
@@ -891,7 +891,7 @@
    "style": {
     "type": "list"
    },
-   "jar": "https://img2.gelonghui.com/library/924cd-faaf05eb-baad-4551-8abf-3375ed979e73.png;md5;924cd38add43bca064b3535b0337e421"
+   "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   },
   {
    "key": "nn_4fe0d5f0",

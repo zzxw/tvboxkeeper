@@ -99,51 +99,24 @@
    "group": "篮球",
    "channels": [
     {
-     "name": "NBA 开拓者vs勇士(中文解说)",
+     "name": "NBA 公牛vs步行者(中文解说)",
      "urls": [
-      "https://hlsz.yjjcfw.com/live/10022600074.m3u8?expire=1795849462&sign=816dffc84c2bedc3a574059d022800b5"
+      "https://hlsz.yjjcfw.com/live/00588471.m3u8?expire=1795931631&sign=260fdbd555efbdc88ce69c6dd80b1821",
+      "https://hlsz.yjjcfw.com/live/10022600299.m3u8?expire=1795931643&sign=aa49d4e2276ced44584196304ae01f77"
      ]
     },
     {
-     "name": "NBA 快船vs鹈鹕(中文解说)",
+     "name": "NBA 雄鹿vs雷霆(中文解说)",
      "urls": [
-      "https://hlsz.yjjcfw.com/live/00590195.m3u8?expire=1795849547&sign=0c7922574fc9896c10c9d523fd073ad2"
+      "https://hlsz.yjjcfw.com/live/10022600300.m3u8?expire=1795931671&sign=f85ce6f17708e65835cea918fae100c7",
+      "https://hlsz.yjjcfw.com/live/00588472.m3u8?expire=1795931680&sign=2855b190e920710f8717fc3ac42343cc"
      ]
     },
     {
-     "name": "NBA 爵士vs掘金(中文解说)",
+     "name": "NBA 火箭vs76人(中文解说)",
      "urls": [
-      "https://hlsz.yjjcfw.com/live/10022600072.m3u8?expire=1795849503&sign=fa86374b4710a738ba7028872fa8fd6b"
-     ]
-    },
-    {
-     "name": "NBA 步行者vs76人(中文解说)",
-     "urls": [
-      "https://hlsz.yjjcfw.com/live/10022600066.m3u8?expire=1795849693&sign=9228e6679bba63db5b53d69a1e7a67a5"
-     ]
-    },
-    {
-     "name": "NBA 凯尔特人vs老鹰(中文解说)",
-     "urls": [
-      "https://hlsz.yjjcfw.com/live/10022600068.m3u8?expire=1795849772&sign=867990b2c7a49f934f2a995b55b2ed43"
-     ]
-    },
-    {
-     "name": "NBA 森林狼vs灰熊(中文解说)",
-     "urls": [
-      "https://hlsz.yjjcfw.com/live/10022600069.m3u8?expire=1795849810&sign=8818dc420f85b70034ab953a3ae9a5be"
-     ]
-    },
-    {
-     "name": "NBA 太阳vs独行侠(中文解说)",
-     "urls": [
-      "https://hlsz.yjjcfw.com/live/00590192.m3u8?expire=1795849394&sign=c9c6873c4e2f814941aa52144eb6bbd2"
-     ]
-    },
-    {
-     "name": "NBA 马刺vs湖人(中文解说)",
-     "urls": [
-      "https://hlsz.yjjcfw.com/live/vl.m3u8?expire=1795849424&sign=1078736696f39f30dfe26684450c8058"
+      "https://hlsz.yjjcfw.com/live/vl.m3u8?expire=1795931712&sign=84d09952a854ccc07b32b54c4edfa8c5",
+      "https://hlsz.yjjcfw.com/live/00588473.m3u8?expire=1795931730&sign=447ad4bf5d684aef71a3fa8ecf01440f"
      ]
     }
    ]
