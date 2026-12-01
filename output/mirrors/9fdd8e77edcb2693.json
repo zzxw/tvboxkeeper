@@ -1,63 +1,7 @@
 #EXTM3U name="88看球(动态联赛分组)"
-#EXTINF:-1 tvg-id="133220_0" tvg-name="08:10 男篮世预赛 乌拉圭 vs 波多黎各 (线路C4)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/80/ChOxM1xC2UyAFIQpAAAJFbiniWQ532.png" group-title="男篮世预赛",08:10 男篮世预赛 乌拉圭 vs 波多黎各 (线路C4)
-https://stymei1.pages.dev/live/133220/0
-#EXTINF:-1 tvg-id="133220_1" tvg-name="08:10 男篮世预赛 乌拉圭 vs 波多黎各 (线路C4)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/80/ChOxM1xC2UyAFIQpAAAJFbiniWQ532.png" group-title="男篮世预赛",08:10 男篮世预赛 乌拉圭 vs 波多黎各 (线路C4)
-https://stymei1.pages.dev/live/133220/1
-#EXTINF:-1 tvg-id="133222_0" tvg-name="09:20 NFL 拉斯维加斯突袭者 vs 克利夫兰布朗 (HD | NBC)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NFL",09:20 NFL 拉斯维加斯突袭者 vs 克利夫兰布朗 (HD | NBC)
-https://stymei1.pages.dev/live/133222/0
-#EXTINF:-1 tvg-id="133222_1" tvg-name="09:20 NFL 拉斯维加斯突袭者 vs 克利夫兰布朗 (SD | NBC)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NFL",09:20 NFL 拉斯维加斯突袭者 vs 克利夫兰布朗 (SD | NBC)
-https://stymei1.pages.dev/live/133222/1
-#EXTINF:-1 tvg-id="132842_0" tvg-name="09:30 NBA 勇士 vs 快船 (腾讯超清3)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/9.png" group-title="NBA",09:30 NBA 勇士 vs 快船 (腾讯超清3)
-https://stymei1.pages.dev/live/132842/0
-#EXTINF:-1 tvg-id="132842_1" tvg-name="09:30 NBA 勇士 vs 快船 (纬来体育⑤)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/9.png" group-title="NBA",09:30 NBA 勇士 vs 快船 (纬来体育⑤)
-https://stymei1.pages.dev/live/132842/1
-#EXTINF:-1 tvg-id="132842_2" tvg-name="09:30 NBA 勇士 vs 快船 (国内线路 Q ⑥)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/9.png" group-title="NBA",09:30 NBA 勇士 vs 快船 (国内线路 Q ⑥)
-https://stymei1.pages.dev/live/132842/2
-#EXTINF:-1 tvg-id="132842_3" tvg-name="09:30 NBA 勇士 vs 快船 (国内线路 M⑦)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/9.png" group-title="NBA",09:30 NBA 勇士 vs 快船 (国内线路 M⑦)
-https://stymei1.pages.dev/live/132842/3
-#EXTINF:-1 tvg-id="132842_4" tvg-name="09:30 NBA 勇士 vs 快船 (国内线路⑧)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/9.png" group-title="NBA",09:30 NBA 勇士 vs 快船 (国内线路⑧)
-https://stymei1.pages.dev/live/132842/4
-#EXTINF:-1 tvg-id="132842_5" tvg-name="09:30 NBA 勇士 vs 快船 (国内线路⑨)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/9.png" group-title="NBA",09:30 NBA 勇士 vs 快船 (国内线路⑨)
-https://stymei1.pages.dev/live/132842/5
-#EXTINF:-1 tvg-id="132842_6" tvg-name="09:30 NBA 勇士 vs 快船 (线路Q1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/9.png" group-title="NBA",09:30 NBA 勇士 vs 快船 (线路Q1)
-https://stymei1.pages.dev/live/132842/6
-#EXTINF:-1 tvg-id="132842_7" tvg-name="09:30 NBA 勇士 vs 快船 (线路A1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/9.png" group-title="NBA",09:30 NBA 勇士 vs 快船 (线路A1)
-https://stymei1.pages.dev/live/132842/7
-#EXTINF:-1 tvg-id="132842_8" tvg-name="09:30 NBA 勇士 vs 快船 (线路A1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/9.png" group-title="NBA",09:30 NBA 勇士 vs 快船 (线路A1)
-https://stymei1.pages.dev/live/132842/8
-#EXTINF:-1 tvg-id="132842_9" tvg-name="09:30 NBA 勇士 vs 快船 (原声直播1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/9.png" group-title="NBA",09:30 NBA 勇士 vs 快船 (原声直播1)
-https://stymei1.pages.dev/live/132842/9
-#EXTINF:-1 tvg-id="132842_10" tvg-name="09:30 NBA 勇士 vs 快船 (HD | Home)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/9.png" group-title="NBA",09:30 NBA 勇士 vs 快船 (HD | Home)
-https://stymei1.pages.dev/live/132842/10
-#EXTINF:-1 tvg-id="132842_11" tvg-name="09:30 NBA 勇士 vs 快船 (SD | Home)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/9.png" group-title="NBA",09:30 NBA 勇士 vs 快船 (SD | Home)
-https://stymei1.pages.dev/live/132842/11
-#EXTINF:-1 tvg-id="132842_12" tvg-name="09:30 NBA 勇士 vs 快船 (HD | Away)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/9.png" group-title="NBA",09:30 NBA 勇士 vs 快船 (HD | Away)
-https://stymei1.pages.dev/live/132842/12
-#EXTINF:-1 tvg-id="132842_13" tvg-name="09:30 NBA 勇士 vs 快船 (SD | Away)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/9.png" group-title="NBA",09:30 NBA 勇士 vs 快船 (SD | Away)
-https://stymei1.pages.dev/live/132842/13
-#EXTINF:-1 tvg-id="132843_0" tvg-name="10:00 NBA 国王 vs 森林狼 (腾讯超清4)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/23.png" group-title="NBA",10:00 NBA 国王 vs 森林狼 (腾讯超清4)
-https://stymei1.pages.dev/live/132843/0
-#EXTINF:-1 tvg-id="132843_1" tvg-name="10:00 NBA 国王 vs 森林狼 (国内线路⑤)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/23.png" group-title="NBA",10:00 NBA 国王 vs 森林狼 (国内线路⑤)
-https://stymei1.pages.dev/live/132843/1
-#EXTINF:-1 tvg-id="132843_2" tvg-name="10:00 NBA 国王 vs 森林狼 (国内线路 M⑥)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/23.png" group-title="NBA",10:00 NBA 国王 vs 森林狼 (国内线路 M⑥)
-https://stymei1.pages.dev/live/132843/2
-#EXTINF:-1 tvg-id="132843_3" tvg-name="10:00 NBA 国王 vs 森林狼 (国内线路 Q ⑦)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/23.png" group-title="NBA",10:00 NBA 国王 vs 森林狼 (国内线路 Q ⑦)
-https://stymei1.pages.dev/live/132843/3
-#EXTINF:-1 tvg-id="132843_4" tvg-name="10:00 NBA 国王 vs 森林狼 (国内线路⑧)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/23.png" group-title="NBA",10:00 NBA 国王 vs 森林狼 (国内线路⑧)
-https://stymei1.pages.dev/live/132843/4
-#EXTINF:-1 tvg-id="132843_5" tvg-name="10:00 NBA 国王 vs 森林狼 (国内线路⑨)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/23.png" group-title="NBA",10:00 NBA 国王 vs 森林狼 (国内线路⑨)
-https://stymei1.pages.dev/live/132843/5
-#EXTINF:-1 tvg-id="132843_6" tvg-name="10:00 NBA 国王 vs 森林狼 (线路D1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/23.png" group-title="NBA",10:00 NBA 国王 vs 森林狼 (线路D1)
-https://stymei1.pages.dev/live/132843/6
-#EXTINF:-1 tvg-id="132843_7" tvg-name="10:00 NBA 国王 vs 森林狼 (线路A1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/23.png" group-title="NBA",10:00 NBA 国王 vs 森林狼 (线路A1)
-https://stymei1.pages.dev/live/132843/7
-#EXTINF:-1 tvg-id="132843_8" tvg-name="10:00 NBA 国王 vs 森林狼 (原声直播1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/23.png" group-title="NBA",10:00 NBA 国王 vs 森林狼 (原声直播1)
-https://stymei1.pages.dev/live/132843/8
-#EXTINF:-1 tvg-id="132843_9" tvg-name="10:00 NBA 国王 vs 森林狼 (HD | Home)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/23.png" group-title="NBA",10:00 NBA 国王 vs 森林狼 (HD | Home)
-https://stymei1.pages.dev/live/132843/9
-#EXTINF:-1 tvg-id="132843_10" tvg-name="10:00 NBA 国王 vs 森林狼 (SD | Home)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/23.png" group-title="NBA",10:00 NBA 国王 vs 森林狼 (SD | Home)
-https://stymei1.pages.dev/live/132843/10
-#EXTINF:-1 tvg-id="132843_11" tvg-name="10:00 NBA 国王 vs 森林狼 (HD | Away)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/23.png" group-title="NBA",10:00 NBA 国王 vs 森林狼 (HD | Away)
-https://stymei1.pages.dev/live/132843/11
-#EXTINF:-1 tvg-id="132843_12" tvg-name="10:00 NBA 国王 vs 森林狼 (SD | Away)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/23.png" group-title="NBA",10:00 NBA 国王 vs 森林狼 (SD | Away)
-https://stymei1.pages.dev/live/132843/12
+#EXTINF:-1 tvg-id="133348_0" tvg-name="18:00 亚冠精英联赛 浦项制铁 vs 上海海港 (线路D1)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/79/ChOxM1xC2MGAGj3fAABNoEm-5PE792.png" group-title="亚冠精英联赛",18:00 亚冠精英联赛 浦项制铁 vs 上海海港 (线路D1)
+https://stymei1.pages.dev/live/133348/0
+#EXTINF:-1 tvg-id="133349_0" tvg-name="18:00 亚冠精英联赛 柏太阳神 vs 河内公安 (线路D1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="亚冠精英联赛",18:00 亚冠精英联赛 柏太阳神 vs 河内公安 (线路D1)
+https://stymei1.pages.dev/live/133349/0
+#EXTINF:-1 tvg-id="133350_0" tvg-name="18:00 亚冠精英联赛 神户胜利船 vs 纽卡斯尔喷气机 (线路D1)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/79/ChOxM1xC2LmASWeoAAAS0bhE0QI644.png" group-title="亚冠精英联赛",18:00 亚冠精英联赛 神户胜利船 vs 纽卡斯尔喷气机 (线路D1)
+https://stymei1.pages.dev/live/133350/0
