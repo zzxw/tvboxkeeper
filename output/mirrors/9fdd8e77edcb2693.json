@@ -1,7 +1,65 @@
 #EXTM3U name="88看球(动态联赛分组)"
-#EXTINF:-1 tvg-id="133348_0" tvg-name="18:00 亚冠精英联赛 浦项制铁 vs 上海海港 (线路D1)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/79/ChOxM1xC2MGAGj3fAABNoEm-5PE792.png" group-title="亚冠精英联赛",18:00 亚冠精英联赛 浦项制铁 vs 上海海港 (线路D1)
-https://stymei1.pages.dev/live/133348/0
-#EXTINF:-1 tvg-id="133349_0" tvg-name="18:00 亚冠精英联赛 柏太阳神 vs 河内公安 (线路D1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="亚冠精英联赛",18:00 亚冠精英联赛 柏太阳神 vs 河内公安 (线路D1)
-https://stymei1.pages.dev/live/133349/0
-#EXTINF:-1 tvg-id="133350_0" tvg-name="18:00 亚冠精英联赛 神户胜利船 vs 纽卡斯尔喷气机 (线路D1)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/79/ChOxM1xC2LmASWeoAAAS0bhE0QI644.png" group-title="亚冠精英联赛",18:00 亚冠精英联赛 神户胜利船 vs 纽卡斯尔喷气机 (线路D1)
-https://stymei1.pages.dev/live/133350/0
+#EXTINF:-1 tvg-id="133481_0" tvg-name="23:00 埃及联赛杯 艾尔格纳 vs 恩比 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="埃及联赛杯",23:00 埃及联赛杯 艾尔格纳 vs 恩比 (线路Q1)
+https://stymei1.pages.dev/live/133481/0
+#EXTINF:-1 tvg-id="133481_1" tvg-name="23:00 埃及联赛杯 艾尔格纳 vs 恩比 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="埃及联赛杯",23:00 埃及联赛杯 艾尔格纳 vs 恩比 (线路T1)
+https://stymei1.pages.dev/live/133481/1
+#EXTINF:-1 tvg-id="133481_2" tvg-name="23:00 埃及联赛杯 艾尔格纳 vs 恩比 (线路T2)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="埃及联赛杯",23:00 埃及联赛杯 艾尔格纳 vs 恩比 (线路T2)
+https://stymei1.pages.dev/live/133481/2
+#EXTINF:-1 tvg-id="133481_3" tvg-name="23:00 埃及联赛杯 艾尔格纳 vs 恩比 (线路T3)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="埃及联赛杯",23:00 埃及联赛杯 艾尔格纳 vs 恩比 (线路T3)
+https://stymei1.pages.dev/live/133481/3
+#EXTINF:-1 tvg-id="133481_4" tvg-name="23:00 埃及联赛杯 艾尔格纳 vs 恩比 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="埃及联赛杯",23:00 埃及联赛杯 艾尔格纳 vs 恩比 (线路T1)
+https://stymei1.pages.dev/live/133481/4
+#EXTINF:-1 tvg-id="133481_5" tvg-name="23:00 埃及联赛杯 艾尔格纳 vs 恩比 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="埃及联赛杯",23:00 埃及联赛杯 艾尔格纳 vs 恩比 (线路T1)
+https://stymei1.pages.dev/live/133481/5
+#EXTINF:-1 tvg-id="133482_0" tvg-name="23:00 埃及联赛杯 克娄巴特拉陶瓷 vs 马哈拉 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="埃及联赛杯",23:00 埃及联赛杯 克娄巴特拉陶瓷 vs 马哈拉 (线路Q1)
+https://stymei1.pages.dev/live/133482/0
+#EXTINF:-1 tvg-id="133482_1" tvg-name="23:00 埃及联赛杯 克娄巴特拉陶瓷 vs 马哈拉 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="埃及联赛杯",23:00 埃及联赛杯 克娄巴特拉陶瓷 vs 马哈拉 (线路T1)
+https://stymei1.pages.dev/live/133482/1
+#EXTINF:-1 tvg-id="133482_2" tvg-name="23:00 埃及联赛杯 克娄巴特拉陶瓷 vs 马哈拉 (线路T2)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="埃及联赛杯",23:00 埃及联赛杯 克娄巴特拉陶瓷 vs 马哈拉 (线路T2)
+https://stymei1.pages.dev/live/133482/2
+#EXTINF:-1 tvg-id="133482_3" tvg-name="23:00 埃及联赛杯 克娄巴特拉陶瓷 vs 马哈拉 (线路T3)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="埃及联赛杯",23:00 埃及联赛杯 克娄巴特拉陶瓷 vs 马哈拉 (线路T3)
+https://stymei1.pages.dev/live/133482/3
+#EXTINF:-1 tvg-id="133482_4" tvg-name="23:00 埃及联赛杯 克娄巴特拉陶瓷 vs 马哈拉 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="埃及联赛杯",23:00 埃及联赛杯 克娄巴特拉陶瓷 vs 马哈拉 (线路T1)
+https://stymei1.pages.dev/live/133482/4
+#EXTINF:-1 tvg-id="133482_5" tvg-name="23:00 埃及联赛杯 克娄巴特拉陶瓷 vs 马哈拉 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="埃及联赛杯",23:00 埃及联赛杯 克娄巴特拉陶瓷 vs 马哈拉 (线路T1)
+https://stymei1.pages.dev/live/133482/5
+#EXTINF:-1 tvg-id="133483_0" tvg-name="00:00 欧洲女子篮球联赛 埃姆拉克科努特SK 女 vs USK布拉格 女 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="欧洲女子篮球联赛",00:00 欧洲女子篮球联赛 埃姆拉克科努特SK 女 vs USK布拉格 女 (线路Q1)
+https://stymei1.pages.dev/live/133483/0
+#EXTINF:-1 tvg-id="133479_0" tvg-name="01:00 德国杯 凯泽斯劳滕 vs 弗赖堡 (国内线路③)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="德国杯",01:00 德国杯 凯泽斯劳滕 vs 弗赖堡 (国内线路③)
+https://stymei1.pages.dev/live/133479/0
+#EXTINF:-1 tvg-id="133479_1" tvg-name="01:00 德国杯 凯泽斯劳滕 vs 弗赖堡 (国内线路④)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="德国杯",01:00 德国杯 凯泽斯劳滕 vs 弗赖堡 (国内线路④)
+https://stymei1.pages.dev/live/133479/1
+#EXTINF:-1 tvg-id="133479_2" tvg-name="01:00 德国杯 凯泽斯劳滕 vs 弗赖堡 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="德国杯",01:00 德国杯 凯泽斯劳滕 vs 弗赖堡 (线路T1)
+https://stymei1.pages.dev/live/133479/2
+#EXTINF:-1 tvg-id="133479_3" tvg-name="01:00 德国杯 凯泽斯劳滕 vs 弗赖堡 (线路T2)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="德国杯",01:00 德国杯 凯泽斯劳滕 vs 弗赖堡 (线路T2)
+https://stymei1.pages.dev/live/133479/3
+#EXTINF:-1 tvg-id="133479_4" tvg-name="01:00 德国杯 凯泽斯劳滕 vs 弗赖堡 (线路T3)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="德国杯",01:00 德国杯 凯泽斯劳滕 vs 弗赖堡 (线路T3)
+https://stymei1.pages.dev/live/133479/4
+#EXTINF:-1 tvg-id="133479_5" tvg-name="01:00 德国杯 凯泽斯劳滕 vs 弗赖堡 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="德国杯",01:00 德国杯 凯泽斯劳滕 vs 弗赖堡 (线路T1)
+https://stymei1.pages.dev/live/133479/5
+#EXTINF:-1 tvg-id="133479_6" tvg-name="01:00 德国杯 凯泽斯劳滕 vs 弗赖堡 (线路D1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="德国杯",01:00 德国杯 凯泽斯劳滕 vs 弗赖堡 (线路D1)
+https://stymei1.pages.dev/live/133479/6
+#EXTINF:-1 tvg-id="133479_7" tvg-name="01:00 德国杯 凯泽斯劳滕 vs 弗赖堡 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="德国杯",01:00 德国杯 凯泽斯劳滕 vs 弗赖堡 (线路T1)
+https://stymei1.pages.dev/live/133479/7
+#EXTINF:-1 tvg-id="133480_0" tvg-name="01:00 德国杯 勒沃库森 vs RB莱比锡 (国内线路③)" tvg-logo="https://mat1.gtimg.com/sports/logo/15-16ouguan/lwks.png" group-title="德国杯",01:00 德国杯 勒沃库森 vs RB莱比锡 (国内线路③)
+https://stymei1.pages.dev/live/133480/0
+#EXTINF:-1 tvg-id="133480_1" tvg-name="01:00 德国杯 勒沃库森 vs RB莱比锡 (国内线路④)" tvg-logo="https://mat1.gtimg.com/sports/logo/15-16ouguan/lwks.png" group-title="德国杯",01:00 德国杯 勒沃库森 vs RB莱比锡 (国内线路④)
+https://stymei1.pages.dev/live/133480/1
+#EXTINF:-1 tvg-id="133480_2" tvg-name="01:00 德国杯 勒沃库森 vs RB莱比锡 (线路T1)" tvg-logo="https://mat1.gtimg.com/sports/logo/15-16ouguan/lwks.png" group-title="德国杯",01:00 德国杯 勒沃库森 vs RB莱比锡 (线路T1)
+https://stymei1.pages.dev/live/133480/2
+#EXTINF:-1 tvg-id="133480_3" tvg-name="01:00 德国杯 勒沃库森 vs RB莱比锡 (线路T2)" tvg-logo="https://mat1.gtimg.com/sports/logo/15-16ouguan/lwks.png" group-title="德国杯",01:00 德国杯 勒沃库森 vs RB莱比锡 (线路T2)
+https://stymei1.pages.dev/live/133480/3
+#EXTINF:-1 tvg-id="133480_4" tvg-name="01:00 德国杯 勒沃库森 vs RB莱比锡 (线路T3)" tvg-logo="https://mat1.gtimg.com/sports/logo/15-16ouguan/lwks.png" group-title="德国杯",01:00 德国杯 勒沃库森 vs RB莱比锡 (线路T3)
+https://stymei1.pages.dev/live/133480/4
+#EXTINF:-1 tvg-id="133480_5" tvg-name="01:00 德国杯 勒沃库森 vs RB莱比锡 (线路T1)" tvg-logo="https://mat1.gtimg.com/sports/logo/15-16ouguan/lwks.png" group-title="德国杯",01:00 德国杯 勒沃库森 vs RB莱比锡 (线路T1)
+https://stymei1.pages.dev/live/133480/5
+#EXTINF:-1 tvg-id="133480_6" tvg-name="01:00 德国杯 勒沃库森 vs RB莱比锡 (线路D1)" tvg-logo="https://mat1.gtimg.com/sports/logo/15-16ouguan/lwks.png" group-title="德国杯",01:00 德国杯 勒沃库森 vs RB莱比锡 (线路D1)
+https://stymei1.pages.dev/live/133480/6
+#EXTINF:-1 tvg-id="133480_7" tvg-name="01:00 德国杯 勒沃库森 vs RB莱比锡 (线路T1)" tvg-logo="https://mat1.gtimg.com/sports/logo/15-16ouguan/lwks.png" group-title="德国杯",01:00 德国杯 勒沃库森 vs RB莱比锡 (线路T1)
+https://stymei1.pages.dev/live/133480/7
+#EXTINF:-1 tvg-id="133487_0" tvg-name="01:00 欧洲女子篮球联赛 贝尔格莱德红星 女 vs 加拉塔萨雷 女 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="欧洲女子篮球联赛",01:00 欧洲女子篮球联赛 贝尔格莱德红星 女 vs 加拉塔萨雷 女 (线路Q1)
+https://stymei1.pages.dev/live/133487/0
+#EXTINF:-1 tvg-id="133488_0" tvg-name="01:00 欧洲女子篮球联赛 基伯克蒂斯 女 vs 萨拉戈萨 女 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="欧洲女子篮球联赛",01:00 欧洲女子篮球联赛 基伯克蒂斯 女 vs 萨拉戈萨 女 (线路Q1)
+https://stymei1.pages.dev/live/133488/0
+#EXTINF:-1 tvg-id="133489_0" tvg-name="01:00 斯洛文尼亚篮球联赛 申特尤尔 vs 科瑞卡 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="斯洛文尼亚篮球联赛",01:00 斯洛文尼亚篮球联赛 申特尤尔 vs 科瑞卡 (线路Q1)
+https://stymei1.pages.dev/live/133489/0
