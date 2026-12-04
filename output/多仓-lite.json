@@ -1,44 +1,44 @@
 {
   "storeHouse": [
     {
-      "sourceName": "小盒子单仓",
-      "sourceUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/2f1a8b8cfacd4c79.json",
-      "sourceDelay": 1556
-    },
-    {
       "sourceName": "kstore合集",
       "sourceUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/3cf497015dbbcfdf.json",
-      "sourceDelay": 775
+      "sourceDelay": 621
     },
     {
-      "sourceName": "凯速单仓",
-      "sourceUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/db29232226aeaafd.json",
-      "sourceDelay": 1590
+      "sourceName": "王二小",
+      "sourceUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/d4d42756f6228813.json",
+      "sourceDelay": 519
+    },
+    {
+      "sourceName": "嗷呜",
+      "sourceUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/a47397e2e8110fbf.json",
+      "sourceDelay": 4406
+    },
+    {
+      "sourceName": "🚀5-Clun在线",
+      "sourceUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/2ed2460da5a659e8.json",
+      "sourceDelay": 990
     },
     {
       "sourceName": "gh-proxy.com",
-      "sourceUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/f1a8ef7eb0780784.json",
-      "sourceDelay": 193
+      "sourceUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/06d586b221b8e0e2.json",
+      "sourceDelay": 218
     },
     {
-      "sourceName": "💎一木线路",
-      "sourceUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/55381ce9eb3a971b.json",
-      "sourceDelay": 62
+      "sourceName": "全量聚合（已去重·按实测速度排序）",
+      "sourceUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/475841493c561ff0.json",
+      "sourceDelay": 1307
     },
     {
-      "sourceName": "🏄️业余线路",
-      "sourceUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/ef458f5ceded769d.json",
-      "sourceDelay": 60
+      "sourceName": "聚合大仓（片源最多）",
+      "sourceUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/ada4a0c4e79b9d1d.json",
+      "sourceDelay": 242
     },
     {
-      "sourceName": "🚀1-心魔在线",
-      "sourceUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/d9a4a4ac373f01e7.json",
-      "sourceDelay": 86
-    },
-    {
-      "sourceName": "仓库镜像一",
-      "sourceUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/39f0fe3df633b84d.json",
-      "sourceDelay": 153
+      "sourceName": "牛虎",
+      "sourceUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/0dbf1aca45a7892e.json",
+      "sourceDelay": 255
     }
   ]
 }
