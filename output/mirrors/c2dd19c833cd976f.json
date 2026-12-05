@@ -34,6 +34,26 @@
       "name": "jundie/top98"
     },
     {
+      "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json",
+      "name": "gao/js"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/367.json",
+      "name": "qist/367"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/cluntop/tvbox@main/box.json",
+      "name": "cluntop/box"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/cluntop/tvbox@main/fun.json",
+      "name": "cluntop/fun"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/XYQ.json",
+      "name": "qist/XYQ"
+    },
+    {
       "url": "https://ys.cxkjg.cn/api/provide/tvbox",
       "name": "cxkjg/tvbox"
     }

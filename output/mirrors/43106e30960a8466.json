@@ -1,9 +1,9 @@
 {
  "name": "妞妞",
- "notice": "妞妞 · 328 个站点 · 每日更新 2026-12-03",
+ "notice": "妞妞 · 332 个站点 · 每日更新 2026-12-05",
  "logo": "https://cdn.jsdelivr.net/gh/zknjjjx/tvbox@main/assets/logo.png",
  "wallpaper": "https://cdn.jsdelivr.net/gh/zknjjjx/tvbox@main/assets/wallpaper.jpg",
- "spider": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2",
+ "spider": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5",
  "sites": [
   {
    "key": "nn_565ddc14",
@@ -14,7 +14,7 @@
    "searchable": 0,
    "quickSearch": 0,
    "changeable": 0,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_9f52a4e3",
@@ -24,11 +24,11 @@
    "timeout": 30,
    "searchable": 1,
    "quickSearch": 1,
-   "changeable": 1,
+   "changeable": 0,
    "ext": {
     "Cloud-drive": "tvfan/Cloud-drive.txt"
    },
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_b53697e7",
@@ -38,7 +38,7 @@
    "searchable": 0,
    "quickSearch": 0,
    "changeable": 0,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_e5fcc3ea",
@@ -55,7 +55,7 @@
    "quickSearch": 0,
    "changeable": 0,
    "ext": "uqGL1fpJNAUN8ORQgIPD+b6l+CzC2t8=",
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_e659b938",
@@ -70,7 +70,7 @@
    "searchable": 0,
    "quickSearch": 0,
    "changeable": 0,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_867f1452",
@@ -85,7 +85,7 @@
     "ratio": 1.597
    },
    "ext": {},
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_d68dff45",
@@ -97,7 +97,7 @@
    "quickSearch": 1,
    "changeable": 0,
    "indexs": 0,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_9a14df06",
@@ -108,7 +108,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_f8d64384",
@@ -119,7 +119,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_ba944014",
@@ -130,7 +130,7 @@
    "quickSearch": 1,
    "changeable": 0,
    "ext": "rfOIzPkSUkANv6AT2prC8aD6+WjK3tPozSUvL572CklJZV9L6ysy+LVxZfJR1dM5o3ePLoIPjnos/W4yTqlgUtqU/aeuWHa5fKzelf2sVzGilRkvdFcCpBwt4dB24J1GEdZi4DsMHkz6Ge+zjX/4lHrfVcSOjIFNIHP1TGLmwiCpZd34DfAtn2npr5u6BiYW36CCIID+khfgtA1QQQjazWJBV3hjZT57WbmPs4WoqoDf3MGfd+4AaVzVjPnSLAOD2edXSp3gLgdURjXO5rPlrsRhysXbhlAyQA15/MbFhVwQeGBiKp/Om1PLYiw01LYiplgqx1mxcnCu3SSrfadD2cKgPdJhQi6Ns55eNIeZoiEWrnfgxcAnnhd5nWDZ67WBbRK1YBs1pV05B3ICXao4njVgOB+AbpZJjzs+4PgYLocnQhq0w5RxRFDq1REMpMgSdgE8wYzUtzPO0HcKhCUb01/DQiU9Iy/kZor8+cABH603aMYHOqNXQFJ4R4LFZ8IbYaWLmqhvUm8iQV0ZLHj4NqF+uQnjy89nsQQT2q8FzQG9bod3dmQXCuRaHYCS9ghnVTWCd8TE2CIhY02jyXbE3APr+YN9l/ey1FgdYR7G4c9ZlkHOpEtorwSksB/tkX1+AA==",
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_edbab562",
@@ -142,7 +142,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_f5d0837c",
@@ -157,7 +157,7 @@
     "Cloud-drive": "tvfan/Cloud-drive.txt",
     "siteUrl": "https://www.libvio.pw/"
    },
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_ae42e7a1",
@@ -168,7 +168,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_b4d0e6ad",
@@ -179,7 +179,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_fb06258f",
@@ -193,7 +193,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_00f9d9eb",
@@ -204,7 +204,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_b07432a1",
@@ -216,7 +216,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_05642de4",
@@ -227,7 +227,7 @@
    "quickSearch": 1,
    "changeable": 0,
    "ext": "rfOIzPkSUkANv6AT2prC8en3+Trbx4jq3i8iepe3AAlFJlcJ8nEyo7U0Zv5Ly99uvDeRbsAQwngm4DhwCew4GZ2NpO2FWja5GbiLw/2+VyOxmwVkfRMWv4r7F0yFFcgHZdBu8XhZS17qCOz4hFXmThTNJJ6r6izqIDiy35MRVt1r5SFVFYMtnUTQrp+ZBiYW36CCI5fykR7RtA1QQQjazGJoVUFvZT57WbmPsbmEq4PL3sG/d+4AaXHujcfaLgOj2edXRYrRLyZgRDXu5rPlrch5yOPchlAyQA15/MbFhVwQeGBiKp/Ol0PSYQ0L1LYiplgqx0aqcFWB3SSrfadD1ta+PdJhQi6Ns55eNKyCrQIerEX3CWe/XK76nWvQ56ODrocvbicwZNeFBEManAuunz1sNQ2DrzHETbmz4uIhIKURTSi2DzPpheVx1xMUpM0KdwYvDStMdYpN338GiDAa0ljQjoKl4a1pZL7G+94WHpgTaMYHOYBZQWdjR4LFZ8IbYaWLmbViXGQ0Q1467upx9DPMuiXhyvxJcKCd25sXD7kQb7RxdFMuy0DUzXHYRuD9",
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_975052b6",
@@ -238,7 +238,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_3b8b0179",
@@ -250,7 +250,7 @@
    "quickSearch": 1,
    "changeable": 1,
    "ext": "uqGL1bNENExT7/hGxpSE5qU=",
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_5a67b065",
@@ -264,7 +264,7 @@
    "quickSearch": 1,
    "searchable": 1,
    "changeable": 1,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_f0f9ad51",
@@ -275,7 +275,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_f1a30128",
@@ -286,7 +286,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_3e97592f",
@@ -302,7 +302,7 @@
    "quickSearch": 1,
    "searchable": 1,
    "changeable": 0,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_32f3d04b",
@@ -314,7 +314,7 @@
    "quickSearch": 1,
    "changeable": 0,
    "ext": "https://www.xb6v.com/",
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_022a866a",
@@ -325,7 +325,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_03f637d1",
@@ -338,7 +338,7 @@
    "style": {
     "type": "list"
    },
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_e33ddd9e",
@@ -351,7 +351,7 @@
    "style": {
     "type": "list"
    },
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_7da6d600",
@@ -364,7 +364,7 @@
    "style": {
     "type": "list"
    },
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_3cd85e86",
@@ -381,7 +381,7 @@
    "ext": {
     "json": "https://nos.netease.com/ysf/5af5fbe12a88b7c45aa1c21e6551826c.txt"
    },
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_5c73787f",
@@ -395,7 +395,7 @@
    "searchable": 0,
    "quickSearch": 0,
    "changeable": 0,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_d476ee36",
@@ -409,7 +409,7 @@
     "type": "rect",
     "ratio": 3.8
    },
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_cc15afb6",
@@ -426,7 +426,7 @@
    "searchable": 1,
    "quickSearch": 0,
    "changeable": 0,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_79d92c7c",
@@ -443,7 +443,7 @@
    "searchable": 1,
    "quickSearch": 0,
    "changeable": 0,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_be0a92ce",
@@ -460,7 +460,7 @@
    "style": {
     "type": "list"
    },
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_0d5b35eb",
@@ -473,7 +473,7 @@
    "ext": {
     "Cloud-drive": "tvfan/Cloud-drive.txt"
    },
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_c20d4fa1",
@@ -486,7 +486,7 @@
    "ext": {
     "Cloud-drive": "tvfan/Cloud-drive.txt"
    },
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_b867c125",
@@ -503,7 +503,7 @@
    "ext": {
     "json": "https://nos.netease.com/ysf/0075389dca9afadd4614e9713765ff17.txt"
    },
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_47637d8a",
@@ -520,7 +520,7 @@
    "ext": {
     "json": "https://nos.netease.com/ysf/6496356286589c68f52c2f99c0c674c7.txt"
    },
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_8c8aac94",
@@ -535,7 +535,7 @@
    "searchable": 0,
    "quickSearch": 0,
    "changeable": 0,
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_2e09d235",
@@ -552,7 +552,7 @@
    "ext": {
     "json": "https://nos.netease.com/ysf/89370c8ddf36b5e1beb4d71adb921bda.txt"
    },
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_c7c904b2",
@@ -569,7 +569,7 @@
    "ext": {
     "json": "https://nos.netease.com/ysf/d7a21cf34ede56f5c686ecfba5fc7e3f.txt"
    },
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_a1cee3c9",
@@ -586,7 +586,7 @@
    "ext": {
     "json": "https://nos.netease.com/ysf/8f55d520f8d70056695740ef151744a7.txt"
    },
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_84c9b8fc",
@@ -603,7 +603,7 @@
    "ext": {
     "json": "https://nos.netease.com/ysf/c66a4b5356141c49fd45ec51568017b4.txt"
    },
-   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2"
+   "jar": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5"
   },
   {
    "key": "nn_551907d5",
@@ -901,7 +901,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_f9bd4f1f",
@@ -911,7 +911,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_ac409d77",
@@ -921,7 +921,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_8cf9d887",
@@ -931,7 +931,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_37f97704",
@@ -941,7 +941,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_48b703fa",
@@ -951,7 +951,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_d951b49f",
@@ -961,7 +961,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_8e91e21e",
@@ -971,7 +971,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_bd35e231",
@@ -981,7 +981,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_8828e455",
@@ -991,7 +991,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_161eac69",
@@ -1001,7 +1001,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_5382fbcd",
@@ -1011,7 +1011,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_fa90bd93",
@@ -1021,7 +1021,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_e1f9d431",
@@ -1031,7 +1031,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_0e2d95e2",
@@ -1041,7 +1041,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_f44dd15c",
@@ -1051,7 +1051,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_0c0044f7",
@@ -1061,7 +1061,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_edad5857",
@@ -1071,7 +1071,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_4195ba54",
@@ -1081,7 +1081,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_d77add2a",
@@ -1091,7 +1091,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_e3f3292e",
@@ -1101,7 +1101,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_4cbf8276",
@@ -1115,7 +1115,7 @@
     "proxyImg": false
    },
    "timeout": 120,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_1d866263",
@@ -1129,7 +1129,7 @@
     "proxyImg": false
    },
    "timeout": 120,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_fd1ccaf1",
@@ -1143,7 +1143,7 @@
     "proxyImg": false
    },
    "timeout": 120,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_023ce2ff",
@@ -1157,7 +1157,7 @@
     "proxyImg": false
    },
    "timeout": 120,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_768cf960",
@@ -1171,7 +1171,7 @@
     "proxyImg": false
    },
    "timeout": 120,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_7501c872",
@@ -1185,7 +1185,7 @@
     "proxyImg": false
    },
    "timeout": 120,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_e0e071e7",
@@ -1195,7 +1195,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_30289142",
@@ -1205,7 +1205,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_8f0a1a41",
@@ -1215,7 +1215,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_41da65b1",
@@ -1225,7 +1225,7 @@
    "api": "csp_ManJuAiHongGuoGuard",
    "searchable": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_0b41c17f",
@@ -1235,7 +1235,7 @@
    "api": "csp_ManJuAiHuoLongGuard",
    "searchable": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_0f4147cb",
@@ -1245,7 +1245,7 @@
    "api": "csp_DuanJuAiHaoKanGuard",
    "searchable": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_0fc0e345",
@@ -1254,7 +1254,7 @@
    "api": "csp_AnimeAiGongHeGuoGuard",
    "searchable": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_d9b88c15",
@@ -1263,7 +1263,7 @@
    "api": "csp_AnimeXiFanGuard",
    "searchable": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_f6e90f8a",
@@ -1272,7 +1272,7 @@
    "api": "csp_AnimeCiYuanChengGuard",
    "searchable": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_31ab5a59",
@@ -1281,7 +1281,7 @@
    "api": "csp_AnimeAiMoDuGuard",
    "searchable": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_84bdb4d5",
@@ -1290,7 +1290,7 @@
    "api": "csp_BookHongGuoGuard",
    "searchable": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_991cae00",
@@ -1299,7 +1299,7 @@
    "api": "csp_BookHeMaGuard",
    "searchable": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_b9b3a796",
@@ -1309,7 +1309,7 @@
    "searchable": 1,
    "changeable": 0,
    "timeout": 120,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_70c4b84d",
@@ -1318,7 +1318,7 @@
    "api": "csp_BookAi23TingShuGuard",
    "searchable": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_40cd12d9",
@@ -1331,7 +1331,7 @@
     "type": "rect",
     "ratio": 2
    },
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_ec4e6b8a",
@@ -1344,7 +1344,7 @@
     "type": "rect",
     "ratio": 2
    },
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_3f011da5",
@@ -1357,7 +1357,7 @@
     "type": "rect",
     "ratio": 2
    },
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_1a9edf5a",
@@ -1370,7 +1370,7 @@
     "type": "rect",
     "ratio": 2
    },
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_377a2490",
@@ -1383,7 +1383,7 @@
     "type": "rect",
     "ratio": 2
    },
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_f0460fdd",
@@ -1392,7 +1392,7 @@
    "api": "csp_MusicAiQingTingGuard",
    "searchable": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_bb44d8bc",
@@ -1401,7 +1401,7 @@
    "api": "csp_MusicAiIKtvGuard",
    "searchable": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_88a3fc61",
@@ -1410,7 +1410,7 @@
    "api": "csp_MusicAiKuWoaGuard",
    "searchable": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_e321c032",
@@ -1419,7 +1419,7 @@
    "api": "csp_MusicAiKuWoGuard",
    "searchable": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_7f665221",
@@ -1428,7 +1428,7 @@
    "api": "csp_MusicAiLunHuiGuard",
    "searchable": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_2cd2f691",
@@ -1440,7 +1440,7 @@
    "style": {
     "type": "list"
    },
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_09ac2c16",
@@ -1452,7 +1452,7 @@
    "style": {
     "type": "list"
    },
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_823f6767",
@@ -1464,7 +1464,7 @@
    "style": {
     "type": "list"
    },
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_a5217e1a",
@@ -1476,7 +1476,7 @@
    "style": {
     "type": "list"
    },
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_e774a169",
@@ -1486,7 +1486,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_f93a50f4",
@@ -1499,7 +1499,7 @@
    "ext": {
     "embynumber": 0
    },
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_9d7a5603",
@@ -1508,7 +1508,7 @@
    "api": "csp_AListGuard",
    "searchable": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_24d0b997",
@@ -1517,7 +1517,7 @@
    "api": "csp_WebDAVGuard",
    "searchable": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_92f65702",
@@ -1529,7 +1529,7 @@
    "style": {
     "type": "list"
    },
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_1dd91390",
@@ -1538,7 +1538,7 @@
    "api": "csp_SoKaKaGuard",
    "searchable": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_ef756b82",
@@ -1547,7 +1547,7 @@
    "api": "csp_SoAiQuanPanGuard",
    "searchable": 1,
    "changeable": 0,
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg;md5;8a3dc5169479659aff3d1ed391fff549"
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a"
   },
   {
    "key": "nn_3714bf23",
@@ -2480,19 +2480,6 @@
    "jar": "https://jihulab.com/yoursmile66/TVBox/-/raw/main/Yoursmile.jar;md5;2fe20a9210f68dec7863a0b31a2b85d4"
   },
   {
-   "key": "nn_f90760d2",
-   "name": "爱看机器人",
-   "type": 3,
-   "api": "csp_Ikanbot",
-   "searchable": 1,
-   "changeable": 1,
-   "ext": {
-    "siteUrl": "https://www2.aikanbot.com/",
-    "commonConfig": "https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
-   },
-   "jar": "https://jihulab.com/yoursmile66/TVBox/-/raw/main/Yoursmile.jar;md5;2fe20a9210f68dec7863a0b31a2b85d4"
-  },
-  {
    "key": "nn_ebecf635",
    "name": "农民",
    "type": 3,
@@ -2572,6 +2559,27 @@
    "jar": "https://jihulab.com/yoursmile66/TVBox/-/raw/main/Yoursmile.jar;md5;2fe20a9210f68dec7863a0b31a2b85d4"
   },
   {
+   "name": "雪梨",
+   "key": "nn_5c6df6ca",
+   "type": 3,
+   "api": "csp_AppPtbAmns",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "ext": "Xpguo",
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
+  },
+  {
+   "name": "梦栖",
+   "key": "nn_1a1a6521",
+   "type": 3,
+   "api": "csp_AppMqAmns",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
+  },
+  {
    "name": "蒙太奇",
    "key": "nn_5a937ded",
    "type": 3,
@@ -2580,7 +2588,40 @@
    "quickSearch": 1,
    "changeable": 1,
    "ext": "AppV7Mtq",
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
+  },
+  {
+   "name": "浮舟",
+   "key": "nn_f3bd5581",
+   "type": 3,
+   "api": "csp_AppV7Amns",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "ext": "AppV7Fz",
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
+  },
+  {
+   "name": "柠檬",
+   "key": "nn_2c378a30",
+   "type": 3,
+   "api": "csp_AppV7Amns",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "ext": "AppV7Xnm",
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
+  },
+  {
+   "name": "衔石",
+   "key": "nn_1b0f1972",
+   "type": 3,
+   "api": "csp_AppV7Amns",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "ext": "AppV7Xsz",
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "小黄人",
@@ -2591,7 +2632,7 @@
    "quickSearch": 1,
    "changeable": 1,
    "ext": "AppV7Xhr",
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "咸鱼",
@@ -2602,7 +2643,7 @@
    "quickSearch": 1,
    "changeable": 1,
    "ext": "AppV7Xy",
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "零零七",
@@ -2613,21 +2654,10 @@
    "quickSearch": 1,
    "changeable": 1,
    "ext": "AppV7Llq",
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
-   "name": "特狗",
-   "key": "nn_e91d23c1",
-   "type": 3,
-   "api": "csp_AppV6Amns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "ext": "AppV6Tg",
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
-  },
-  {
-   "name": "秋天",
+   "name": "冬天",
    "key": "nn_4511674a",
    "type": 3,
    "api": "csp_NewGrV2Amns",
@@ -2635,7 +2665,7 @@
    "quickSearch": 1,
    "changeable": 1,
    "ext": "NewGrV2",
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "杜北",
@@ -2646,7 +2676,17 @@
    "quickSearch": 1,
    "changeable": 1,
    "ext": "Dubk",
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
+  },
+  {
+   "name": "爱看机器人",
+   "key": "nn_d6db6971",
+   "type": 3,
+   "api": "csp_AiBotAmns",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "嗷嗚动漫",
@@ -2656,7 +2696,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "新帆动漫",
@@ -2666,7 +2706,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "牛来动漫",
@@ -2676,7 +2716,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "贝斯动漫",
@@ -2686,7 +2726,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "冬瓜动漫",
@@ -2696,7 +2736,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "魔都动漫",
@@ -2706,7 +2746,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "经典推荐",
@@ -2717,7 +2757,7 @@
    "quickSearch": 0,
    "changeable": 0,
    "ext": "Xxxg",
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "下饭推荐",
@@ -2727,7 +2767,7 @@
    "searchable": 0,
    "quickSearch": 0,
    "changeable": 0,
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "短剧推荐",
@@ -2739,7 +2779,7 @@
    "changeable": 0,
    "genre": "shortdrama",
    "ext": "Hgdh",
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "豪堪短剧",
@@ -2750,7 +2790,7 @@
    "quickSearch": 1,
    "changeable": 1,
    "genre": "shortdrama",
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "盒马短剧",
@@ -2761,7 +2801,7 @@
    "quickSearch": 1,
    "changeable": 1,
    "genre": "shortdrama",
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "拜拜短剧",
@@ -2772,7 +2812,7 @@
    "quickSearch": 1,
    "changeable": 1,
    "genre": "shortdrama",
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "围观短剧",
@@ -2783,7 +2823,7 @@
    "quickSearch": 1,
    "changeable": 1,
    "genre": "shortdrama",
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "喵喵短剧",
@@ -2794,7 +2834,7 @@
    "quickSearch": 1,
    "changeable": 1,
    "genre": "shortdrama",
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "星星短剧",
@@ -2805,7 +2845,7 @@
    "quickSearch": 1,
    "changeable": 1,
    "genre": "shortdrama",
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "瓜子体育",
@@ -2816,7 +2856,7 @@
    "quickSearch": 0,
    "changeable": 1,
    "ext": "GuaziLive",
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "飞球体育",
@@ -2826,7 +2866,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "88体育",
@@ -2837,7 +2877,7 @@
    "quickSearch": 1,
    "changeable": 1,
    "ext": "BbkqLive",
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "咖啡体育",
@@ -2847,7 +2887,7 @@
    "searchable": 0,
    "quickSearch": 0,
    "changeable": 1,
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "富强听书",
@@ -2857,7 +2897,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "文明听书",
@@ -2867,7 +2907,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "嗷嗚听书",
@@ -2877,7 +2917,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "酷我音乐",
@@ -2888,7 +2928,7 @@
    "quickSearch": 1,
    "changeable": 0,
    "genre": "music",
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "橙子音乐",
@@ -2898,7 +2938,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "蜻蜓电台",
@@ -2909,7 +2949,7 @@
    "quickSearch": 1,
    "changeable": 0,
    "genre": "music",
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "name": "壁纸商店",
@@ -2919,7 +2959,7 @@
    "searchable": 0,
    "quickSearch": 0,
    "changeable": 0,
-   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+   "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
   },
   {
    "key": "nn_351bb1de",
