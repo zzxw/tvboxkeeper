@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-05 03:20:17",
-  "total": 726,
+  "generated_at": "2026-12-06 02:54:13",
+  "total": 732,
   "status": {
-    "active": 148,
-    "dead": 388,
-    "flaky": 4,
+    "active": 153,
+    "dead": 390,
+    "flaky": 5,
     "invalid": 54,
-    "slow": 128
+    "slow": 125
   },
-  "banned": 4,
-  "publishable": 82,
-  "live": 178,
+  "banned": 5,
+  "publishable": 83,
+  "live": 179,
   "min_health": 60,
-  "added": 3,
-  "removed": 2,
-  "https_ratio": 0.8792
+  "added": 4,
+  "removed": 3,
+  "https_ratio": 0.8808
 }

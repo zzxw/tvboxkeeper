@@ -1,0 +1,105 @@
+{
+  "urls": [
+    {
+      "name": "[video] 香雅情",
+      "url": "https://120733.xyz/tvbox/video/香雅情_f0fc7d.js"
+    },
+    {
+      "name": "[multi_repo] 小盒子",
+      "url": "https://120733.xyz/tvbox/multi_repo/小盒子_2241b5.json"
+    },
+    {
+      "name": "[multi_repo] Noimank多仓",
+      "url": "https://120733.xyz/tvbox/multi_repo/Noimank多仓_df011d.js"
+    },
+    {
+      "name": "[live] 范明明",
+      "url": "https://120733.xyz/tvbox/live/范明明_4b7b61.m3u"
+    },
+    {
+      "name": "[video] 王二小",
+      "url": "https://120733.xyz/tvbox/video/王二小_fa45fd.js"
+    },
+    {
+      "name": "[live] B站直播",
+      "url": "https://120733.xyz/tvbox/live/B站直播_6fc005.m3u"
+    },
+    {
+      "name": "[multi_repo] 匿名多仓",
+      "url": "https://120733.xyz/tvbox/multi_repo/匿名多仓_840bb6.js"
+    },
+    {
+      "name": "[live] 斗鱼一起看",
+      "url": "https://120733.xyz/tvbox/live/斗鱼一起看_56b6a9.m3u"
+    },
+    {
+      "name": "[anime] komiic",
+      "url": "https://120733.xyz/tvbox/anime/komiic_40686f.json"
+    },
+    {
+      "name": "[book] 番茄小说",
+      "url": "https://120733.xyz/tvbox/book/番茄小说_dbfe68.js"
+    },
+    {
+      "name": "[book] 69书源-起点",
+      "url": "https://120733.xyz/tvbox/book/69书源-起点_8ccbaf.js"
+    },
+    {
+      "name": "[book] 漫画党福音83个",
+      "url": "https://120733.xyz/tvbox/book/漫画党福音83个_fc1182.js"
+    },
+    {
+      "name": "[book] 三五中文网",
+      "url": "https://120733.xyz/tvbox/book/三五中文网_7b7096.js"
+    },
+    {
+      "name": "[anime] 包子漫画",
+      "url": "https://120733.xyz/tvbox/anime/包子漫画_4e874c.json"
+    },
+    {
+      "name": "[book] 997个高质书源",
+      "url": "https://120733.xyz/tvbox/book/997个高质书源_dac320.js"
+    },
+    {
+      "name": "[book] 有声听书49个",
+      "url": "https://120733.xyz/tvbox/book/有声听书49个_0a6315.js"
+    },
+    {
+      "name": "[book] 2159个综合书源",
+      "url": "https://120733.xyz/tvbox/book/2159个综合书源_c72c1a.js"
+    },
+    {
+      "name": "[multi_repo] 游魂",
+      "url": "https://120733.xyz/tvbox/multi_repo/游魂_5fce68.json"
+    },
+    {
+      "name": "[cat_source] 牛二猫源",
+      "url": "https://120733.xyz/tvbox/cat_source/牛二猫源_d341f7.js"
+    },
+    {
+      "name": "[cat_source] 雪乃猫源",
+      "url": "https://120733.xyz/tvbox/cat_source/雪乃猫源_18731e.js"
+    },
+    {
+      "name": "[live] 虎牙一起看",
+      "url": "https://120733.xyz/tvbox/live/虎牙一起看_2c7bba.m3u"
+    },
+    {
+      "name": "[anime] 非常爱漫",
+      "url": "https://120733.xyz/tvbox/anime/非常爱漫_210498.json"
+    },
+    {
+      "name": "[cat_source] Peekpili",
+      "url": "https://120733.xyz/tvbox/cat_source/Peekpili_debb85.json"
+    },
+    {
+      "name": "[live] 裤佬IPTV",
+      "url": "https://120733.xyz/tvbox/live/裤佬IPTV_4faae3.m3u"
+    },
+    {
+      "name": "[live] IPTV直播",
+      "url": "https://120733.xyz/tvbox/live/IPTV直播_abc5ea.txt"
+    }
+  ],
+  "name": "私人聚合多仓"
+}

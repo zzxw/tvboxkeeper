@@ -1,63 +1,227 @@
 #EXTM3U name="88看球(动态联赛分组)"
-#EXTINF:-1 tvg-id="133663_0" tvg-name="09:00 阿根廷全国篮球联赛 奥林匹克 vs 圣罗伦素 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="阿根廷全国篮球联赛",09:00 阿根廷全国篮球联赛 奥林匹克 vs 圣罗伦素 (线路Q1)
-https://stymei1.pages.dev/live/133663/0
-#EXTINF:-1 tvg-id="133666_0" tvg-name="09:00 NCAA 北爱荷华大学 vs 瓦尔特堡大学 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 北爱荷华大学 vs 瓦尔特堡大学 (线路Q1)
-https://stymei1.pages.dev/live/133666/0
-#EXTINF:-1 tvg-id="133667_0" tvg-name="09:00 NCAA 莱斯大学 vs 萨姆休斯顿州立大学 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 莱斯大学 vs 萨姆休斯顿州立大学 (线路Q1)
-https://stymei1.pages.dev/live/133667/0
-#EXTINF:-1 tvg-id="133667_1" tvg-name="09:00 NCAA 莱斯大学 vs 萨姆休斯顿州立大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 莱斯大学 vs 萨姆休斯顿州立大学 (线路T1)
-https://stymei1.pages.dev/live/133667/1
-#EXTINF:-1 tvg-id="133667_2" tvg-name="09:00 NCAA 莱斯大学 vs 萨姆休斯顿州立大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 莱斯大学 vs 萨姆休斯顿州立大学 (线路T1)
-https://stymei1.pages.dev/live/133667/2
-#EXTINF:-1 tvg-id="133667_3" tvg-name="09:00 NCAA 莱斯大学 vs 萨姆休斯顿州立大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 莱斯大学 vs 萨姆休斯顿州立大学 (线路T1)
-https://stymei1.pages.dev/live/133667/3
-#EXTINF:-1 tvg-id="133670_0" tvg-name="09:00 NCAA 北得州大学 vs 布拉德利大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 北得州大学 vs 布拉德利大学 (线路T1)
-https://stymei1.pages.dev/live/133670/0
-#EXTINF:-1 tvg-id="133670_1" tvg-name="09:00 NCAA 北得州大学 vs 布拉德利大学 (线路T2)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 北得州大学 vs 布拉德利大学 (线路T2)
-https://stymei1.pages.dev/live/133670/1
-#EXTINF:-1 tvg-id="133670_2" tvg-name="09:00 NCAA 北得州大学 vs 布拉德利大学 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 北得州大学 vs 布拉德利大学 (线路Q1)
-https://stymei1.pages.dev/live/133670/2
-#EXTINF:-1 tvg-id="133670_3" tvg-name="09:00 NCAA 北得州大学 vs 布拉德利大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 北得州大学 vs 布拉德利大学 (线路T1)
-https://stymei1.pages.dev/live/133670/3
-#EXTINF:-1 tvg-id="133670_4" tvg-name="09:00 NCAA 北得州大学 vs 布拉德利大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 北得州大学 vs 布拉德利大学 (线路T1)
-https://stymei1.pages.dev/live/133670/4
-#EXTINF:-1 tvg-id="133668_0" tvg-name="09:30 NCAA 诺佛克州立大学 vs 佛罗里达农工大学 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:30 NCAA 诺佛克州立大学 vs 佛罗里达农工大学 (线路Q1)
-https://stymei1.pages.dev/live/133668/0
-#EXTINF:-1 tvg-id="133283_0" tvg-name="10:30 NBA 独行侠 vs 马刺 (纬来体育⑤)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/6.png" group-title="NBA",10:30 NBA 独行侠 vs 马刺 (纬来体育⑤)
-https://stymei1.pages.dev/live/133283/0
-#EXTINF:-1 tvg-id="133283_1" tvg-name="10:30 NBA 独行侠 vs 马刺 (国内线路 Q ⑥)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/6.png" group-title="NBA",10:30 NBA 独行侠 vs 马刺 (国内线路 Q ⑥)
-https://stymei1.pages.dev/live/133283/1
-#EXTINF:-1 tvg-id="133283_2" tvg-name="10:30 NBA 独行侠 vs 马刺 (国内线路 M⑦)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/6.png" group-title="NBA",10:30 NBA 独行侠 vs 马刺 (国内线路 M⑦)
-https://stymei1.pages.dev/live/133283/2
-#EXTINF:-1 tvg-id="133283_3" tvg-name="10:30 NBA 独行侠 vs 马刺 (国内线路⑧)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/6.png" group-title="NBA",10:30 NBA 独行侠 vs 马刺 (国内线路⑧)
-https://stymei1.pages.dev/live/133283/3
-#EXTINF:-1 tvg-id="133283_4" tvg-name="10:30 NBA 独行侠 vs 马刺 (国内线路⑨)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/6.png" group-title="NBA",10:30 NBA 独行侠 vs 马刺 (国内线路⑨)
-https://stymei1.pages.dev/live/133283/4
-#EXTINF:-1 tvg-id="133283_5" tvg-name="10:30 NBA 独行侠 vs 马刺 (线路T5)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/6.png" group-title="NBA",10:30 NBA 独行侠 vs 马刺 (线路T5)
-https://stymei1.pages.dev/live/133283/5
-#EXTINF:-1 tvg-id="133283_6" tvg-name="10:30 NBA 独行侠 vs 马刺 (线路T6)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/6.png" group-title="NBA",10:30 NBA 独行侠 vs 马刺 (线路T6)
-https://stymei1.pages.dev/live/133283/6
-#EXTINF:-1 tvg-id="133283_7" tvg-name="10:30 NBA 独行侠 vs 马刺 (线路T7)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/6.png" group-title="NBA",10:30 NBA 独行侠 vs 马刺 (线路T7)
-https://stymei1.pages.dev/live/133283/7
-#EXTINF:-1 tvg-id="133283_8" tvg-name="10:30 NBA 独行侠 vs 马刺 (线路T8)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/6.png" group-title="NBA",10:30 NBA 独行侠 vs 马刺 (线路T8)
-https://stymei1.pages.dev/live/133283/8
-#EXTINF:-1 tvg-id="133283_9" tvg-name="10:30 NBA 独行侠 vs 马刺 (线路D1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/6.png" group-title="NBA",10:30 NBA 独行侠 vs 马刺 (线路D1)
-https://stymei1.pages.dev/live/133283/9
-#EXTINF:-1 tvg-id="133283_10" tvg-name="10:30 NBA 独行侠 vs 马刺 (腾讯超清2)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/6.png" group-title="NBA",10:30 NBA 独行侠 vs 马刺 (腾讯超清2)
-https://stymei1.pages.dev/live/133283/10
-#EXTINF:-1 tvg-id="133283_11" tvg-name="10:30 NBA 独行侠 vs 马刺 (原声直播1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/6.png" group-title="NBA",10:30 NBA 独行侠 vs 马刺 (原声直播1)
-https://stymei1.pages.dev/live/133283/11
-#EXTINF:-1 tvg-id="133283_12" tvg-name="10:30 NBA 独行侠 vs 马刺 (线路T1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/6.png" group-title="NBA",10:30 NBA 独行侠 vs 马刺 (线路T1)
-https://stymei1.pages.dev/live/133283/12
-#EXTINF:-1 tvg-id="133283_13" tvg-name="10:30 NBA 独行侠 vs 马刺 (线路T2)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/6.png" group-title="NBA",10:30 NBA 独行侠 vs 马刺 (线路T2)
-https://stymei1.pages.dev/live/133283/13
-#EXTINF:-1 tvg-id="133283_14" tvg-name="10:30 NBA 独行侠 vs 马刺 (线路T3)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/6.png" group-title="NBA",10:30 NBA 独行侠 vs 马刺 (线路T3)
-https://stymei1.pages.dev/live/133283/14
-#EXTINF:-1 tvg-id="133283_15" tvg-name="10:30 NBA 独行侠 vs 马刺 (线路T4)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/6.png" group-title="NBA",10:30 NBA 独行侠 vs 马刺 (线路T4)
-https://stymei1.pages.dev/live/133283/15
-#EXTINF:-1 tvg-id="133283_16" tvg-name="10:30 NBA 独行侠 vs 马刺 (线路A1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/6.png" group-title="NBA",10:30 NBA 独行侠 vs 马刺 (线路A1)
-https://stymei1.pages.dev/live/133283/16
-#EXTINF:-1 tvg-id="133283_17" tvg-name="10:30 NBA 独行侠 vs 马刺 (线路T1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/6.png" group-title="NBA",10:30 NBA 独行侠 vs 马刺 (线路T1)
-https://stymei1.pages.dev/live/133283/17
-#EXTINF:-1 tvg-id="133283_18" tvg-name="10:30 NBA 独行侠 vs 马刺 (线路T1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/1602/6.png" group-title="NBA",10:30 NBA 独行侠 vs 马刺 (线路T1)
-https://stymei1.pages.dev/live/133283/18
+#EXTINF:-1 tvg-id="133758_0" tvg-name="08:00 NCAA 波士顿学院 vs 马萨诸塞罗威尔分校 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 波士顿学院 vs 马萨诸塞罗威尔分校 (线路T1)
+https://stymei1.pages.dev/live/133758/0
+#EXTINF:-1 tvg-id="133758_1" tvg-name="08:00 NCAA 波士顿学院 vs 马萨诸塞罗威尔分校 (线路T2)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 波士顿学院 vs 马萨诸塞罗威尔分校 (线路T2)
+https://stymei1.pages.dev/live/133758/1
+#EXTINF:-1 tvg-id="133758_2" tvg-name="08:00 NCAA 波士顿学院 vs 马萨诸塞罗威尔分校 (线路T3)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 波士顿学院 vs 马萨诸塞罗威尔分校 (线路T3)
+https://stymei1.pages.dev/live/133758/2
+#EXTINF:-1 tvg-id="133758_3" tvg-name="08:00 NCAA 波士顿学院 vs 马萨诸塞罗威尔分校 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 波士顿学院 vs 马萨诸塞罗威尔分校 (线路Q1)
+https://stymei1.pages.dev/live/133758/3
+#EXTINF:-1 tvg-id="133758_4" tvg-name="08:00 NCAA 波士顿学院 vs 马萨诸塞罗威尔分校 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 波士顿学院 vs 马萨诸塞罗威尔分校 (线路T1)
+https://stymei1.pages.dev/live/133758/4
+#EXTINF:-1 tvg-id="133758_5" tvg-name="08:00 NCAA 波士顿学院 vs 马萨诸塞罗威尔分校 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 波士顿学院 vs 马萨诸塞罗威尔分校 (线路T1)
+https://stymei1.pages.dev/live/133758/5
+#EXTINF:-1 tvg-id="133758_6" tvg-name="08:00 NCAA 波士顿学院 vs 马萨诸塞罗威尔分校 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 波士顿学院 vs 马萨诸塞罗威尔分校 (线路T1)
+https://stymei1.pages.dev/live/133758/6
+#EXTINF:-1 tvg-id="133758_7" tvg-name="08:00 NCAA 波士顿学院 vs 马萨诸塞罗威尔分校 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 波士顿学院 vs 马萨诸塞罗威尔分校 (线路T1)
+https://stymei1.pages.dev/live/133758/7
+#EXTINF:-1 tvg-id="133758_8" tvg-name="08:00 NCAA 波士顿学院 vs 马萨诸塞罗威尔分校 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 波士顿学院 vs 马萨诸塞罗威尔分校 (线路T1)
+https://stymei1.pages.dev/live/133758/8
+#EXTINF:-1 tvg-id="133764_0" tvg-name="08:00 NCAA 加州州立富勒顿分校 vs 加州州立大学长滩分校 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 加州州立富勒顿分校 vs 加州州立大学长滩分校 (线路Q1)
+https://stymei1.pages.dev/live/133764/0
+#EXTINF:-1 tvg-id="133764_1" tvg-name="08:00 NCAA 加州州立富勒顿分校 vs 加州州立大学长滩分校 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 加州州立富勒顿分校 vs 加州州立大学长滩分校 (线路T1)
+https://stymei1.pages.dev/live/133764/1
+#EXTINF:-1 tvg-id="133764_2" tvg-name="08:00 NCAA 加州州立富勒顿分校 vs 加州州立大学长滩分校 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 加州州立富勒顿分校 vs 加州州立大学长滩分校 (线路T1)
+https://stymei1.pages.dev/live/133764/2
+#EXTINF:-1 tvg-id="133764_3" tvg-name="08:00 NCAA 加州州立富勒顿分校 vs 加州州立大学长滩分校 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 加州州立富勒顿分校 vs 加州州立大学长滩分校 (线路T1)
+https://stymei1.pages.dev/live/133764/3
+#EXTINF:-1 tvg-id="133765_0" tvg-name="08:00 NCAA 卫奇塔州立 vs 博伊西州立大学 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 卫奇塔州立 vs 博伊西州立大学 (线路Q1)
+https://stymei1.pages.dev/live/133765/0
+#EXTINF:-1 tvg-id="133765_1" tvg-name="08:00 NCAA 卫奇塔州立 vs 博伊西州立大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 卫奇塔州立 vs 博伊西州立大学 (线路T1)
+https://stymei1.pages.dev/live/133765/1
+#EXTINF:-1 tvg-id="133765_2" tvg-name="08:00 NCAA 卫奇塔州立 vs 博伊西州立大学 (线路T2)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 卫奇塔州立 vs 博伊西州立大学 (线路T2)
+https://stymei1.pages.dev/live/133765/2
+#EXTINF:-1 tvg-id="133765_3" tvg-name="08:00 NCAA 卫奇塔州立 vs 博伊西州立大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 卫奇塔州立 vs 博伊西州立大学 (线路T1)
+https://stymei1.pages.dev/live/133765/3
+#EXTINF:-1 tvg-id="133765_4" tvg-name="08:00 NCAA 卫奇塔州立 vs 博伊西州立大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 卫奇塔州立 vs 博伊西州立大学 (线路T1)
+https://stymei1.pages.dev/live/133765/4
+#EXTINF:-1 tvg-id="133766_0" tvg-name="08:00 NCAA 阿比利基督大学 vs 南达科他州立大学 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 阿比利基督大学 vs 南达科他州立大学 (线路Q1)
+https://stymei1.pages.dev/live/133766/0
+#EXTINF:-1 tvg-id="133766_1" tvg-name="08:00 NCAA 阿比利基督大学 vs 南达科他州立大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 阿比利基督大学 vs 南达科他州立大学 (线路T1)
+https://stymei1.pages.dev/live/133766/1
+#EXTINF:-1 tvg-id="133766_2" tvg-name="08:00 NCAA 阿比利基督大学 vs 南达科他州立大学 (线路T2)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 阿比利基督大学 vs 南达科他州立大学 (线路T2)
+https://stymei1.pages.dev/live/133766/2
+#EXTINF:-1 tvg-id="133766_3" tvg-name="08:00 NCAA 阿比利基督大学 vs 南达科他州立大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 阿比利基督大学 vs 南达科他州立大学 (线路T1)
+https://stymei1.pages.dev/live/133766/3
+#EXTINF:-1 tvg-id="133766_4" tvg-name="08:00 NCAA 阿比利基督大学 vs 南达科他州立大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 阿比利基督大学 vs 南达科他州立大学 (线路T1)
+https://stymei1.pages.dev/live/133766/4
+#EXTINF:-1 tvg-id="133767_0" tvg-name="08:00 NCAA 旧金山大学 vs 南达科他大学 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 旧金山大学 vs 南达科他大学 (线路Q1)
+https://stymei1.pages.dev/live/133767/0
+#EXTINF:-1 tvg-id="133767_1" tvg-name="08:00 NCAA 旧金山大学 vs 南达科他大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 旧金山大学 vs 南达科他大学 (线路T1)
+https://stymei1.pages.dev/live/133767/1
+#EXTINF:-1 tvg-id="133767_2" tvg-name="08:00 NCAA 旧金山大学 vs 南达科他大学 (线路T2)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 旧金山大学 vs 南达科他大学 (线路T2)
+https://stymei1.pages.dev/live/133767/2
+#EXTINF:-1 tvg-id="133767_3" tvg-name="08:00 NCAA 旧金山大学 vs 南达科他大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 旧金山大学 vs 南达科他大学 (线路T1)
+https://stymei1.pages.dev/live/133767/3
+#EXTINF:-1 tvg-id="133767_4" tvg-name="08:00 NCAA 旧金山大学 vs 南达科他大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",08:00 NCAA 旧金山大学 vs 南达科他大学 (线路T1)
+https://stymei1.pages.dev/live/133767/4
+#EXTINF:-1 tvg-id="133284_0" tvg-name="08:30 NBA 活塞 vs 凯尔特人 (国内线路⑥)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/8.png" group-title="NBA",08:30 NBA 活塞 vs 凯尔特人 (国内线路⑥)
+https://stymei1.pages.dev/live/133284/0
+#EXTINF:-1 tvg-id="133284_1" tvg-name="08:30 NBA 活塞 vs 凯尔特人 (国内线路 M⑦)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/8.png" group-title="NBA",08:30 NBA 活塞 vs 凯尔特人 (国内线路 M⑦)
+https://stymei1.pages.dev/live/133284/1
+#EXTINF:-1 tvg-id="133284_2" tvg-name="08:30 NBA 活塞 vs 凯尔特人 (国内线路 Q ⑧)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/8.png" group-title="NBA",08:30 NBA 活塞 vs 凯尔特人 (国内线路 Q ⑧)
+https://stymei1.pages.dev/live/133284/2
+#EXTINF:-1 tvg-id="133284_3" tvg-name="08:30 NBA 活塞 vs 凯尔特人 (国内线路⑨)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/8.png" group-title="NBA",08:30 NBA 活塞 vs 凯尔特人 (国内线路⑨)
+https://stymei1.pages.dev/live/133284/3
+#EXTINF:-1 tvg-id="133284_4" tvg-name="08:30 NBA 活塞 vs 凯尔特人 (线路T5)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/8.png" group-title="NBA",08:30 NBA 活塞 vs 凯尔特人 (线路T5)
+https://stymei1.pages.dev/live/133284/4
+#EXTINF:-1 tvg-id="133284_5" tvg-name="08:30 NBA 活塞 vs 凯尔特人 (线路T6)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/8.png" group-title="NBA",08:30 NBA 活塞 vs 凯尔特人 (线路T6)
+https://stymei1.pages.dev/live/133284/5
+#EXTINF:-1 tvg-id="133284_6" tvg-name="08:30 NBA 活塞 vs 凯尔特人 (腾讯超清1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/8.png" group-title="NBA",08:30 NBA 活塞 vs 凯尔特人 (腾讯超清1)
+https://stymei1.pages.dev/live/133284/6
+#EXTINF:-1 tvg-id="133284_7" tvg-name="08:30 NBA 活塞 vs 凯尔特人 (线路X1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/8.png" group-title="NBA",08:30 NBA 活塞 vs 凯尔特人 (线路X1)
+https://stymei1.pages.dev/live/133284/7
+#EXTINF:-1 tvg-id="133284_8" tvg-name="08:30 NBA 活塞 vs 凯尔特人 (线路T1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/8.png" group-title="NBA",08:30 NBA 活塞 vs 凯尔特人 (线路T1)
+https://stymei1.pages.dev/live/133284/8
+#EXTINF:-1 tvg-id="133284_9" tvg-name="08:30 NBA 活塞 vs 凯尔特人 (线路T2)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/8.png" group-title="NBA",08:30 NBA 活塞 vs 凯尔特人 (线路T2)
+https://stymei1.pages.dev/live/133284/9
+#EXTINF:-1 tvg-id="133284_10" tvg-name="08:30 NBA 活塞 vs 凯尔特人 (线路T3)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/8.png" group-title="NBA",08:30 NBA 活塞 vs 凯尔特人 (线路T3)
+https://stymei1.pages.dev/live/133284/10
+#EXTINF:-1 tvg-id="133284_11" tvg-name="08:30 NBA 活塞 vs 凯尔特人 (线路T4)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/8.png" group-title="NBA",08:30 NBA 活塞 vs 凯尔特人 (线路T4)
+https://stymei1.pages.dev/live/133284/11
+#EXTINF:-1 tvg-id="133284_12" tvg-name="08:30 NBA 活塞 vs 凯尔特人 (线路T1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/8.png" group-title="NBA",08:30 NBA 活塞 vs 凯尔特人 (线路T1)
+https://stymei1.pages.dev/live/133284/12
+#EXTINF:-1 tvg-id="133284_13" tvg-name="08:30 NBA 活塞 vs 凯尔特人 (原声直播1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/8.png" group-title="NBA",08:30 NBA 活塞 vs 凯尔特人 (原声直播1)
+https://stymei1.pages.dev/live/133284/13
+#EXTINF:-1 tvg-id="133284_14" tvg-name="08:30 NBA 活塞 vs 凯尔特人 (线路Q1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/8.png" group-title="NBA",08:30 NBA 活塞 vs 凯尔特人 (线路Q1)
+https://stymei1.pages.dev/live/133284/14
+#EXTINF:-1 tvg-id="133284_15" tvg-name="08:30 NBA 活塞 vs 凯尔特人 (线路T1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/8.png" group-title="NBA",08:30 NBA 活塞 vs 凯尔特人 (线路T1)
+https://stymei1.pages.dev/live/133284/15
+#EXTINF:-1 tvg-id="133284_16" tvg-name="08:30 NBA 活塞 vs 凯尔特人 (线路T1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/8.png" group-title="NBA",08:30 NBA 活塞 vs 凯尔特人 (线路T1)
+https://stymei1.pages.dev/live/133284/16
+#EXTINF:-1 tvg-id="133284_17" tvg-name="08:30 NBA 活塞 vs 凯尔特人 (线路T1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/8.png" group-title="NBA",08:30 NBA 活塞 vs 凯尔特人 (线路T1)
+https://stymei1.pages.dev/live/133284/17
+#EXTINF:-1 tvg-id="133284_18" tvg-name="08:30 NBA 活塞 vs 凯尔特人 (线路T1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/8.png" group-title="NBA",08:30 NBA 活塞 vs 凯尔特人 (线路T1)
+https://stymei1.pages.dev/live/133284/18
+#EXTINF:-1 tvg-id="133284_19" tvg-name="08:30 NBA 活塞 vs 凯尔特人 (线路T1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/8.png" group-title="NBA",08:30 NBA 活塞 vs 凯尔特人 (线路T1)
+https://stymei1.pages.dev/live/133284/19
+#EXTINF:-1 tvg-id="133754_0" tvg-name="08:30 美职业 新英格兰革命 vs 哥伦布机员 (国内线路④)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/7F/ChOxM1xC2UmAbFQQAAAe10S8he0072.png" group-title="美职业",08:30 美职业 新英格兰革命 vs 哥伦布机员 (国内线路④)
+https://stymei1.pages.dev/live/133754/0
+#EXTINF:-1 tvg-id="133754_1" tvg-name="08:30 美职业 新英格兰革命 vs 哥伦布机员 (国内线路⑤)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/7F/ChOxM1xC2UmAbFQQAAAe10S8he0072.png" group-title="美职业",08:30 美职业 新英格兰革命 vs 哥伦布机员 (国内线路⑤)
+https://stymei1.pages.dev/live/133754/1
+#EXTINF:-1 tvg-id="133754_2" tvg-name="08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T1)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/7F/ChOxM1xC2UmAbFQQAAAe10S8he0072.png" group-title="美职业",08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T1)
+https://stymei1.pages.dev/live/133754/2
+#EXTINF:-1 tvg-id="133754_3" tvg-name="08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T3)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/7F/ChOxM1xC2UmAbFQQAAAe10S8he0072.png" group-title="美职业",08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T3)
+https://stymei1.pages.dev/live/133754/3
+#EXTINF:-1 tvg-id="133754_4" tvg-name="08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T3)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/7F/ChOxM1xC2UmAbFQQAAAe10S8he0072.png" group-title="美职业",08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T3)
+https://stymei1.pages.dev/live/133754/4
+#EXTINF:-1 tvg-id="133754_5" tvg-name="08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T1)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/7F/ChOxM1xC2UmAbFQQAAAe10S8he0072.png" group-title="美职业",08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T1)
+https://stymei1.pages.dev/live/133754/5
+#EXTINF:-1 tvg-id="133754_6" tvg-name="08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T2)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/7F/ChOxM1xC2UmAbFQQAAAe10S8he0072.png" group-title="美职业",08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T2)
+https://stymei1.pages.dev/live/133754/6
+#EXTINF:-1 tvg-id="133754_7" tvg-name="08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T4)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/7F/ChOxM1xC2UmAbFQQAAAe10S8he0072.png" group-title="美职业",08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T4)
+https://stymei1.pages.dev/live/133754/7
+#EXTINF:-1 tvg-id="133754_8" tvg-name="08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T1)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/7F/ChOxM1xC2UmAbFQQAAAe10S8he0072.png" group-title="美职业",08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T1)
+https://stymei1.pages.dev/live/133754/8
+#EXTINF:-1 tvg-id="133754_9" tvg-name="08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路Q1)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/7F/ChOxM1xC2UmAbFQQAAAe10S8he0072.png" group-title="美职业",08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路Q1)
+https://stymei1.pages.dev/live/133754/9
+#EXTINF:-1 tvg-id="133754_10" tvg-name="08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路X1)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/7F/ChOxM1xC2UmAbFQQAAAe10S8he0072.png" group-title="美职业",08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路X1)
+https://stymei1.pages.dev/live/133754/10
+#EXTINF:-1 tvg-id="133754_11" tvg-name="08:30 美职业 新英格兰革命 vs 哥伦布机员 (原声直播1)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/7F/ChOxM1xC2UmAbFQQAAAe10S8he0072.png" group-title="美职业",08:30 美职业 新英格兰革命 vs 哥伦布机员 (原声直播1)
+https://stymei1.pages.dev/live/133754/11
+#EXTINF:-1 tvg-id="133754_12" tvg-name="08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T1)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/7F/ChOxM1xC2UmAbFQQAAAe10S8he0072.png" group-title="美职业",08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T1)
+https://stymei1.pages.dev/live/133754/12
+#EXTINF:-1 tvg-id="133754_13" tvg-name="08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路C4)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/7F/ChOxM1xC2UmAbFQQAAAe10S8he0072.png" group-title="美职业",08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路C4)
+https://stymei1.pages.dev/live/133754/13
+#EXTINF:-1 tvg-id="133754_14" tvg-name="08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路C4)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/7F/ChOxM1xC2UmAbFQQAAAe10S8he0072.png" group-title="美职业",08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路C4)
+https://stymei1.pages.dev/live/133754/14
+#EXTINF:-1 tvg-id="133754_15" tvg-name="08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T1)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/7F/ChOxM1xC2UmAbFQQAAAe10S8he0072.png" group-title="美职业",08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T1)
+https://stymei1.pages.dev/live/133754/15
+#EXTINF:-1 tvg-id="133754_16" tvg-name="08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T1)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/7F/ChOxM1xC2UmAbFQQAAAe10S8he0072.png" group-title="美职业",08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T1)
+https://stymei1.pages.dev/live/133754/16
+#EXTINF:-1 tvg-id="133754_17" tvg-name="08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T1)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/7F/ChOxM1xC2UmAbFQQAAAe10S8he0072.png" group-title="美职业",08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T1)
+https://stymei1.pages.dev/live/133754/17
+#EXTINF:-1 tvg-id="133754_18" tvg-name="08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T1)" tvg-logo="https://sd.qunliao.info/fastdfs3/M00/B5/7F/ChOxM1xC2UmAbFQQAAAe10S8he0072.png" group-title="美职业",08:30 美职业 新英格兰革命 vs 哥伦布机员 (线路T1)
+https://stymei1.pages.dev/live/133754/18
+#EXTINF:-1 tvg-id="133759_0" tvg-name="09:00 NCAA 辛辛那提大学 vs 泽维尔大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 辛辛那提大学 vs 泽维尔大学 (线路T1)
+https://stymei1.pages.dev/live/133759/0
+#EXTINF:-1 tvg-id="133759_1" tvg-name="09:00 NCAA 辛辛那提大学 vs 泽维尔大学 (线路T2)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 辛辛那提大学 vs 泽维尔大学 (线路T2)
+https://stymei1.pages.dev/live/133759/1
+#EXTINF:-1 tvg-id="133759_2" tvg-name="09:00 NCAA 辛辛那提大学 vs 泽维尔大学 (线路T3)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 辛辛那提大学 vs 泽维尔大学 (线路T3)
+https://stymei1.pages.dev/live/133759/2
+#EXTINF:-1 tvg-id="133759_3" tvg-name="09:00 NCAA 辛辛那提大学 vs 泽维尔大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 辛辛那提大学 vs 泽维尔大学 (线路T1)
+https://stymei1.pages.dev/live/133759/3
+#EXTINF:-1 tvg-id="133759_4" tvg-name="09:00 NCAA 辛辛那提大学 vs 泽维尔大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 辛辛那提大学 vs 泽维尔大学 (线路T1)
+https://stymei1.pages.dev/live/133759/4
+#EXTINF:-1 tvg-id="133759_5" tvg-name="09:00 NCAA 辛辛那提大学 vs 泽维尔大学 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 辛辛那提大学 vs 泽维尔大学 (线路Q1)
+https://stymei1.pages.dev/live/133759/5
+#EXTINF:-1 tvg-id="133759_6" tvg-name="09:00 NCAA 辛辛那提大学 vs 泽维尔大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 辛辛那提大学 vs 泽维尔大学 (线路T1)
+https://stymei1.pages.dev/live/133759/6
+#EXTINF:-1 tvg-id="133759_7" tvg-name="09:00 NCAA 辛辛那提大学 vs 泽维尔大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 辛辛那提大学 vs 泽维尔大学 (线路T1)
+https://stymei1.pages.dev/live/133759/7
+#EXTINF:-1 tvg-id="133759_8" tvg-name="09:00 NCAA 辛辛那提大学 vs 泽维尔大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 辛辛那提大学 vs 泽维尔大学 (线路T1)
+https://stymei1.pages.dev/live/133759/8
+#EXTINF:-1 tvg-id="133759_9" tvg-name="09:00 NCAA 辛辛那提大学 vs 泽维尔大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 辛辛那提大学 vs 泽维尔大学 (线路T1)
+https://stymei1.pages.dev/live/133759/9
+#EXTINF:-1 tvg-id="133760_0" tvg-name="09:00 NCAA 爱荷华州立 vs 普渡大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 爱荷华州立 vs 普渡大学 (线路T1)
+https://stymei1.pages.dev/live/133760/0
+#EXTINF:-1 tvg-id="133760_1" tvg-name="09:00 NCAA 爱荷华州立 vs 普渡大学 (线路T2)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 爱荷华州立 vs 普渡大学 (线路T2)
+https://stymei1.pages.dev/live/133760/1
+#EXTINF:-1 tvg-id="133760_2" tvg-name="09:00 NCAA 爱荷华州立 vs 普渡大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 爱荷华州立 vs 普渡大学 (线路T1)
+https://stymei1.pages.dev/live/133760/2
+#EXTINF:-1 tvg-id="133760_3" tvg-name="09:00 NCAA 爱荷华州立 vs 普渡大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 爱荷华州立 vs 普渡大学 (线路T1)
+https://stymei1.pages.dev/live/133760/3
+#EXTINF:-1 tvg-id="133760_4" tvg-name="09:00 NCAA 爱荷华州立 vs 普渡大学 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 爱荷华州立 vs 普渡大学 (线路Q1)
+https://stymei1.pages.dev/live/133760/4
+#EXTINF:-1 tvg-id="133760_5" tvg-name="09:00 NCAA 爱荷华州立 vs 普渡大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 爱荷华州立 vs 普渡大学 (线路T1)
+https://stymei1.pages.dev/live/133760/5
+#EXTINF:-1 tvg-id="133760_6" tvg-name="09:00 NCAA 爱荷华州立 vs 普渡大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 爱荷华州立 vs 普渡大学 (线路T1)
+https://stymei1.pages.dev/live/133760/6
+#EXTINF:-1 tvg-id="133760_7" tvg-name="09:00 NCAA 爱荷华州立 vs 普渡大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 爱荷华州立 vs 普渡大学 (线路T1)
+https://stymei1.pages.dev/live/133760/7
+#EXTINF:-1 tvg-id="133760_8" tvg-name="09:00 NCAA 爱荷华州立 vs 普渡大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 爱荷华州立 vs 普渡大学 (线路T1)
+https://stymei1.pages.dev/live/133760/8
+#EXTINF:-1 tvg-id="133768_0" tvg-name="09:00 NCAA 贝尔蒙特大学 vs 中田纳西州立大学 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 贝尔蒙特大学 vs 中田纳西州立大学 (线路Q1)
+https://stymei1.pages.dev/live/133768/0
+#EXTINF:-1 tvg-id="133768_1" tvg-name="09:00 NCAA 贝尔蒙特大学 vs 中田纳西州立大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 贝尔蒙特大学 vs 中田纳西州立大学 (线路T1)
+https://stymei1.pages.dev/live/133768/1
+#EXTINF:-1 tvg-id="133768_2" tvg-name="09:00 NCAA 贝尔蒙特大学 vs 中田纳西州立大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 贝尔蒙特大学 vs 中田纳西州立大学 (线路T1)
+https://stymei1.pages.dev/live/133768/2
+#EXTINF:-1 tvg-id="133768_3" tvg-name="09:00 NCAA 贝尔蒙特大学 vs 中田纳西州立大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 贝尔蒙特大学 vs 中田纳西州立大学 (线路T1)
+https://stymei1.pages.dev/live/133768/3
+#EXTINF:-1 tvg-id="133769_0" tvg-name="09:00 NCAA 大峡谷大学 vs 圣塔克拉拉大学 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 大峡谷大学 vs 圣塔克拉拉大学 (线路Q1)
+https://stymei1.pages.dev/live/133769/0
+#EXTINF:-1 tvg-id="133769_1" tvg-name="09:00 NCAA 大峡谷大学 vs 圣塔克拉拉大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 大峡谷大学 vs 圣塔克拉拉大学 (线路T1)
+https://stymei1.pages.dev/live/133769/1
+#EXTINF:-1 tvg-id="133769_2" tvg-name="09:00 NCAA 大峡谷大学 vs 圣塔克拉拉大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 大峡谷大学 vs 圣塔克拉拉大学 (线路T1)
+https://stymei1.pages.dev/live/133769/2
+#EXTINF:-1 tvg-id="133769_3" tvg-name="09:00 NCAA 大峡谷大学 vs 圣塔克拉拉大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 大峡谷大学 vs 圣塔克拉拉大学 (线路T1)
+https://stymei1.pages.dev/live/133769/3
+#EXTINF:-1 tvg-id="133769_4" tvg-name="09:00 NCAA 大峡谷大学 vs 圣塔克拉拉大学 (线路T2)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 大峡谷大学 vs 圣塔克拉拉大学 (线路T2)
+https://stymei1.pages.dev/live/133769/4
+#EXTINF:-1 tvg-id="133770_0" tvg-name="09:00 NCAA 北亚利桑那大学 vs 蒙大拿州立大学 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 北亚利桑那大学 vs 蒙大拿州立大学 (线路Q1)
+https://stymei1.pages.dev/live/133770/0
+#EXTINF:-1 tvg-id="133770_1" tvg-name="09:00 NCAA 北亚利桑那大学 vs 蒙大拿州立大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 北亚利桑那大学 vs 蒙大拿州立大学 (线路T1)
+https://stymei1.pages.dev/live/133770/1
+#EXTINF:-1 tvg-id="133770_2" tvg-name="09:00 NCAA 北亚利桑那大学 vs 蒙大拿州立大学 (线路T3)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 北亚利桑那大学 vs 蒙大拿州立大学 (线路T3)
+https://stymei1.pages.dev/live/133770/2
+#EXTINF:-1 tvg-id="133770_3" tvg-name="09:00 NCAA 北亚利桑那大学 vs 蒙大拿州立大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 北亚利桑那大学 vs 蒙大拿州立大学 (线路T1)
+https://stymei1.pages.dev/live/133770/3
+#EXTINF:-1 tvg-id="133770_4" tvg-name="09:00 NCAA 北亚利桑那大学 vs 蒙大拿州立大学 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 北亚利桑那大学 vs 蒙大拿州立大学 (线路T1)
+https://stymei1.pages.dev/live/133770/4
+#EXTINF:-1 tvg-id="133770_5" tvg-name="09:00 NCAA 北亚利桑那大学 vs 蒙大拿州立大学 (线路T2)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NCAA",09:00 NCAA 北亚利桑那大学 vs 蒙大拿州立大学 (线路T2)
+https://stymei1.pages.dev/live/133770/5
+#EXTINF:-1 tvg-id="133762_0" tvg-name="10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (国内线路⑤)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (国内线路⑤)
+https://stymei1.pages.dev/live/133762/0
+#EXTINF:-1 tvg-id="133762_1" tvg-name="10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (国内线路⑥)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (国内线路⑥)
+https://stymei1.pages.dev/live/133762/1
+#EXTINF:-1 tvg-id="133762_2" tvg-name="10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (线路T1)
+https://stymei1.pages.dev/live/133762/2
+#EXTINF:-1 tvg-id="133762_3" tvg-name="10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (线路T2)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (线路T2)
+https://stymei1.pages.dev/live/133762/3
+#EXTINF:-1 tvg-id="133762_4" tvg-name="10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (线路T3)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (线路T3)
+https://stymei1.pages.dev/live/133762/4
+#EXTINF:-1 tvg-id="133762_5" tvg-name="10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (线路T1)
+https://stymei1.pages.dev/live/133762/5
+#EXTINF:-1 tvg-id="133762_6" tvg-name="10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (线路T1)
+https://stymei1.pages.dev/live/133762/6
+#EXTINF:-1 tvg-id="133762_7" tvg-name="10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (线路Q1)
+https://stymei1.pages.dev/live/133762/7
+#EXTINF:-1 tvg-id="133762_8" tvg-name="10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (线路X1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (线路X1)
+https://stymei1.pages.dev/live/133762/8
+#EXTINF:-1 tvg-id="133762_9" tvg-name="10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (原声直播1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (原声直播1)
+https://stymei1.pages.dev/live/133762/9
+#EXTINF:-1 tvg-id="133762_10" tvg-name="10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (线路T1)
+https://stymei1.pages.dev/live/133762/10
+#EXTINF:-1 tvg-id="133762_11" tvg-name="10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",10:00 澳超 惠灵顿凤凰 vs 阿德莱德联 (线路T1)
+https://stymei1.pages.dev/live/133762/11
