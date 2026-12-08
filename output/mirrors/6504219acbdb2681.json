@@ -1,31 +1,15 @@
 #EXTM3U
 # 大米直播 - 实时全线路源
-# 北京时间: 2026/12/7 10:49:06
-# 当前直播场次: 14 场
+# 北京时间: 2026/12/8 15:16:32
+# 当前直播场次: 2 场
 
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="✈️ TG频道@stymei",☁️官网地址jsnzkpg.com
 https://tymov2.a.kwimgs.com/upic/2026/08/15/09/BMjAyNjA4MTUwOTE2MzRfNDI0MDI5NTBfMjA1NjA5Mjg4OTg3XzFfMw==_b_B664d90218f70be73e07dd3cf02d473f1.mp4
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="阿根廷全国篮球联赛" tvg-name="[08:00] 圣地亚哥奎姆萨 VS 圣罗伦素 (高清K)",[08:00] 圣地亚哥奎姆萨 VS 圣罗伦素 (高清K)
-https://hello.ooo0ooo.top/live/3962191.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="阿甲" tvg-name="[09:00] 罗萨里奥中央 VS 博卡青年 (高清K)",[09:00] 罗萨里奥中央 VS 博卡青年 (高清K)
-https://hello.ooo0ooo.top/live/4674212.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="阿甲" tvg-name="[09:00] 罗萨里奥中央 VS 博卡青年 (高清B)",[09:00] 罗萨里奥中央 VS 博卡青年 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4674212.m3u8?txSecret=c52133976b7ce1bd5151e8b34cd1e7ff&txTime=6B176FE0
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="墨西超" tvg-name="[10:07] 瓜达拉哈拉 VS 蒙特雷 (高清K)",[10:07] 瓜达拉哈拉 VS 蒙特雷 (高清K)
-https://hello.ooo0ooo.top/live/4674214.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="墨西超" tvg-name="[10:07] 瓜达拉哈拉 VS 蒙特雷 (高清B)",[10:07] 瓜达拉哈拉 VS 蒙特雷 (高清B)
-https://pul-tenm.gkykp.com/live/hd-en-1-4674214.m3u8?txSecret=d0093c4026474abe9330022eba7004bc&txTime=6B176FE0
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="尼加拉瓜甲级联赛-附加赛" tvg-name="[08:00] 迪里亚 VS 皇家埃斯特利 (高清K)",[08:00] 迪里亚 VS 皇家埃斯特利 (高清K)
-https://hello.ooo0ooo.top/live/4674938.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="萨尔瓦多篮球联赛" tvg-name="[09:00] 梅塔帕 VS 圣安娜篮球俱乐部 (高清K)",[09:00] 梅塔帕 VS 圣安娜篮球俱乐部 (高清K)
-https://hello.ooo0ooo.top/live/3963498.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="中美洲杯" tvg-name="[08:00] 阿拉胡伦斯 VS 肯塔吉内斯 (高清K)",[08:00] 阿拉胡伦斯 VS 肯塔吉内斯 (高清K)
-https://hello.ooo0ooo.top/live/4674054.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[10:00] 国王 VS 掘金 (中文解说61)",[10:00] 国王 VS 掘金 (中文解说61)
-https://live01-cn-ali.kdptepw.cn/live/67501798_tsc.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[10:00] 国王 VS 掘金 (高清K)",[10:00] 国王 VS 掘金 (高清K)
-https://hello.ooo0ooo.top/live/3962056.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[10:00] 国王 VS 掘金 (高清B)",[10:00] 国王 VS 掘金 (高清B)
-https://pul-tenm.gkykp.com/live/hd-en-2-3962056.m3u8?txSecret=10e724f1aa008d89694e252fe28628d2&txTime=6B176FE0
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[09:00] 加州大学伯克利分校 VS 范德比尔特大学 (高清K)",[09:00] 加州大学伯克利分校 VS 范德比尔特大学 (高清K)
-https://hello.ooo0ooo.top/live/3952052.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="韩国篮球发展联盟" tvg-name="[14:00] 音速弹二队 VS 大邱石油公社飞马二队 (高清K)",[14:00] 音速弹二队 VS 大邱石油公社飞马二队 (高清K)
+https://hello.ooo0ooo.top/live/3963511.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="韩国篮球发展联盟" tvg-name="[14:00] 音速弹二队 VS 大邱石油公社飞马二队 (高清B)",[14:00] 音速弹二队 VS 大邱石油公社飞马二队 (高清B)
+https://pul-tenm.gkykp.com/live/sd-2-3963511.m3u8?txSecret=c4943c8164fcfb27d90da15715109f48&txTime=6B190030
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="FIBA女子篮球亚洲杯B级" tvg-name="[14:30] 斯里兰卡 (女) VS 尼泊尔 (女) (高清K)",[14:30] 斯里兰卡 (女) VS 尼泊尔 (女) (高清K)
+https://hello.ooo0ooo.top/live/3963517.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="FIBA女子篮球亚洲杯B级" tvg-name="[14:30] 斯里兰卡 (女) VS 尼泊尔 (女) (高清B)",[14:30] 斯里兰卡 (女) VS 尼泊尔 (女) (高清B)
+https://pul-tenm.gkykp.com/live/sd-2-3963517.m3u8?txSecret=7e21e2433feb00caef14d8317a983745&txTime=6B190030
