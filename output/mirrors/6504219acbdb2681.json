@@ -1,15 +1,13 @@
 #EXTM3U
 # 大米直播 - 实时全线路源
-# 北京时间: 2026/12/8 15:16:32
+# 北京时间: 2026/12/9 14:02:41
 # 当前直播场次: 2 场
 
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="✈️ TG频道@stymei",☁️官网地址jsnzkpg.com
 https://tymov2.a.kwimgs.com/upic/2026/08/15/09/BMjAyNjA4MTUwOTE2MzRfNDI0MDI5NTBfMjA1NjA5Mjg4OTg3XzFfMw==_b_B664d90218f70be73e07dd3cf02d473f1.mp4
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="韩国篮球发展联盟" tvg-name="[14:00] 音速弹二队 VS 大邱石油公社飞马二队 (高清K)",[14:00] 音速弹二队 VS 大邱石油公社飞马二队 (高清K)
-https://hello.ooo0ooo.top/live/3963511.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="韩国篮球发展联盟" tvg-name="[14:00] 音速弹二队 VS 大邱石油公社飞马二队 (高清B)",[14:00] 音速弹二队 VS 大邱石油公社飞马二队 (高清B)
-https://pul-tenm.gkykp.com/live/sd-2-3963511.m3u8?txSecret=c4943c8164fcfb27d90da15715109f48&txTime=6B190030
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="FIBA女子篮球亚洲杯B级" tvg-name="[14:30] 斯里兰卡 (女) VS 尼泊尔 (女) (高清K)",[14:30] 斯里兰卡 (女) VS 尼泊尔 (女) (高清K)
-https://hello.ooo0ooo.top/live/3963517.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="FIBA女子篮球亚洲杯B级" tvg-name="[14:30] 斯里兰卡 (女) VS 尼泊尔 (女) (高清B)",[14:30] 斯里兰卡 (女) VS 尼泊尔 (女) (高清B)
-https://pul-tenm.gkykp.com/live/sd-2-3963517.m3u8?txSecret=7e21e2433feb00caef14d8317a983745&txTime=6B190030
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="韩国篮球发展联盟" tvg-name="[14:00] 昌原LG猎隼二队 VS 音速弹二队 (高清K)",[14:00] 昌原LG猎隼二队 VS 音速弹二队 (高清K)
+https://hello.ooo0ooo.top/live/3963655.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="韩国篮球发展联盟" tvg-name="[14:00] 昌原LG猎隼二队 VS 音速弹二队 (高清B)",[14:00] 昌原LG猎隼二队 VS 音速弹二队 (高清B)
+https://pul-tenm.gkykp.com/live/sd-2-3963655.m3u8?txSecret=32d9de546c578910059aa85c4954b119&txTime=6B1A4058
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[14:00] 艾德华兹维尔大学 VS 北达科他大学 (高清K)",[14:00] 艾德华兹维尔大学 VS 北达科他大学 (高清K)
+https://hello.ooo0ooo.top/live/3951862.m3u8

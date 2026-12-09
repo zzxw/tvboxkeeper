@@ -1,22 +1,12 @@
 {
-  "ts": "2026-12-08 07:38:38",
-  "count": 94,
+  "ts": "2026-12-09 06:21:47",
+  "count": 92,
   "added": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/1db6d2b16c0b83ad.json",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/3200e890dbd14f6d.json",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/3da98f6105487679.json",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/55ec9265c14fdefe.json",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/74144ea863d5eea4.json",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/7b56c5f3e50894c5.json",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/7f59880c90cd7153.json",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/910b160b1e7b2421.json",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/ce0d4459da6567eb.json",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/d19acff4e892fcc5.json"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/aded5cd6cf4d13f9.json"
   ],
   "removed": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/357732f8b3f67bef.json",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/98f66d758b8618b7.json",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/a6e30545e99bed6d.json",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/ab2683c382875170.json"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/3da98f6105487679.json",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/7f59880c90cd7153.json",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/d19acff4e892fcc5.json"
   ]
 }
