@@ -1,13 +1,27 @@
 #EXTM3U
 # 大米直播 - 实时全线路源
-# 北京时间: 2026/12/9 14:02:41
-# 当前直播场次: 2 场
+# 北京时间: 2026/12/10 17:55:34
+# 当前直播场次: 6 场
 
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="✈️ TG频道@stymei",☁️官网地址jsnzkpg.com
 https://tymov2.a.kwimgs.com/upic/2026/08/15/09/BMjAyNjA4MTUwOTE2MzRfNDI0MDI5NTBfMjA1NjA5Mjg4OTg3XzFfMw==_b_B664d90218f70be73e07dd3cf02d473f1.mp4
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="韩国篮球发展联盟" tvg-name="[14:00] 昌原LG猎隼二队 VS 音速弹二队 (高清K)",[14:00] 昌原LG猎隼二队 VS 音速弹二队 (高清K)
-https://hello.ooo0ooo.top/live/3963655.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="韩国篮球发展联盟" tvg-name="[14:00] 昌原LG猎隼二队 VS 音速弹二队 (高清B)",[14:00] 昌原LG猎隼二队 VS 音速弹二队 (高清B)
-https://pul-tenm.gkykp.com/live/sd-2-3963655.m3u8?txSecret=32d9de546c578910059aa85c4954b119&txTime=6B1A4058
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[14:00] 艾德华兹维尔大学 VS 北达科他大学 (高清K)",[14:00] 艾德华兹维尔大学 VS 北达科他大学 (高清K)
-https://hello.ooo0ooo.top/live/3951862.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="阿塞拜疆甲级联赛" tvg-name="[18:00] 西马尔 VS 莫克 (高清K)",[18:00] 西马尔 VS 莫克 (高清K)
+https://hello.ooo0ooo.top/live/4643240.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="阿塞拜疆甲级联赛" tvg-name="[18:00] 西马尔 VS 莫克 (高清B)",[18:00] 西马尔 VS 莫克 (高清B)
+https://pul-tenm.gkykp.com/live/sd-1-4643240.m3u8?txSecret=afb1ccb7a21a721115e7b431b0f8be2e&txTime=6B1BC839
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="澳NBL" tvg-name="[16:30] 伊拉瓦拉老鹰 VS 塔斯马尼亚跳伞蚁 (高清K)",[16:30] 伊拉瓦拉老鹰 VS 塔斯马尼亚跳伞蚁 (高清K)
+https://hello.ooo0ooo.top/live/3925939.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="澳NBL" tvg-name="[16:30] 伊拉瓦拉老鹰 VS 塔斯马尼亚跳伞蚁 (高清B)",[16:30] 伊拉瓦拉老鹰 VS 塔斯马尼亚跳伞蚁 (高清B)
+https://pul-tenm.gkykp.com/live/hd-en-2-3925939.m3u8?txSecret=f0322436f0d8c5db7067c63fe7f867f0&txTime=6B1BC839
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="韩篮甲" tvg-name="[18:00] 大邱石油公社飞马 VS 原州东浦新世代 (高清K)",[18:00] 大邱石油公社飞马 VS 原州东浦新世代 (高清K)
+https://hello.ooo0ooo.top/live/3933756.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="韩篮甲" tvg-name="[18:00] 大邱石油公社飞马 VS 原州东浦新世代 (高清B)",[18:00] 大邱石油公社飞马 VS 原州东浦新世代 (高清B)
+https://pul-tenm.gkykp.com/live/sd-2-3933756.m3u8?txSecret=92eefe81fbda4e7ffadd3e1cdfef74af&txTime=6B1BC839
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印德联" tvg-name="[17:30] 朱巴桑格哈FC VS 纳雄耐尔联 (高清K)",[17:30] 朱巴桑格哈FC VS 纳雄耐尔联 (高清K)
+https://hello.ooo0ooo.top/live/4677116.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="中国篮球发展联赛" tvg-name="[17:00] 青岛国信水产后备队 VS 山东高速后备队 (高清K)",[17:00] 青岛国信水产后备队 VS 山东高速后备队 (高清K)
+https://hello.ooo0ooo.top/live/3962867.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="中国篮球发展联赛" tvg-name="[17:00] 青岛国信水产后备队 VS 山东高速后备队 (高清B)",[17:00] 青岛国信水产后备队 VS 山东高速后备队 (高清B)
+https://pul-tenm.gkykp.com/live/sd-2-3962867.m3u8?txSecret=1d3c8f427ab5369fe729fc49eaf546d1&txTime=6B1BC839
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="中国篮球发展联赛" tvg-name="[18:00] 宁波富邦后备队 VS 浙江稠州金租后备队 (高清K)",[18:00] 宁波富邦后备队 VS 浙江稠州金租后备队 (高清K)
+https://hello.ooo0ooo.top/live/3962869.m3u8
