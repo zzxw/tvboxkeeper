@@ -1,6 +1,6 @@
 {
  "name": "妞妞",
- "notice": "妞妞 · 332 个站点 · 每日更新 2026-12-10",
+ "notice": "妞妞 · 332 个站点 · 每日更新 2026-12-11",
  "logo": "https://cdn.jsdelivr.net/gh/zknjjjx/tvbox@main/assets/logo.png",
  "wallpaper": "https://cdn.jsdelivr.net/gh/zknjjjx/tvbox@main/assets/wallpaper.jpg",
  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005",
@@ -640,8 +640,8 @@
    "timeout": 30,
    "ext": {
     "site_urls": [
-     "http://sd.sduc.site/",
-     "http://sd.sduc.site/"
+     "http://sd.sduc.live/",
+     "http://go.sduc.live/"
     ],
     "threadinfo": {
      "chunksize": 512,
