@@ -1,43 +1,31 @@
 #EXTM3U name="88看球(动态联赛分组)"
-#EXTINF:-1 tvg-id="134249_0" tvg-name="17:00 菲律宾 NCAA 国父大学重型轰炸机 vs 圣贝达红狮 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="菲律宾 NCAA",17:00 菲律宾 NCAA 国父大学重型轰炸机 vs 圣贝达红狮 (线路Q1)
-https://stymei1.pages.dev/live/134249/0
-#EXTINF:-1 tvg-id="134250_0" tvg-name="17:00 台湾PLG篮球联盟 扬基工程篮球 vs 台南台钢猎鹰 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="台湾PLG篮球联盟",17:00 台湾PLG篮球联盟 扬基工程篮球 vs 台南台钢猎鹰 (线路Q1)
-https://stymei1.pages.dev/live/134250/0
-#EXTINF:-1 tvg-id="134251_0" tvg-name="17:00 台湾职业篮球大联盟 福尔摩沙台梦想家 vs 新北国王 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="台湾职业篮球大联盟",17:00 台湾职业篮球大联盟 福尔摩沙台梦想家 vs 新北国王 (线路Q1)
-https://stymei1.pages.dev/live/134251/0
-#EXTINF:-1 tvg-id="134252_0" tvg-name="19:30 WCBA 山西竹叶青酒 vs 山东赤水河酒 (国内线路 M②)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="WCBA",19:30 WCBA 山西竹叶青酒 vs 山东赤水河酒 (国内线路 M②)
-https://stymei1.pages.dev/live/134252/0
-#EXTINF:-1 tvg-id="134252_1" tvg-name="19:30 WCBA 山西竹叶青酒 vs 山东赤水河酒 (国内线路③)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="WCBA",19:30 WCBA 山西竹叶青酒 vs 山东赤水河酒 (国内线路③)
-https://stymei1.pages.dev/live/134252/1
-#EXTINF:-1 tvg-id="134252_2" tvg-name="19:30 WCBA 山西竹叶青酒 vs 山东赤水河酒 (国内线路④)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="WCBA",19:30 WCBA 山西竹叶青酒 vs 山东赤水河酒 (国内线路④)
-https://stymei1.pages.dev/live/134252/2
-#EXTINF:-1 tvg-id="134252_3" tvg-name="19:30 WCBA 山西竹叶青酒 vs 山东赤水河酒 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="WCBA",19:30 WCBA 山西竹叶青酒 vs 山东赤水河酒 (线路T1)
-https://stymei1.pages.dev/live/134252/3
-#EXTINF:-1 tvg-id="134252_4" tvg-name="19:30 WCBA 山西竹叶青酒 vs 山东赤水河酒 (线路T2)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="WCBA",19:30 WCBA 山西竹叶青酒 vs 山东赤水河酒 (线路T2)
-https://stymei1.pages.dev/live/134252/4
-#EXTINF:-1 tvg-id="134252_5" tvg-name="19:30 WCBA 山西竹叶青酒 vs 山东赤水河酒 (线路T3)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="WCBA",19:30 WCBA 山西竹叶青酒 vs 山东赤水河酒 (线路T3)
-https://stymei1.pages.dev/live/134252/5
-#EXTINF:-1 tvg-id="134252_6" tvg-name="19:30 WCBA 山西竹叶青酒 vs 山东赤水河酒 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="WCBA",19:30 WCBA 山西竹叶青酒 vs 山东赤水河酒 (线路Q1)
-https://stymei1.pages.dev/live/134252/6
-#EXTINF:-1 tvg-id="134254_0" tvg-name="19:30 WCBA 合肥文旅 vs 上海浦发银行 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="WCBA",19:30 WCBA 合肥文旅 vs 上海浦发银行 (线路T1)
-https://stymei1.pages.dev/live/134254/0
-#EXTINF:-1 tvg-id="134254_1" tvg-name="19:30 WCBA 合肥文旅 vs 上海浦发银行 (线路T2)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="WCBA",19:30 WCBA 合肥文旅 vs 上海浦发银行 (线路T2)
-https://stymei1.pages.dev/live/134254/1
-#EXTINF:-1 tvg-id="134254_2" tvg-name="19:30 WCBA 合肥文旅 vs 上海浦发银行 (线路T3)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="WCBA",19:30 WCBA 合肥文旅 vs 上海浦发银行 (线路T3)
-https://stymei1.pages.dev/live/134254/2
-#EXTINF:-1 tvg-id="134254_3" tvg-name="19:30 WCBA 合肥文旅 vs 上海浦发银行 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="WCBA",19:30 WCBA 合肥文旅 vs 上海浦发银行 (线路Q1)
-https://stymei1.pages.dev/live/134254/3
-#EXTINF:-1 tvg-id="134255_0" tvg-name="19:30 WCBA 贵州三力 vs 广西金海 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="WCBA",19:30 WCBA 贵州三力 vs 广西金海 (线路T1)
-https://stymei1.pages.dev/live/134255/0
-#EXTINF:-1 tvg-id="134255_1" tvg-name="19:30 WCBA 贵州三力 vs 广西金海 (线路T2)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="WCBA",19:30 WCBA 贵州三力 vs 广西金海 (线路T2)
-https://stymei1.pages.dev/live/134255/1
-#EXTINF:-1 tvg-id="134255_2" tvg-name="19:30 WCBA 贵州三力 vs 广西金海 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="WCBA",19:30 WCBA 贵州三力 vs 广西金海 (线路Q1)
-https://stymei1.pages.dev/live/134255/2
-#EXTINF:-1 tvg-id="134256_0" tvg-name="19:30 WCBA 厦门银行 vs 北京首钢园 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="WCBA",19:30 WCBA 厦门银行 vs 北京首钢园 (线路T1)
-https://stymei1.pages.dev/live/134256/0
-#EXTINF:-1 tvg-id="134256_1" tvg-name="19:30 WCBA 厦门银行 vs 北京首钢园 (线路T2)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="WCBA",19:30 WCBA 厦门银行 vs 北京首钢园 (线路T2)
-https://stymei1.pages.dev/live/134256/1
-#EXTINF:-1 tvg-id="134256_2" tvg-name="19:30 WCBA 厦门银行 vs 北京首钢园 (线路T3)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="WCBA",19:30 WCBA 厦门银行 vs 北京首钢园 (线路T3)
-https://stymei1.pages.dev/live/134256/2
-#EXTINF:-1 tvg-id="134256_3" tvg-name="19:30 WCBA 厦门银行 vs 北京首钢园 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="WCBA",19:30 WCBA 厦门银行 vs 北京首钢园 (线路Q1)
-https://stymei1.pages.dev/live/134256/3
+#EXTINF:-1 tvg-id="134322_0" tvg-name="14:30 台湾职业篮球大联盟 新北中信特攻 vs 高雄全家海神 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="台湾职业篮球大联盟",14:30 台湾职业篮球大联盟 新北中信特攻 vs 高雄全家海神 (线路Q1)
+https://stymei1.pages.dev/live/134322/0
+#EXTINF:-1 tvg-id="134321_0" tvg-name="16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (国内线路⑤)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (国内线路⑤)
+https://stymei1.pages.dev/live/134321/0
+#EXTINF:-1 tvg-id="134321_1" tvg-name="16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (线路T1)
+https://stymei1.pages.dev/live/134321/1
+#EXTINF:-1 tvg-id="134321_2" tvg-name="16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (线路T2)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (线路T2)
+https://stymei1.pages.dev/live/134321/2
+#EXTINF:-1 tvg-id="134321_3" tvg-name="16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (线路T3)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (线路T3)
+https://stymei1.pages.dev/live/134321/3
+#EXTINF:-1 tvg-id="134321_4" tvg-name="16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (线路T1)
+https://stymei1.pages.dev/live/134321/4
+#EXTINF:-1 tvg-id="134321_5" tvg-name="16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (线路D1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (线路D1)
+https://stymei1.pages.dev/live/134321/5
+#EXTINF:-1 tvg-id="134321_6" tvg-name="16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (线路T1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (线路T1)
+https://stymei1.pages.dev/live/134321/6
+#EXTINF:-1 tvg-id="134321_7" tvg-name="16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (线路X1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (线路X1)
+https://stymei1.pages.dev/live/134321/7
+#EXTINF:-1 tvg-id="134321_8" tvg-name="16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (线路X2)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (线路X2)
+https://stymei1.pages.dev/live/134321/8
+#EXTINF:-1 tvg-id="134321_9" tvg-name="16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (原声直播1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (原声直播1)
+https://stymei1.pages.dev/live/134321/9
+#EXTINF:-1 tvg-id="134321_10" tvg-name="16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (原声直播2)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="澳超",16:00 澳超 西悉尼流浪者 vs 惠灵顿凤凰 (原声直播2)
+https://stymei1.pages.dev/live/134321/10
+#EXTINF:-1 tvg-id="134323_0" tvg-name="17:00 台湾职业篮球大联盟 福尔摩沙台梦想家 vs 台北台新战神 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="台湾职业篮球大联盟",17:00 台湾职业篮球大联盟 福尔摩沙台梦想家 vs 台北台新战神 (线路Q1)
+https://stymei1.pages.dev/live/134323/0
+#EXTINF:-1 tvg-id="134324_0" tvg-name="17:00 中国篮球发展联赛 山西汾酒股份后备队 vs 青岛国信水产后备队 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="中国篮球发展联赛",17:00 中国篮球发展联赛 山西汾酒股份后备队 vs 青岛国信水产后备队 (线路Q1)
+https://stymei1.pages.dev/live/134324/0
+#EXTINF:-1 tvg-id="134325_0" tvg-name="17:00 台湾PLG篮球联盟 扬基工程篮球 vs 桃园领航猿 (线路Q1)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="台湾PLG篮球联盟",17:00 台湾PLG篮球联盟 扬基工程篮球 vs 桃园领航猿 (线路Q1)
+https://stymei1.pages.dev/live/134325/0
