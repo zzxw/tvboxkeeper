@@ -165,8 +165,8 @@
    "timeout": 10
   },
   {
-   "name": "STTV备用 ZBBY",
-   "url": "https://sttv-c3j.pages.dev/ZBBY.txt",
+   "name": "央视精选·cctv",
+   "url": "https://raw.githubusercontent.com/Hululu007/live-sources/main/cctv.m3u",
    "type": 0,
    "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
    "playerType": 1,
@@ -189,24 +189,24 @@
    "timeout": 10
   },
   {
-   "name": "央卫·yiyifafa",
-   "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+   "name": "卫视精选·weishi",
+   "url": "https://raw.githubusercontent.com/Hululu007/live-sources/main/weishi.m3u",
    "type": 0,
    "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
    "playerType": 1,
    "timeout": 10
   },
   {
-   "name": "央卫·zbtv30",
-   "url": "https://cnb.cool/fgvss/dszb1/-/git/raw/main/zbtv30.txt",
+   "name": "直播全量·live",
+   "url": "https://raw.githubusercontent.com/Hululu007/live-sources/main/live.m3u",
    "type": 0,
    "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
    "playerType": 1,
    "timeout": 10
   },
   {
-   "name": "央卫·tvlist",
-   "url": "http://38.75.136.137:88/api/tvlist.php",
+   "name": "全量备份·bestfan",
+   "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_all_status.m3u8",
    "type": 0,
    "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
    "playerType": 1,
@@ -221,16 +221,16 @@
    "timeout": 10
   },
   {
-   "name": "港台·tvlive",
-   "url": "https://bitbucket.org/fmys/fmys/raw/main/lib/tvlive.txt",
+   "name": "港台优选·gangtai",
+   "url": "https://raw.githubusercontent.com/Hululu007/live-sources/main/gangtai.m3u",
    "type": 0,
    "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
    "playerType": 1,
    "timeout": 10
   },
   {
-   "name": "港台·fyzb",
-   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tianze889/tvds/refs/heads/main/fyzb.txt",
+   "name": "直播备份·peterh",
+   "url": "https://peterhchina.github.io/iptv/CNTV-V4.m3u",
    "type": 0,
    "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
    "playerType": 1,
