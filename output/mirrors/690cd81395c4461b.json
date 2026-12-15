@@ -592,7 +592,31 @@
       "api": "./py/搜剧AI.py",
       "type": 3,
       "searchable": 1
-    },	  	  
+    },
+    {
+      "key": "PTT影院",
+      "name": "PTT",
+	  "type": 3,
+      "api": "https://wget.la/https://github.com/xiaowu1973/py/blob/main/ext/PTT影院.py"
+    },
+    {
+      "key": "妲己视频",
+      "name": "妲己",
+	  "type": 3,
+      "api": "https://wget.la/https://github.com/xiaowu1973/py/blob/main/ext/妲己视频.py"
+    },
+    {
+      "key": "一牛影视",
+      "name": "一牛",
+	  "type": 3,
+      "api": "https://wget.la/https://github.com/xiaowu1973/py/blob/main/ext/一牛影视.py"
+    },
+    {
+      "key": "金典电影",
+      "name": "金典",
+	  "type": 3,
+      "api": "https://wget.la/https://github.com/xiaowu1973/py/blob/main/ext/金典电影.py"
+    },	  
     {
       "key": "盘搜",
       "name": "盘搜",

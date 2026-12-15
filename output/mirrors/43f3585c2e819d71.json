@@ -1,0 +1,21 @@
+{
+  "lives": [
+    {
+      "epg": "https://epg.112114.xyz/pp.xml",
+      "logo": "https://img.freetv.us.ci/{name}.png",
+      "name": "FreeTV 精选直连（116台·每日验活）",
+      "type": 0,
+      "url": "https://freetv.us.ci/live.m3u"
+    },
+    {
+      "name": "FreeTV P2P 644台（酷9/需协议引擎）",
+      "type": 0,
+      "url": "https://freetv.us.ci/tvbus.m3u"
+    },
+    {
+      "name": "FreeTV 影视直播间（虎牙+斗鱼·3小时更新）",
+      "type": 0,
+      "url": "https://freetv.us.ci/yingshi.m3u"
+    }
+  ]
+}
