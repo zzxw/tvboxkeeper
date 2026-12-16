@@ -3,7 +3,7 @@
     {
       "epg": "https://epg.112114.xyz/pp.xml",
       "logo": "https://img.freetv.us.ci/{name}.png",
-      "name": "FreeTV 精选直连（116台·每日验活）",
+      "name": "FreeTV 精选直连（114台·每日验活）",
       "type": 0,
       "url": "https://freetv.us.ci/live.m3u"
     },

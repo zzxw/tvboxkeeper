@@ -1,41 +1,19 @@
 #EXTM3U
 # 大米直播 - 实时全线路源
-# 北京时间: 2026/12/15 23:41:57
-# 当前直播场次: 10 场
+# 北京时间: 2026/12/16 17:37:05
+# 当前直播场次: 3 场
 
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="✈️ TG频道@stymei",☁️官网地址jsnzkpg.com
 https://tymov2.a.kwimgs.com/upic/2026/08/15/09/BMjAyNjA4MTUwOTE2MzRfNDI0MDI5NTBfMjA1NjA5Mjg4OTg3XzFfMw==_b_B664d90218f70be73e07dd3cf02d473f1.mp4
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="埃及超" tvg-name="[23:00] 艾尔格纳 VS 西梅德斯 (高清K)",[23:00] 艾尔格纳 VS 西梅德斯 (高清K)
-https://hello.ooo0ooo.top/live/4614760.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="埃及超" tvg-name="[23:00] 艾尔格纳 VS 西梅德斯 (高清B)",[23:00] 艾尔格纳 VS 西梅德斯 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4614760.m3u8?txSecret=29082578c20881bb7c561d96e0ba0995&txTime=6B22B0D0
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="葡甲" tvg-name="[23:30] 查维斯 VS 波尔图B队 (高清K)",[23:30] 查维斯 VS 波尔图B队 (高清K)
-https://hello.ooo0ooo.top/live/4577963.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="葡U23" tvg-name="[22:00] 本菲卡U23 VS 波尔蒂芒人U23 (高清K)",[22:00] 本菲卡U23 VS 波尔蒂芒人U23 (高清K)
-https://hello.ooo0ooo.top/live/4609555.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="葡U23" tvg-name="[22:00] 本菲卡U23 VS 波尔蒂芒人U23 (高清B)",[22:00] 本菲卡U23 VS 波尔蒂芒人U23 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4609555.m3u8?txSecret=bed73dbdb1519495cd9bf8840f5775d9&txTime=6B22B0D0
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="葡U23" tvg-name="[23:00] 维塞乌U23 VS 阿维河U23 (高清K)",[23:00] 维塞乌U23 VS 阿维河U23 (高清K)
-https://hello.ooo0ooo.top/live/4609554.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="葡U23" tvg-name="[23:00] 维塞乌U23 VS 阿维河U23 (高清B)",[23:00] 维塞乌U23 VS 阿维河U23 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4609554.m3u8?txSecret=a8ee08b4a60866b85c46d155b1351105&txTime=6B22B0D0
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="葡U23" tvg-name="[23:00] 埃什特雷拉U23 VS 吉维森特U23 (高清K)",[23:00] 埃什特雷拉U23 VS 吉维森特U23 (高清K)
-https://hello.ooo0ooo.top/live/4609556.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="葡U23" tvg-name="[23:00] 埃什特雷拉U23 VS 吉维森特U23 (高清B)",[23:00] 埃什特雷拉U23 VS 吉维森特U23 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4609556.m3u8?txSecret=2d2fc086ec16910ca732d1d01d21d2e6&txTime=6B22B0D0
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="葡U23" tvg-name="[23:00] 雷克索斯U23 VS 辛达卡拉U23 (高清K)",[23:00] 雷克索斯U23 VS 辛达卡拉U23 (高清K)
-https://hello.ooo0ooo.top/live/4609558.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="葡U23" tvg-name="[23:00] 雷克索斯U23 VS 辛达卡拉U23 (高清B)",[23:00] 雷克索斯U23 VS 辛达卡拉U23 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4609558.m3u8?txSecret=be39b182dba45f5284bf845145f0ba1b&txTime=6B22B0D0
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="葡U23" tvg-name="[23:00] 马里迪莫U23 VS 埃斯托里尔U23 (高清K)",[23:00] 马里迪莫U23 VS 埃斯托里尔U23 (高清K)
-https://hello.ooo0ooo.top/live/4609559.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="葡U23" tvg-name="[23:00] 马里迪莫U23 VS 埃斯托里尔U23 (高清B)",[23:00] 马里迪莫U23 VS 埃斯托里尔U23 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4609559.m3u8?txSecret=6b6fa3226879b4346cf419f63bbece2f&txTime=6B22B0D0
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="葡U23" tvg-name="[23:00] 维泽拉U23 VS 摩里伦斯U23 (高清K)",[23:00] 维泽拉U23 VS 摩里伦斯U23 (高清K)
-https://hello.ooo0ooo.top/live/4609733.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="葡U23" tvg-name="[23:00] 维泽拉U23 VS 摩里伦斯U23 (高清B)",[23:00] 维泽拉U23 VS 摩里伦斯U23 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4609733.m3u8?txSecret=6ba21fb281c90b6f6be194a143238c9d&txTime=6B22B0D0
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="沙特超" tvg-name="[22:50] 哈森姆 VS 胡拜尔库迪西亚 (高清K)",[22:50] 哈森姆 VS 胡拜尔库迪西亚 (高清K)
-https://hello.ooo0ooo.top/live/4599678.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="沙特超" tvg-name="[22:50] 哈森姆 VS 胡拜尔库迪西亚 (高清B)",[22:50] 哈森姆 VS 胡拜尔库迪西亚 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4599678.m3u8?txSecret=99ca3e876025faa869e15d642c13807b&txTime=6B22B0D0
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印尼丙级联赛" tvg-name="[16:00] 普尔斯邦加 VS 格勒斯克联 (高清K)",[16:00] 普尔斯邦加 VS 格勒斯克联 (高清K)
+https://hello.ooo0ooo.top/live/4679871.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印尼丙级联赛" tvg-name="[16:00] 普尔斯邦加 VS 格勒斯克联 (高清B)",[16:00] 普尔斯邦加 VS 格勒斯克联 (高清B)
+https://pul-tenm.gkykp.com/live/sd-1-4679871.m3u8?txSecret=701a5a17b6cb8724332fcb87643d9c7a&txTime=6B23AD00
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印尼丙级联赛" tvg-name="[16:00] 佩拉维 VS 班图尔 (高清K)",[16:00] 佩拉维 VS 班图尔 (高清K)
+https://hello.ooo0ooo.top/live/4679874.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印尼丙级联赛" tvg-name="[16:00] 佩拉维 VS 班图尔 (高清B)",[16:00] 佩拉维 VS 班图尔 (高清B)
+https://pul-tenm.gkykp.com/live/sd-1-4679874.m3u8?txSecret=6ca2ca6a13f58683a498641748dfce34&txTime=6B23AD00
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印尼甲" tvg-name="[16:30] 佩西加雅加达 VS 马都拉联 (高清K)",[16:30] 佩西加雅加达 VS 马都拉联 (高清K)
+https://hello.ooo0ooo.top/live/4614462.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印尼甲" tvg-name="[16:30] 佩西加雅加达 VS 马都拉联 (高清B)",[16:30] 佩西加雅加达 VS 马都拉联 (高清B)
+https://pul-tenm.gkykp.com/live/sd-1-4614462.m3u8?txSecret=de3fc845f1e708dc7c9258532bff3ce5&txTime=6B23AD00
