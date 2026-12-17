@@ -5,12 +5,12 @@
       "url": "https://120733.xyz/tvbox/video/香雅情_f0fc7d.js"
     },
     {
-      "name": "[multi_repo] Noimank多仓",
-      "url": "https://120733.xyz/tvbox/multi_repo/Noimank多仓_df011d.js"
-    },
-    {
       "name": "[multi_repo] 小盒子",
       "url": "https://120733.xyz/tvbox/multi_repo/小盒子_2241b5.json"
+    },
+    {
+      "name": "[multi_repo] Noimank多仓",
+      "url": "https://120733.xyz/tvbox/multi_repo/Noimank多仓_df011d.js"
     },
     {
       "name": "[live] 范明明",
@@ -37,48 +37,44 @@
       "url": "https://120733.xyz/tvbox/anime/komiic_40686f.json"
     },
     {
-      "name": "[anime] 包子漫画",
-      "url": "https://120733.xyz/tvbox/anime/包子漫画_4e874c.json"
+      "name": "[book] 69书源-起点",
+      "url": "https://120733.xyz/tvbox/book/69书源-起点_8ccbaf.js"
     },
     {
       "name": "[book] 番茄小说",
       "url": "https://120733.xyz/tvbox/book/番茄小说_dbfe68.js"
     },
     {
-      "name": "[book] 69书源-起点",
-      "url": "https://120733.xyz/tvbox/book/69书源-起点_8ccbaf.js"
+      "name": "[book] 漫画党福音83个",
+      "url": "https://120733.xyz/tvbox/book/漫画党福音83个_fc1182.js"
     },
     {
       "name": "[book] 三五中文网",
       "url": "https://120733.xyz/tvbox/book/三五中文网_7b7096.js"
     },
     {
-      "name": "[book] 漫画党福音83个",
-      "url": "https://120733.xyz/tvbox/book/漫画党福音83个_fc1182.js"
+      "name": "[book] 997个高质书源",
+      "url": "https://120733.xyz/tvbox/book/997个高质书源_dac320.js"
     },
     {
-      "name": "[book] 2159个综合书源",
-      "url": "https://120733.xyz/tvbox/book/2159个综合书源_c72c1a.js"
+      "name": "[anime] 包子漫画",
+      "url": "https://120733.xyz/tvbox/anime/包子漫画_4e874c.json"
     },
     {
       "name": "[book] 有声听书49个",
       "url": "https://120733.xyz/tvbox/book/有声听书49个_0a6315.js"
     },
     {
-      "name": "[book] 997个高质书源",
-      "url": "https://120733.xyz/tvbox/book/997个高质书源_dac320.js"
-    },
-    {
       "name": "[multi_repo] 游魂",
       "url": "https://120733.xyz/tvbox/multi_repo/游魂_5fce68.json"
     },
     {
-      "name": "[live] 虎牙一起看",
-      "url": "https://120733.xyz/tvbox/live/虎牙一起看_2c7bba.m3u"
-    },
-    {
       "name": "[cat_source] 牛二猫源",
       "url": "https://120733.xyz/tvbox/cat_source/牛二猫源_d341f7.js"
+    },
+    {
+      "name": "[live] 虎牙一起看",
+      "url": "https://120733.xyz/tvbox/live/虎牙一起看_2c7bba.m3u"
     },
     {
       "name": "[cat_source] 雪乃猫源",
@@ -91,6 +87,10 @@
     {
       "name": "[cat_source] Peekpili",
       "url": "https://120733.xyz/tvbox/cat_source/Peekpili_debb85.json"
+    },
+    {
+      "name": "[book] 2159个综合书源",
+      "url": "https://120733.xyz/tvbox/book/2159个综合书源_c72c1a.js"
     },
     {
       "name": "[live] 裤佬IPTV",

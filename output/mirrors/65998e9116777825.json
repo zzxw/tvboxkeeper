@@ -1,0 +1,31 @@
+{
+  "sites": [
+    {
+      "key": "csp_dummy",
+      "name": "[占位] 待填源",
+      "type": 3,
+      "api": "https://hzxswjy.github.io/tvbox-config/dummy.json",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": ""
+    }
+  ],
+  "lives": [
+    {
+      "name": "公共直播",
+      "type": 0,
+      "url": "https://hzxswjy.github.io/tvbox-config/live.txt",
+      "ua": "",
+      "epg": ""
+    }
+  ],
+  "parses": [],
+  "flags": [
+    "qq",
+    "iqiyi",
+    "youku",
+    "mgtv",
+    "bilibili"
+  ]
+}

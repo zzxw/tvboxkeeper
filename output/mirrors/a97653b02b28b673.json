@@ -1,49 +1,51 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="枪挑云巅" group-title="抖音直播",枪挑云巅 · 玩会珠宝匠
-http://pull-cold-f5.douyincdn.com/thirdgame/stream-697083142379668329_uhd/index.m3u8?expire=1798018627&sign=76f1773ed2a8a94929f47a4b89990560&volcSecret=76f1773ed2a8a94929f47a4b89990560&volcTime=1798018627&exp_hrchy=c1&major_anchor_level=common&arch_hrchy=c1&t_id=037-202612161737079A59BAC93CFA81D5092B-0zKQbb
-#EXTINF:-1 tvg-name="郑！它一个亿" group-title="抖音直播",郑！它一个亿 · 郑！他一个亿正在直播
-http://pull-hls-c11.douyincdn.com/stage/stream-120622396043690455_or4.m3u8?expire=1798018627&sign=126d3208e09fca8763c5435a9137b4c9&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-2026121617370744720ECBDCD2098D1163-NrWBGn
-#EXTINF:-1 tvg-name="广州阿桂说货车" group-title="抖音直播",广州阿桂说货车 · 重汽豪曼星蓝宁德140度重载版
-http://pull-hls-c6.douyincdn.com/stage/stream-120622385575756666_or4/index.m3u8?k=b0ea51eb875c521f&t=1798018627&major_anchor_level=common&exp_hrchy=c1&arch_hrchy=c1&t_id=037-20261216173707CBD1599731EAE2DF1888-6qNCvh
-#EXTINF:-1 tvg-name="唉" group-title="抖音直播",唉 · 混子日常
-http://pull-hs-f5.flive.douyincdn.com/game/stream-120622395573142302_or4/index.m3u8?expire=1798018628&sign=7847450ab46a14af8abd3a580746eac5&volcSecret=7847450ab46a14af8abd3a580746eac5&volcTime=1798018628&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-2026121617370753BE7770E89A53F59CE2-7TTtEQ
-#EXTINF:-1 tvg-name="no@dy" group-title="抖音直播",no@dy · 诚信直播间，互助玩抖音
-http://pull-hls-c11.douyincdn.com/stage/stream-408852767431197143_or4.m3u8?expire=1798018627&sign=da2150166e2bf1881520084ff87e7c10&arch_hrchy=c1&major_anchor_level=common&exp_hrchy=c1&t_id=037-20261216173707F81246125EC725DE95CE-WVQoNy
-#EXTINF:-1 tvg-name="小 布" group-title="抖音直播",小 布 · 小布睡觉💤
-http://pull-cold-f5.douyincdn.com/stage/stream-408852766423253845_or4/index.m3u8?expire=1798018627&sign=f6ce0ebe7c9b366101f9507f1449beb7&volcSecret=f6ce0ebe7c9b366101f9507f1449beb7&volcTime=1798018627&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-2026121617370640E7F7CF269897073104-Ypl2dI
-#EXTINF:-1 tvg-name="中国移动手机广场(向阳路店)罗芳" group-title="抖音直播",中国移动手机广场(向阳路店)罗芳 · 中国移动手机广场(向阳路店)罗
-http://pull-hls-c11.douyincdn.com/stage/stream-697083144856404439_or4.m3u8?expire=1798018628&sign=e526a6b03366eb0544f9ace1395fb343&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-20261216173707130D52501CE5F6D70A1B-s1P5av
-#EXTINF:-1 tvg-name="美坤美宸 杨杏" group-title="抖音直播",美坤美宸 杨杏 · 好多福袋领红包啦🧧
-http://pull-hls-c11.douyincdn.com/stage/stream-697083145727508951_or4.m3u8?expire=1798018628&sign=a86633bc2f14a0863568ab147dc459ec&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-2026121617370780845AC45F3BE71049B0-GOZur4
-#EXTINF:-1 tvg-name="草溪司" group-title="抖音直播",草溪司 · 抽打
-http://pull-cold-f5.douyincdn.com/thirdgame/stream-408852767297766249_uhd/index.m3u8?expire=1798018628&sign=3db9e62996e439a850ca946130da2d44&volcSecret=3db9e62996e439a850ca946130da2d44&volcTime=1798018628&arch_hrchy=c1&major_anchor_level=common&exp_hrchy=c1&t_id=037-20261216173707750AEC0E5A6239F544F0-Hb2IFY
-#EXTINF:-1 tvg-name="菲" group-title="抖音直播",菲 · L_正在直播
-http://pull-hls-c11.douyincdn.com/stage/stream-408852769045479895_or4.m3u8?expire=1798018628&sign=d6538eb3fc043f35429e94c7a1f33cc4&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-20261216173707EFCE81A00FDD971135B5-QR1t8a
-#EXTINF:-1 tvg-name="世尔顿健身会所官方号" group-title="抖音直播",世尔顿健身会所官方号 · 奈曼健身世尔顿 重磅元旦福利
-http://pull-hls-l26.douyincdn.com/stage/stream-120622392487444619_or4.m3u8?expire=6b2b9644&sign=810560e647f9d9585e7f8ce1ef313a83&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-202612161737086F840965ED6561F54B90-SUVia7
-#EXTINF:-1 tvg-name="同福爆品店全鲜道生活超市" group-title="抖音直播",同福爆品店全鲜道生活超市 · 同福爆品店全鲜道生活超市正在直
-http://pull-hls-l26.douyincdn.com/stage/stream-120622395036532875_or4.m3u8?expire=6b2b9644&sign=c544fb1eecff7d0dbd1ed74b8a5bbc0d&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261216173708CC913E2ABCCB51F6BB8C-SvGLlu
-#EXTINF:-1 tvg-name="心软的眼睛…👀" group-title="抖音直播",心软的眼睛…👀 · 心软的眼睛…👀正在直播
-http://pull-hls-t6.douyincdn.com/third/stream-408852767027233594_uhd/index.m3u8?k=55d6a082b83d6753&t=1798018628&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-2026121617370890733F5E375B72DC8CAA-uw27tQ
-#EXTINF:-1 tvg-name="🧚‍♀️卓嘎🌈" group-title="抖音直播",🧚‍♀️卓嘎🌈 · 藏语唠嗑+藏歌合唱房
-http://pull-hls-l6.douyincdn.com/radio/stream-697083148280791075_or4/index.m3u8?k=97cc47d3e2ef544a&t=1798018629&major_anchor_level=common&arch_hrchy=w1&exp_hrchy=w1&t_id=037-20261216173708829352473D1391126F9E-tGSToD
-#EXTINF:-1 tvg-name="虹桥喜铺" group-title="抖音直播",虹桥喜铺 · 虹桥超市正在直播
-http://pull-hls-l26.douyincdn.com/stage/stream-120622394639646859_or4.m3u8?expire=6b2b9645&sign=751d7dfe9719ee63787f52f39e3ab268&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261216173708008AE770C28946DA9012-el0LWp
-#EXTINF:-1 tvg-name="小儿" group-title="抖音直播",小儿 · 来聊聊天，喜欢就关注～
-http://pull-hls-l11.douyincdn.com/stage/stream-120622383969861777_or4.m3u8?expire=1798018629&sign=4f88261d1ff76d23dee5aa307a3bb1fd&arch_hrchy=w1&major_anchor_level=common&exp_hrchy=w1&t_id=037-20261216173709C4DE4EE633787BFCD689-27AuR3
-#EXTINF:-1 tvg-name="崔富贵肥牛火锅(莱阳店)" group-title="抖音直播",崔富贵肥牛火锅(莱阳店) · 福利来喽
-http://pull-hls-l26.douyincdn.com/stage/stream-408852767971475595_or4.m3u8?expire=6b2b9645&sign=41b4c8b77befde0ade736879f204a570&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261216173709CEA4B7004E25ED1E6E42-CXliu2
-#EXTINF:-1 tvg-name="合意坊·手工鲜饺官方号" group-title="抖音直播",合意坊·手工鲜饺官方号 · 进来瞧瞧直播间在干啥～
-http://pull-hls-c11.douyincdn.com/stage/stream-697083145324855767_or4.m3u8?expire=1798018629&sign=9c136af11cdc2d433063e1b1f904e89b&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612161737097B5452FDC00A7B11ECDE-TeopgB
-#EXTINF:-1 tvg-name="❤️👍舍得" group-title="抖音直播",❤️👍舍得 · 剑客正在直播
-http://pull-hls-c11.douyincdn.com/stage/stream-120622395773157847_or4.m3u8?expire=1798018629&sign=1942abf396810ffe7fa27cedb966803d&arch_hrchy=c1&major_anchor_level=common&exp_hrchy=c1&t_id=037-20261216173709D7C14332DD7CB913E9CF-Kku31C
-#EXTINF:-1 tvg-name="老九(吃丹修仙)" group-title="抖音直播",老九(吃丹修仙) · 有个高手在玩吃丹
-http://pull-hls-t11.douyincdn.com/thirdgame/stream-697083145672196923_uhd.m3u8?expire=1798018630&sign=e7f775a4e01f8e7158add4e4d2e7af00&exp_hrchy=w1&major_anchor_level=common&arch_hrchy=c2&t_id=037-202612161737098BC40E7BED697012BF12-3Rowfw
-#EXTINF:-1 tvg-name="高中数学张志君（大招速通）" group-title="抖音直播",高中数学张志君（大招速通） · 10秒速通高阶数学底层模型思维
-http://pull-hls-t13.douyincdn.com/third/stream-408852768507298618_or4.m3u8?expire=1798018630&sign=670d3e44fe9ebef8f2667736e4c91889&exp_hrchy=w1&major_anchor_level=common&arch_hrchy=w1&t_id=037-2026121617371019FE03F2E34D4FDEE26D-FTZl2m
-#EXTINF:-1 tvg-name="吃屁虫" group-title="抖音直播",吃屁虫 · 从来没有人逗笑过我
-http://pull-hs-f5.flive.douyincdn.com/game/stream-408852767835685662_or4/index.m3u8?expire=1798018630&sign=a190265da6b4fb68389cfb7b040608a9&volcSecret=a190265da6b4fb68389cfb7b040608a9&volcTime=1798018630&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261216173710C1979CD047DD3F6B0066-ELhZSS
-#EXTINF:-1 tvg-name="小阿妹" group-title="抖音直播",小阿妹 · 送过礼的主播
-http://pull-hls-l26.douyincdn.com/stage/stream-697083143983988875_or4.m3u8?expire=6b2b9646&sign=baceac34ece98a2eba8a184a1559bc4b&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261216173710982096521587C5790E49-tgaRMt
-#EXTINF:-1 tvg-name="小晗服饰h" group-title="抖音直播",小晗服饰h · 小晗服饰h正在直播
-http://pull-hls-l1.douyincdn.com/stage/stream-697083146468851742_or4/playlist.m3u8?keeptime=00093a80&wsSecret=250e5a60f790ceb2c4328b020dd7f587&wsTime=6b225bc6&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-202612161737109AB48B9872FC1387EA4F-oeIphE
+#EXTINF:-1 tvg-name="刃甲" group-title="抖音直播",刃甲 · 绝活海，没有会的！
+http://pull-hls-t13.douyincdn.com/thirdgame/stream-697087088442213179_uhd.m3u8?expire=1798077341&sign=ec9e2322d04f002b5437424fa053791a&exp_hrchy=w1&arch_hrchy=c2&major_anchor_level=common&t_id=037-2026121709554163E1A0E97BBF3E47E4B7-byl4FE
+#EXTINF:-1 tvg-name="闪灵电竞" group-title="抖音直播",闪灵电竞 · 开发啦！
+http://pull-hls-c13.douyincdn.com/stage/stream-120626331239580528_or4.m3u8?expire=1798077341&sign=6fbcbb3cde7ceb3d14a86cc184ad95ca&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612170955413C64C756DB6AC86E27E9-vrfwPK
+#EXTINF:-1 tvg-name="艾语灯饰" group-title="抖音直播",艾语灯饰 · 进来选“铭博”品牌小吊灯
+http://pull-hls-l11.douyincdn.com/stage/stream-697087085356515473_or4.m3u8?expire=1798077341&sign=bc4b86e0842ad8ec756cfeab8e678044&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-2026121709554166987862AFCE122CCB44-ua2cvq
+#EXTINF:-1 tvg-name="樱桃🍒" group-title="抖音直播",樱桃🍒 · 有个黄金梦
+http://pull-cold-f5.douyincdn.com/stage/stream-697087085293339477_or4/index.m3u8?expire=1798077342&sign=c797fc92049ff030902e2bf2eb224d0d&volcSecret=c797fc92049ff030902e2bf2eb224d0d&volcTime=1798077342&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612170955418DCF913E267C062145D3-tHy1X3
+#EXTINF:-1 tvg-name="佳佳." group-title="抖音直播",佳佳. · 小娘子正在直播
+http://pull-hls-l26.douyincdn.com/stage/stream-120626332983623819_or4.m3u8?expire=6b2c7b9e&sign=0023cbe9d62357b2645511ec406b0c0e&major_anchor_level=common&arch_hrchy=w1&exp_hrchy=w1&t_id=037-20261217095542DF8DDC72AAD85E4BEEB1-WeNmEn
+#EXTINF:-1 tvg-name="不离不弃" group-title="抖音直播",不离不弃 · 不离不弃正在直播
+http://pull-cold-f5.douyincdn.com/stage/stream-408856712761049941_or4/index.m3u8?expire=1798077341&sign=a1330c4bf73dc6ce912dab8aed7879e6&volcSecret=a1330c4bf73dc6ce912dab8aed7879e6&volcTime=1798077341&major_anchor_level=common&arch_hrchy=c1&exp_hrchy=c1&t_id=037-20261217095541FE93F3FCC8B72C4BAAAB-uSIzdu
+#EXTINF:-1 tvg-name="Cs2.水淼" group-title="抖音直播",Cs2.水淼 · 播给铃铃老婆看
+http://pull-hls-d11.douyincdn.com/thirdgame/stream-408856710680675206_uhd.m3u8?expire=1798077343&sign=a76149c5ddf0e292c8963979f0968df6&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-20261217095542090D7861234AD820AD16-i7WHi5
+#EXTINF:-1 tvg-name="🍓心定万事安·🍅" group-title="抖音直播",🍓心定万事安·🍅 · 猫咪森林正在直播
+http://pull-hls-l6.douyincdn.com/radio/stream-697087087036596259_or4/index.m3u8?k=3ce804ae18b5efdf&t=1798077342&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261217095542759DBA9D1795334655F5-RnSDDA
+#EXTINF:-1 tvg-name="麦子姐妹轻奢女装" group-title="抖音直播",麦子姐妹轻奢女装 · 深圳南油真丝源头工厂，真丝防晒、真丝连衣裙断码捡漏！
+http://pull-x2-f5-hls.douyincdn.com/third/stream-120626332112781995_uhd/index.m3u8?expire=1798077342&sign=a0f972eb30f8dbd7aa92eac23ff5db7d&volcSecret=a0f972eb30f8dbd7aa92eac23ff5db7d&volcTime=1798077342&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261217095542286CC024BF8B076C15F0-8CsYnM
+#EXTINF:-1 tvg-name="美丽一生" group-title="抖音直播",美丽一生 · 欢迎大家走进直播间～
+http://pull-hls-c6.douyincdn.com/stage/stream-408856708267901818_or4/index.m3u8?k=b9ad5d689cc20c11&t=1798077342&arch_hrchy=c1&major_anchor_level=common&exp_hrchy=c1&t_id=037-20261217095542427243C2D000C7537751-XbndKy
+#EXTINF:-1 tvg-name="一颗甜桃🍑" group-title="抖音直播",一颗甜桃🍑 · 想离婚
+http://pull-hls-l1.douyincdn.com/stage/stream-120626329638928414_or4/playlist.m3u8?keeptime=00093a80&wsSecret=82abb7ecd40650b9213156d951456ed5&wsTime=6b234120&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-2026121709554229834A1E2D39982D23B8-1sGyed
+#EXTINF:-1 tvg-name="草原雄鹰" group-title="抖音直播",草原雄鹰 · 蔚兰天空正在直播
+http://pull-hls-c11.douyincdn.com/stage/stream-408856705919877591_or4.m3u8?expire=1798077343&sign=8b0e6b55b944fafd9345847094b278a1&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-20261217095542A5809D8A4015A39912E2-mrx8Eg
+#EXTINF:-1 tvg-name="月月找翡翠I" group-title="抖音直播",月月找翡翠I · 月月在万兴隆翡翠市场走播代购！
+http://pull-hls-t95.douyincdn.com/stage/stream-408856708735042359_or4.m3u8?expire=1798077343&sign=86659053a16714626971b857857da137&major_anchor_level=common&arch_hrchy=w1&exp_hrchy=w1&t_id=037-2026121709554288BFAFB0F1CEAD240038-6AUdFn
+#EXTINF:-1 tvg-name="风华正茂" group-title="抖音直播",风华正茂 · 43岁  独居
+http://pull-cold-f5.douyincdn.com/stage/stream-697087088374842197_or4/index.m3u8?expire=1798077343&sign=e1de9c9aafe5034a3c09e89535ee3036&volcSecret=e1de9c9aafe5034a3c09e89535ee3036&volcTime=1798077343&arch_hrchy=c1&major_anchor_level=common&exp_hrchy=c1&t_id=037-202612170955439F735C636CCB3782609D-ImTDmH
+#EXTINF:-1 tvg-name="雅丽家" group-title="抖音直播",雅丽家 · 防污耐脏袖套
+http://pull-hls-l13.douyincdn.com/third/stream-120626331443790611_or4.m3u8?expire=1798077343&sign=54619d4a931dd443de8f9d2c3e9d476a&exp_hrchy=w1&arch_hrchy=c2&major_anchor_level=common&t_id=037-20261217095543C070C532D4EE562FB82B-6WTHhi
+#EXTINF:-1 tvg-name="深圳观澜精鹰高尔夫店" group-title="抖音直播",深圳观澜精鹰高尔夫店 · 深圳观澜精鹰高尔夫店正在直播
+http://pull-hls-l26.douyincdn.com/stage/stream-697087083207721099_or4.m3u8?expire=6b2c7ba0&sign=a13a69385b87b74577d918fd32e8a1c0&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261217095543D667F4BBA992704D4969-qolmKY
+#EXTINF:-1 tvg-name="大婷" group-title="抖音直播",大婷 · 06嫁99 结婚一年
+http://pull-hls-l13.douyincdn.com/stage/stream-120626335741903288_or4.m3u8?expire=1798077343&sign=020eb9804c586996140d1ff9ae15a442&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=w1&t_id=037-20261217095543D695ECB29BF2FB65159B-umHYrF
+#EXTINF:-1 tvg-name="启佑营地-儿童户外研学" group-title="抖音直播",启佑营地-儿童户外研学 · 就差你家孩子没有报名啦！！
+http://pull-hls-t1.douyincdn.com/stage/stream-697087084617007927_or4/playlist.m3u8?keeptime=00093a80&wsSecret=0ebdf879f3123acdee74670fa0d94e0f&wsTime=6b234120&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261217095543AB3FE11FB37173296B9B-ZGeQhJ
+#EXTINF:-1 tvg-name="河北耕云飞训" group-title="抖音直播",河北耕云飞训 · 河北耕云飞训正在直播
+http://pull-hls-c13.douyincdn.com/stage/stream-408856706789409648_or4.m3u8?expire=1798077344&sign=50f664fa7523a8f17ec2c2f82b25b604&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612170955448DC9DE402B5DBA8A4CFF-QMXINH
+#EXTINF:-1 tvg-name="汐妈养猫记" group-title="抖音直播",汐妈养猫记 · 喜欢猫咪的进
+http://pull-hs-f5.flive.douyincdn.com/stage/stream-120626331246133930_or4/index.m3u8?expire=1798077344&sign=62433d0d712ba3aa77209bf14f7a33a1&volcSecret=62433d0d712ba3aa77209bf14f7a33a1&volcTime=1798077344&exp_hrchy=w1&major_anchor_level=common&arch_hrchy=w1&t_id=037-202612170955448C6CBBBE0A2E2A2423AD-C4ujy9
+#EXTINF:-1 tvg-name="海南三亚冰冰米卡2号主播" group-title="抖音直播",海南三亚冰冰米卡2号主播 · 海南三亚直播冰冰正在直播
+http://pull-hls-t95.douyincdn.com/stage/stream-120626335612404535_or4.m3u8?expire=1798077344&sign=359770ce378d2e0113424d83020d465d&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-202612170955446DFAFD716EAF7D5D938E-dJCWAB
+#EXTINF:-1 tvg-name="榛子" group-title="抖音直播",榛子 · 随波逐流🎊正在直播
+http://pull-hls-l13.douyincdn.com/stage/stream-697087083810390456_or4.m3u8?expire=1798077344&sign=2302e70609ad3aba0898dcb785230391&exp_hrchy=c1&major_anchor_level=common&arch_hrchy=c1&t_id=037-202612170955448D3F9B5D0274E7579A07-myLdCB
+#EXTINF:-1 tvg-name="宁夏奇瑞开盛婷宝宝" group-title="抖音直播",宁夏奇瑞开盛婷宝宝 · 宁夏奇瑞开盛员工内部正在直播
+http://pull-hls-c11.douyincdn.com/stage/stream-697087084816761303_or4.m3u8?expire=1798077345&sign=4fd080d37b15dc94a4717f1e28cdc5aa&arch_hrchy=c1&major_anchor_level=common&exp_hrchy=c1&t_id=037-20261217095544D12B1160AF24F54665C1-zPGwJH
+#EXTINF:-1 tvg-name="九盛店小武" group-title="抖音直播",九盛店小武 · 现炒的瓜子，花生。就是香……
+http://pull-hls-c26.douyincdn.com/stage/stream-697087083415077735_or4.m3u8?expire=6b2c7ba1&sign=5879cc3c21808994b5c35c98113d6ae8&arch_hrchy=c1&major_anchor_level=common&exp_hrchy=c1&t_id=037-20261217095545A245F84A11B2BC2062EC-x6vjTK
+#EXTINF:-1 tvg-name="Asld" group-title="抖音直播",Asld · 还是疼的话就吃几颗布洛芬
+http://pull-hls-l1.douyincdn.com/game/stream-408856712428388405_or4/playlist.m3u8?keeptime=00093a80&wsSecret=3fe4cf258f230c46c544ee3c268f013f&wsTime=6b234121&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=w1&t_id=037-2026121709554425F54F0C7486155951CE-b2K5Lo
