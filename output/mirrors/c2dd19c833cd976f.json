@@ -42,6 +42,10 @@
       "name": "qist/367"
     },
     {
+      "url": "https://cdn.jsdelivr.net/gh/cluntop/tvbox@main/box.json",
+      "name": "cluntop/box"
+    },
+    {
       "url": "https://cdn.jsdelivr.net/gh/cluntop/tvbox@main/fun.json",
       "name": "cluntop/fun"
     },
