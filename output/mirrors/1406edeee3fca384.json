@@ -1,8 +1,0 @@
-{
-  "urls": [
-    {
-      "name": "全量聚合（已去重·按实测速度排序）",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/hesanyue50-lang/tvbox-config/main/sources/all.json"
-    }
-  ]
-}
