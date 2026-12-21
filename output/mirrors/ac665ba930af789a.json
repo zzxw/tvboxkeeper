@@ -163,9 +163,11 @@ http://129.204.52.87:1800/738910914
 http://129.204.52.87:1800/961023778
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="http://129.204.52.87:1800/logo-cache/dff711496f3a5a1526d1.webp?v=1797523811701&from=source" group-title="卫视",黑龙江卫视
 http://129.204.52.87:1800/738906901
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="http://129.204.52.87:1800/logo-pack/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png?v=4ef167dc0d" group-title="卫视",湖南卫视4K
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="http://129.204.52.87:1800/logo-pack/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png?v=4ef167dc0d" catchup="none" group-title="卫视",湖南卫视
+http://192.187.124.34:81/live/hnws4k.m3u8
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="http://129.204.52.87:1800/logo-pack/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png?v=4ef167dc0d" catchup="none" group-title="卫视",湖南卫视
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="http://129.204.52.87:1800/logo-pack/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png?v=0aaa78a90a" group-title="卫视",浙江卫视4K
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="http://129.204.52.87:1800/logo-pack/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png?v=0aaa78a90a" catchup="none" group-title="卫视",浙江卫视
 http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 #EXTINF:-1 tvg-id="CCTV1综合" tvg-name="CCTV1综合" tvg-logo="http://129.204.52.87:1800/logo-cache/af828afc94a335d9679f.webp?v=1797523811701&from=source" group-title="央视",CCTV1综合
 http://129.204.52.87:1800/608807420
@@ -255,10 +257,6 @@ http://129.204.52.87:1800/relay/gdtv-94.m3u8
 http://129.204.52.87:1800/relay/gdtv-99.m3u8
 #EXTINF:-1 tvg-id="GRTN生活" tvg-name="GRTN生活" tvg-logo="http://129.204.52.87:1800/logo-cache/f86f4f256d872f9ac63c.png?v=1797523811701&from=source" group-title="广东",GRTN生活
 http://129.204.52.87:1800/relay/gdtv-102.m3u8
-#EXTINF:-1 tvg-id="广东体育 · 【爱汕跑 更美好】2026汕头马拉松" tvg-name="广东体育 · 【爱汕跑 更美好】2026汕头马拉松" tvg-logo="" catchup="none" group-title="广东",广东体育 · 【爱汕跑 更美好】2026汕头马拉松
-http://129.204.52.87:1800/relay/gdsport-event-121463.m3u8
-#EXTINF:-1 tvg-id="广东体育 · 2026年广州马拉松赛" tvg-name="广东体育 · 2026年广州马拉松赛" tvg-logo="" catchup="none" group-title="广东",广东体育 · 2026年广州马拉松赛
-http://129.204.52.87:1800/relay/gdsport-event-121503.m3u8
 #EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="http://129.204.52.87:1800/logo-cache/ef7e8b64838397475411.jpg?v=1797523811701&from=source" group-title="广东",广州综合
 http://129.204.52.87:1800/gztv-3001
 #EXTINF:-1 tvg-id="广州新闻" tvg-name="广州新闻" tvg-logo="http://129.204.52.87:1800/logo-cache/f10617a14c013d815e05.jpg?v=1797523811701&from=source" group-title="广东",广州新闻
@@ -305,10 +303,6 @@ http://129.204.52.87:1800/proxy/jstv-665.m3u8
 http://129.204.52.87:1800/proxy/anhui-zytytv.m3u8
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="http://129.204.52.87:1800/logo-cache/a68968a4a253f818c44b.png?v=1797523811701&from=source" group-title="体育",广东体育
 http://129.204.52.87:1800/relay/gdtv-47.m3u8
-#EXTINF:-1 tvg-id="广东体育 · 【爱汕跑 更美好】2026汕头马拉松" tvg-name="广东体育 · 【爱汕跑 更美好】2026汕头马拉松" tvg-logo="" catchup="none" group-title="体育",广东体育 · 【爱汕跑 更美好】2026汕头马拉松
-http://129.204.52.87:1800/relay/gdsport-event-121463.m3u8
-#EXTINF:-1 tvg-id="广东体育 · 2026年广州马拉松赛" tvg-name="广东体育 · 2026年广州马拉松赛" tvg-logo="" catchup="none" group-title="体育",广东体育 · 2026年广州马拉松赛
-http://129.204.52.87:1800/relay/gdsport-event-121503.m3u8
 #EXTINF:-1 tvg-id="福建文旅体育" tvg-name="福建文旅体育" tvg-logo="http://129.204.52.87:1800/logo-cache/335059e07f510b82b075.png?v=1797523811701&from=source" group-title="体育",福建文旅体育
 http://129.204.52.87:1800/relay/fjtv-province-665248752898248704.m3u8
 #EXTINF:-1 tvg-id="河北文旅体育" tvg-name="河北文旅体育" tvg-logo="http://129.204.52.87:1800/logo-cache/b8066eb66aa36e27b84a.png?v=1797523811701&from=source" group-title="体育",河北文旅体育
@@ -323,7 +317,7 @@ http://129.204.52.87:1800/proxy/tianjin-sports.m3u8
 http://129.204.52.87:1800/relay/xjtv-7.m3u8
 #EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="http://129.204.52.87:1800/logo-cache/f41c08724785acf0e7f3.png?v=1797523811701&from=source" group-title="体育",五星体育
 http://129.204.52.87:1800/proxy/kankanews-10.m3u8
-#EXTINF:-1 tvg-id="纬来体育" tvg-name="纬来体育" tvg-logo="http://129.204.52.87:1800/logo-pack/%E7%BA%AC%E6%9D%A5%E4%BD%93%E8%82%B2.png?v=a938e616dd" group-title="体育",纬来体育
+#EXTINF:-1 tvg-id="纬来体育" tvg-name="纬来体育" tvg-logo="http://129.204.52.87:1800/logo-pack/%E7%BA%AC%E6%9D%A5%E4%BD%93%E8%82%B2.png?v=a938e616dd" catchup="none" group-title="体育",纬来体育
 https://hlsz.yjjcfw.com/live/vl.m3u8?expire=1786948372&sign=2e4a56b89fe644db147552011f972714
 #EXTINF:-1 tvg-id="World Poker Tour" tvg-name="World Poker Tour" tvg-logo="http://129.204.52.87:1800/logo-pack/World%20Poker%20Tour.png?v=b0f6ec45dc" catchup="none" group-title="体育",World Poker Tour
 http://129.204.52.87:1800/relay/cp-52a527eb01547452.m3u8
@@ -493,9 +487,9 @@ http://129.204.52.87:1800/relay/cztv-104.m3u8
 http://129.204.52.87:1800/proxy/qingdao-5.m3u8
 #EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://129.204.52.87:1800/logo-cache/85bde19fc110ec138a4a.png?v=1797523811701&from=source" catchup="none" group-title="教育",天津教育
 http://129.204.52.87:1800/proxy/tianjin-education.m3u8
-#EXTINF:-1 tvg-id="电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬" tvg-name="电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬" tvg-logo="http://129.204.52.87:1800/logo-cache/c8301cf8822717f3a48e.jpg?v=1797086194177&from=source" catchup="none" group-title="抖音",电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬
+#EXTINF:-1 tvg-id="电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬" tvg-name="电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬" tvg-logo="http://129.204.52.87:1800/logo-cache/748686e2617d16dba4e0.jpg?v=1797610209286&from=source" catchup="none" group-title="抖音",电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬
 http://129.204.52.87:1800/douyinfilm-232551178364
-#EXTINF:-1 tvg-id="【周星星】星爷经典不间断" tvg-name="【周星星】星爷经典不间断" tvg-logo="https://live-cover.msstatic.com/huyalive/1394575534-1394575534-5989656310331736064-2789274524-10057-A-0-1/20261220075455.jpg" group-title="虎牙",【周星星】星爷经典不间断
+#EXTINF:-1 tvg-id="【周星星】星爷经典不间断" tvg-name="【周星星】星爷经典不间断" tvg-logo="https://live-cover.msstatic.com/huyalive/1394575534-1394575534-5989656310331736064-2789274524-10057-A-0-1/20261221081455.jpg" group-title="虎牙",【周星星】星爷经典不间断
 http://129.204.52.87:1800/relay/huya-11342412.m3u8
 #EXTINF:-1 tvg-id="YTN News" tvg-name="YTN News" tvg-logo="http://129.204.52.87:1800/logo-cache/e0822ac6bd8d8917288e.jpg?v=1797523811701&from=source" catchup="none" group-title="韩国",YTN News
 http://129.204.52.87:1800/proxy/asian-live-ytn.m3u8
@@ -643,6 +637,8 @@ http://129.204.52.87:1800/proxy/anhui-zytytv.m3u8
 http://129.204.52.87:1800/proxy/anhui-gjtv.m3u8
 #EXTINF:-1 tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://129.204.52.87:1800/logo-cache/3628e27ccafd22199cd0.jpg?v=1797523811701&from=source" catchup="none" group-title="重庆",CQTV新闻
 http://129.204.52.87:1800/proxy/chongqing-6.m3u8
+#EXTINF:-1 tvg-id="正直播丨路况观察" tvg-name="正直播丨路况观察" tvg-logo="https://kscgc.scgchc.com/live/image/2026/12/18/1797577403526_yJMPyfcD.jpg" catchup="none" group-title="四川",正直播丨路况观察
+http://129.204.52.87:1800/proxy/sichuan-live-2133820453091323906.m3u8
 #EXTINF:-1 tvg-id="成都新闻综合" tvg-name="成都新闻综合" tvg-logo="http://129.204.52.87:1800/logo-cache/5075a718119f0e1812a4.png?v=1796913399254&from=source" catchup="none" group-title="四川",成都新闻综合
 http://129.204.52.87:1800/chengdu-cdtv1
 #EXTINF:-1 tvg-id="成都经济资讯" tvg-name="成都经济资讯" tvg-logo="http://129.204.52.87:1800/logo-cache/161631a3131b73991df3.png?v=1796913399254&from=source" catchup="none" group-title="四川",成都经济资讯
@@ -753,8 +749,6 @@ http://129.204.52.87:1800/proxy/dalian-7.m3u8
 http://129.204.52.87:1800/proxy/dalian-8.m3u8
 #EXTINF:-1 tvg-id="大连文体" tvg-name="大连文体" tvg-logo="http://129.204.52.87:1800/logo-cache/cd8f3b2927a73b809b8d.jpg?v=1797523811701&from=source" group-title="辽宁",大连文体
 http://129.204.52.87:1800/proxy/dalian-9.m3u8
-#EXTINF:-1 tvg-id="辽宁都市" tvg-name="辽宁都市" tvg-logo="http://129.204.52.87:1800/logo-cache/3e9f8210a1ab404b8e28.jpg?v=1795079336489&from=source" group-title="辽宁",辽宁都市
-http://129.204.52.87:1800/proxy/liaoning-10d3de0d03c62e85a1a281bbde8b6952.m3u8
 #EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="http://129.204.52.87:1800/logo-cache/a0e4c07403eccc043c01.jpg?v=1797523811701&from=source" group-title="辽宁",辽宁影视剧
 http://129.204.52.87:1800/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="http://129.204.52.87:1800/logo-cache/d20982fa32498971bf7f.jpg?v=1797523811701&from=source" group-title="辽宁",家庭理财
@@ -826,21 +820,21 @@ http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 tvg-id="福州少儿" tvg-name="福州少儿" tvg-logo="http://129.204.52.87:1800/logo-cache/b0a740ca9074581f516e.jpg?v=1797523811701&from=source" group-title="福建",福州少儿
 http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 #EXTINF:-1 tvg-id="漳州新闻综合" tvg-name="漳州新闻综合" tvg-logo="http://129.204.52.87:1800/logo-cache/c5f7042f9511c48bf09c.jpg?v=1797523811701&from=source" group-title="福建",漳州新闻综合
-https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=97ae4ab31797717798
+https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=a63fa9ea1797804798
 #EXTINF:-1 tvg-id="三明综合" tvg-name="三明综合" tvg-logo="http://129.204.52.87:1800/logo-cache/f2cbaf10f364852c4fbc.jpg?v=1797523811701&from=source" group-title="福建",三明综合
-https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=6c5150e81797717798
+https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=7161bb041797804798
 #EXTINF:-1 tvg-id="泉州新闻综合" tvg-name="泉州新闻综合" tvg-logo="http://129.204.52.87:1800/logo-cache/5d28759b9d15461e5330.jpg?v=1797523811701&from=source" group-title="福建",泉州新闻综合
-https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=474f83c81797717798
+https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=83680e571797804798
 #EXTINF:-1 tvg-id="南平综合" tvg-name="南平综合" tvg-logo="http://129.204.52.87:1800/logo-cache/963a3a386481159c03d9.png?v=1797523811701&from=source" group-title="福建",南平综合
-https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=75ee366f1797717798
+https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=45c8aecd1797804798
 #EXTINF:-1 tvg-id="龙岩综合" tvg-name="龙岩综合" tvg-logo="http://129.204.52.87:1800/logo-cache/e6ce208cbee0695d8ce8.jpg?v=1797523811701&from=source" group-title="福建",龙岩综合
-https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=c3243f5c1797717798
+https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=6402c5561797804798
 #EXTINF:-1 tvg-id="莆田新闻综合" tvg-name="莆田新闻综合" tvg-logo="http://129.204.52.87:1800/logo-cache/14367d692af06b1d9e12.jpg?v=1797523811701&from=source" group-title="福建",莆田新闻综合
-https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=9413e4a11797717798
+https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=c5ec28c91797804798
 #EXTINF:-1 tvg-id="平潭综合" tvg-name="平潭综合" tvg-logo="http://129.204.52.87:1800/logo-cache/11c2f38ecec0146bed38.jpg?v=1797523811701&from=source" group-title="福建",平潭综合
-https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=f39d27fb1797717798
+https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=f9967dc21797804798
 #EXTINF:-1 tvg-id="宁德新闻综合" tvg-name="宁德新闻综合" tvg-logo="http://129.204.52.87:1800/logo-cache/72ea501ea3fa7786cf79.jpg?v=1797523811701&from=source" group-title="福建",宁德新闻综合
-https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=89eb60631797717798
+https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=e0e9fe531797804798
 #EXTINF:-1 tvg-id="泉州新闻综合" tvg-name="泉州新闻综合" tvg-logo="http://129.204.52.87:1800/logo-cache/33f3595e54bb29198114.jpg?v=1797523811701&from=source" catchup="none" group-title="福建",泉州新闻综合
 http://129.204.52.87:1800/proxy/quanzhou-news-tv.m3u8
 #EXTINF:-1 tvg-id="泉州闽南语" tvg-name="泉州闽南语" tvg-logo="http://129.204.52.87:1800/logo-cache/9f643d30362fbf92ae55.jpg?v=1797523811701&from=source" catchup="none" group-title="福建",泉州闽南语
@@ -1285,7 +1279,7 @@ http://211.72.174.95:8112/0.ts
 rtmp://f13h.mine.nu/sat/tv771
 #EXTINF:-1 tvg-id="纬来育乐" tvg-name="纬来育乐" tvg-logo="http://129.204.52.87:1800/logo-cache/5aa3eba74ee0dff29a3b.png?v=1797546984798&from=source" catchup="none" group-title="台湾",纬来育乐
 rtmp://f13h.mine.nu/sat/tv701
-#EXTINF:-1 tvg-id="─「 橙記 最人气港剧间 」─" tvg-name="─「 橙記 最人气港剧间 」─" tvg-logo="https://rpic.douyucdn.cn/asrpic/261220/4549169_src_0739.avif/dy1" group-title="斗鱼",─「 橙記 最人气港剧间 」─
+#EXTINF:-1 tvg-id="─「 橙記 最人气港剧间 」─" tvg-name="─「 橙記 最人气港剧间 」─" tvg-logo="https://rpic.douyucdn.cn/asrpic/261221/4549169_src_0814.avif/dy1" group-title="斗鱼",─「 橙記 最人气港剧间 」─
 http://129.204.52.87:1800/relay/douyu-4549169.m3u8
 #EXTINF:-1 tvg-id="上视新闻综合" tvg-name="上视新闻综合" tvg-logo="http://129.204.52.87:1800/logo-cache/05f2f915966622507aca.webp?v=1797316592022&from=source" group-title="新闻",上视新闻综合
 http://129.204.52.87:1800/651632657
