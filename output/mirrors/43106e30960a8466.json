@@ -1,6 +1,6 @@
 {
  "name": "妞妞",
- "notice": "妞妞 · 332 个站点 · 每日更新 2026-12-20",
+ "notice": "妞妞 · 332 个站点 · 每日更新 2026-12-22",
  "logo": "https://cdn.jsdelivr.net/gh/zknjjjx/tvbox@main/assets/logo.png",
  "wallpaper": "https://cdn.jsdelivr.net/gh/zknjjjx/tvbox@main/assets/wallpaper.jpg",
  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb",
@@ -596,7 +596,7 @@
    "api": "csp_YGP",
    "playerType": 2,
    "searchable": 0,
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_d6d5e463",
@@ -613,7 +613,7 @@
    "quickSearch": 0,
    "changeable": 0,
    "ext": "game",
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_5d815c88",
@@ -633,7 +633,7 @@
     },
     "url_key": "FeiMaoUC"
    },
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_8297dd93",
@@ -657,7 +657,7 @@
     },
     "url_key": "Duopan2"
    },
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_c8fec171",
@@ -665,7 +665,7 @@
    "type": 3,
    "api": "csp_AppRJ",
    "ext": "http://v.rbotv.cn",
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_cee01e5f",
@@ -683,7 +683,7 @@
     "version": "1.0.0.3",
     "decrypt": "0"
    },
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_72f78136",
@@ -691,7 +691,7 @@
    "type": 3,
    "api": "csp_AppQi",
    "ext": "http://103.217.190.91:5566|hagYExMdMkeWfemK",
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_9b4daa66",
@@ -709,7 +709,7 @@
     "version": "6.0.0.1",
     "decrypt": "1"
    },
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_e490c529",
@@ -727,7 +727,7 @@
     "version": "3.0.0.7",
     "decrypt": "0"
    },
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_8a3d518b",
@@ -745,14 +745,14 @@
     "version": "3.0.2.4",
     "decrypt": "1"
    },
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_c9f7730e",
    "name": "韩圈",
    "type": 3,
    "api": "csp_Hxq",
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_f99ca921",
@@ -762,7 +762,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_c796e04d",
@@ -772,7 +772,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_23c9f2d1",
@@ -780,21 +780,21 @@
    "type": 3,
    "api": "csp_Jpys",
    "ext": "https://m.vv3nwjk.com",
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_500e02a3",
    "name": "天鹅",
    "type": 3,
    "api": "csp_AppTe",
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_88e209b8",
    "name": "云播┃影视",
    "type": 3,
    "api": "csp_Tvyb",
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_15395749",
@@ -803,14 +803,14 @@
    "api": "csp_SaoHuo",
    "playerType": 2,
    "ext": "https://shdy5.us",
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_8641e3f1",
    "name": "360┃官源",
    "type": 3,
    "api": "csp_SP360",
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_9e4bed57",
@@ -826,7 +826,7 @@
     "type": "rect",
     "ratio": 1.333
    },
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_303b3ecf",
@@ -835,7 +835,7 @@
    "playerType": "2",
    "api": "csp_Dm84",
    "ext": "https://dm84.net",
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_bc19610c",
@@ -843,7 +843,7 @@
    "type": 3,
    "api": "csp_AppGet",
    "ext": "https://www.cyfz.top|e72cdfd629e8895d",
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_3e960815",
@@ -851,7 +851,7 @@
    "type": 3,
    "api": "csp_AppGet",
    "ext": "https://app.omofun1.top|66dc309cbeeca454",
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_150d8cc2",
@@ -861,7 +861,7 @@
    "quickSearch": 0,
    "changeable": 0,
    "ext": " http://www.yyugg.com|play ",
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_1aefc1c4",
@@ -877,7 +877,7 @@
      }
     ]
    },
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_812b9fd8",
@@ -891,7 +891,7 @@
    "style": {
     "type": "list"
    },
-   "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎"
+   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
    "key": "nn_4fe0d5f0",
