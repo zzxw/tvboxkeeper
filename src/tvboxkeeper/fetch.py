@@ -155,10 +155,11 @@ async def fetch(
                             latency_ms=latency,
                             error="" if status < 400 else f"HTTP {status}",
                         )
-        except httpx.InvalidURL as exc:
-            # URL 本身非法（如 host:1935:1935）：重试没有意义，直接判失败。
-            # InvalidURL 不是 HTTPError 子类，必须单独捕获，否则单条脏 URL
-            # 会让整个 asyncio.gather 抛异常、中断整批跑批。
+        except (httpx.InvalidURL, UnicodeError) as exc:
+            # URL 本身非法（如 host:1935:1935 或主机名含 emoji 等非法 IDNA 码点）：
+            # 重试没有意义，直接判失败。InvalidURL 不是 HTTPError 子类，
+            # idna.InvalidCodepoint 是 UnicodeError 子类，都不在下面的捕获范围，
+            # 必须单独拦下，否则单条脏 URL 会让整个 asyncio.gather 抛异常、中断整批跑批。
             return FetchResult(url=url, status=0,
                                latency_ms=int((time.monotonic() - start) * 1000),
                                error=f"{type(exc).__name__}: {exc}")

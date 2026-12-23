@@ -26,6 +26,23 @@ def test_invalid_port_does_not_raise():
     assert res.content == b""
 
 
+def test_invalid_idna_host_does_not_raise():
+    """主机名含非法 IDNA 码点（emoji）时只返回失败结果，不能抛异常。"""
+
+    async def inner():
+        async with httpx.AsyncClient(
+                transport=httpx.MockTransport(_no_request)) as client:
+            return await fetch(client, asyncio.Semaphore(1),
+                               "http://b9装🆑9b.example/c.json",
+                               max_bytes=1024, timeout=1, retries=2)
+
+    res = asyncio.run(inner())
+    assert res.status == 0
+    # httpx 版本不同：可能抛 InvalidURL（已包装）或 idna.InvalidCodepoint
+    assert res.error.startswith(("InvalidURL", "InvalidCodepoint"))
+    assert res.content == b""
+
+
 def test_valid_url_still_fetches():
     async def inner():
         async with httpx.AsyncClient(transport=httpx.MockTransport(

@@ -188,18 +188,30 @@ async def check_source(
     if level in ("L2", "L3"):
         probes = info.probes[: settings["validate"]["max_probes"]]
         if probes:
-            out.probes = list(await asyncio.gather(
+            results = await asyncio.gather(
                 *(_probe(client, sem, u, kind, settings,
-                         md5=info.jar_md5.get(u)) for kind, u in probes)
-            ))
+                         md5=info.jar_md5.get(u)) for kind, u in probes),
+                return_exceptions=True,
+            )
+            # 单个子资源探测异常只记失败项，不能拖垮整源/整批
+            out.probes = [
+                r if isinstance(r, ProbeResult) else ProbeResult(
+                    url=u, kind=kind, status=0,
+                    error=f"{type(r).__name__}: {r}")
+                for (kind, u), r in zip(probes, results)
+            ]
             out.level = "L2"
     if level == "L3":
         l3 = settings["validate"].get("l3") or {}
         apis = info.site_apis[: l3.get("sample_sites", 3)]
         if apis:
             results = await asyncio.gather(
-                *(_probe_site_api(client, sem, a, settings) for a in apis))
-            out.l3_tested = len(results)
-            out.l3_ok = sum(ok for ok, _ in results)
+                *(_probe_site_api(client, sem, a, settings) for a in apis),
+                return_exceptions=True,
+            )
+            pairs = [r if isinstance(r, tuple) else (0, a)
+                     for a, r in zip(apis, results)]
+            out.l3_tested = len(pairs)
+            out.l3_ok = sum(ok for ok, _ in pairs)
             out.level = "L3"
     return out

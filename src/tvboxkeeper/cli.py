@@ -175,11 +175,17 @@ async def _run_checks(reg: Registry, settings: dict, rows: list[dict]) -> list:
 
     async def _batch(client: httpx.AsyncClient, items: list[dict]) -> list:
         async def _one(item: dict):
-            async with host_gate.slot(item["url"]):
-                return await validate_mod.check_source(
-                    client, sem, item["url"], settings,
-                    level="L3" if item["url"] in l3_urls else "",
-                    prev=prev_map.get(item["url"]))
+            try:
+                async with host_gate.slot(item["url"]):
+                    return await validate_mod.check_source(
+                        client, sem, item["url"], settings,
+                        level="L3" if item["url"] in l3_urls else "",
+                        prev=prev_map.get(item["url"]))
+            except Exception as exc:
+                # 单源异常（含脏 URL 的意外异常）只记录并跳过，不能拖垮整批
+                typer.echo(
+                    f"  [体检异常] {item['url']}: {type(exc).__name__}: {exc}")
+                return None
 
         return await asyncio.gather(*(_one(item) for item in items))
 
@@ -191,8 +197,9 @@ async def _run_checks(reg: Registry, settings: dict, rows: list[dict]) -> list:
                 typer.echo(f"  时间预算用尽，剩余 {len(urls) - i} 个源本轮跳过。")
                 break
             chunk = urls[i:i + batch_size]
-            out.extend(await _batch(client, [{"url": u} for u in chunk]))
-            typer.echo(f"  体检进度 {len(out)}/{len(urls)}")
+            done = await _batch(client, [{"url": u} for u in chunk])
+            out.extend(o for o in done if o is not None)
+            typer.echo(f"  体检进度 {min(i + batch_size, len(urls))}/{len(urls)}")
         return out
 
     async with _client(verify) as client:

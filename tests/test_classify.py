@@ -198,6 +198,17 @@ def test_bad_port_urls_never_become_probes_or_children():
     assert info.sites_count == 1
 
 
+def test_invalid_idna_host_filtered_from_probes():
+    """主机名含 emoji 的 URL 会在 httpx build_request 抛 InvalidCodepoint，须解析期过滤。"""
+    text = """{
+      "sites": [{"key": "a", "type": 0, "api": "http://ok.example/api.php"}],
+      "parses": [{"type": 0, "url": "http://b9装🆑9b.example/x"}]
+    }"""
+    info = parse_config(BASE, text)
+    assert all("🆑" not in u for _, u in info.probes)
+    assert ("parse", "http://b9装🆑9b.example/x") not in info.probes
+
+
 def test_live_sample_skips_unfetchable_urls():
     text = ("频道组,#genre#\n"
             "A,rtmp://h.example:1935/live\n"

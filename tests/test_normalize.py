@@ -27,3 +27,9 @@ def test_is_fetchable_url_rejects_bad_authority():
     assert not is_fetchable_url("http://h.example:abc/a.json")        # 非数字端口
     assert not is_fetchable_url("ftp://h.example/a.json")
     assert not is_fetchable_url("")
+
+
+def test_is_fetchable_url_rejects_invalid_idna_host():
+    """主机名含 emoji 等非法 IDNA 码点时 httpx 会抛 InvalidCodepoint，须提前拦截。"""
+    assert not is_fetchable_url("http://b9装🆑9b.example/a.json")
+    assert is_fetchable_url("http://中文.example/a.json")   # 合法中文域名仍放行
