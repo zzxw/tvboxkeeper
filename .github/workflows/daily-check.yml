@@ -92,6 +92,26 @@ jobs:
         with:
           path: output/site
 
+      # 大件产物（mirrors + super_live.txt）不进 main 历史：每次都是全新孤儿提交
+      # + force push，分支历史恒为 1 个提交，仓库体积不随天数累积
+      - name: 推送大件产物到 assets 分支
+        if: github.ref == 'refs/heads/main'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -eu
+          work=$(mktemp -d)
+          mkdir -p "$work/mirrors"
+          cp -a output/mirrors/. "$work/mirrors/"
+          cp -a output/super_live.txt "$work/super_live.txt"
+          cd "$work"
+          git init -q -b assets
+          git add -A
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -qm "assets: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" assets
+
       - name: 失败告警
         if: failure()
         env:
