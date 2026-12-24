@@ -17,7 +17,8 @@ for %%c in (import check publish) do (
 echo ===== run done, pushing results ===== >> "%LOG%"
 
 rem ---- Best-effort push: never fight GitHub Actions, never break offline ----
-git add -A >> "%LOG%" 2>&1
+rem Only entry subscriptions and small reports; big artifacts live outside main
+git add output/*.json output/*.md output/*.csv config/sources.yaml >> "%LOG%" 2>&1
 git -c user.name="tvboxkeeper-local" ^
     -c user.email="tvboxkeeper-local@users.noreply.github.com" ^
     commit -m "chore: local fallback run [skip ci]" >> "%LOG%" 2>&1
