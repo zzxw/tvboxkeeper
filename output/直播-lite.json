@@ -13,17 +13,17 @@
     {
       "name": "gh-proxy.com·直播",
       "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/4caaeb1c44338c45.json"
-    },
-    {
-      "name": "gh-proxy.com·直播",
-      "type": 0,
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/e4876ea74b2fd166.json"
     },
     {
       "name": "gh-proxy.com·直播",
       "type": 0,
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/47de4c9aad2c5eb6.json"
+    },
+    {
+      "name": "gh-proxy.com·直播",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors/1f44d62ae10877c2.json"
     }
   ]
 }
