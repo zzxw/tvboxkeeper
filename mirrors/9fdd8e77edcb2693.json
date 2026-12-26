@@ -1,0 +1,29 @@
+#EXTM3U name="88看球(动态联赛分组)"
+#EXTINF:-1 tvg-id="134950_0" tvg-name="09:00 NBA 森林狼 vs 雷霆 (线路T1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/16.png" group-title="NBA",09:00 NBA 森林狼 vs 雷霆 (线路T1)
+https://stymei1.pages.dev/live/134950/0
+#EXTINF:-1 tvg-id="134950_1" tvg-name="09:00 NBA 森林狼 vs 雷霆 (线路T2)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/16.png" group-title="NBA",09:00 NBA 森林狼 vs 雷霆 (线路T2)
+https://stymei1.pages.dev/live/134950/1
+#EXTINF:-1 tvg-id="134950_2" tvg-name="09:00 NBA 森林狼 vs 雷霆 (国内线路 Q ⑤)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/16.png" group-title="NBA",09:00 NBA 森林狼 vs 雷霆 (国内线路 Q ⑤)
+https://stymei1.pages.dev/live/134950/2
+#EXTINF:-1 tvg-id="134950_3" tvg-name="09:00 NBA 森林狼 vs 雷霆 (国内线路 M⑥)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/16.png" group-title="NBA",09:00 NBA 森林狼 vs 雷霆 (国内线路 M⑥)
+https://stymei1.pages.dev/live/134950/3
+#EXTINF:-1 tvg-id="134950_4" tvg-name="09:00 NBA 森林狼 vs 雷霆 (线路H1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/16.png" group-title="NBA",09:00 NBA 森林狼 vs 雷霆 (线路H1)
+https://stymei1.pages.dev/live/134950/4
+#EXTINF:-1 tvg-id="134950_5" tvg-name="09:00 NBA 森林狼 vs 雷霆 (线路H2)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/16.png" group-title="NBA",09:00 NBA 森林狼 vs 雷霆 (线路H2)
+https://stymei1.pages.dev/live/134950/5
+#EXTINF:-1 tvg-id="134950_6" tvg-name="09:00 NBA 森林狼 vs 雷霆 (线路H3)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/16.png" group-title="NBA",09:00 NBA 森林狼 vs 雷霆 (线路H3)
+https://stymei1.pages.dev/live/134950/6
+#EXTINF:-1 tvg-id="134950_7" tvg-name="09:00 NBA 森林狼 vs 雷霆 (线路X1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/16.png" group-title="NBA",09:00 NBA 森林狼 vs 雷霆 (线路X1)
+https://stymei1.pages.dev/live/134950/7
+#EXTINF:-1 tvg-id="134950_8" tvg-name="09:00 NBA 森林狼 vs 雷霆 (线路X(原声)1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/16.png" group-title="NBA",09:00 NBA 森林狼 vs 雷霆 (线路X(原声)1)
+https://stymei1.pages.dev/live/134950/8
+#EXTINF:-1 tvg-id="134950_9" tvg-name="09:00 NBA 森林狼 vs 雷霆 (线路D1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/16.png" group-title="NBA",09:00 NBA 森林狼 vs 雷霆 (线路D1)
+https://stymei1.pages.dev/live/134950/9
+#EXTINF:-1 tvg-id="134950_10" tvg-name="09:00 NBA 森林狼 vs 雷霆 (线路H1)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/16.png" group-title="NBA",09:00 NBA 森林狼 vs 雷霆 (线路H1)
+https://stymei1.pages.dev/live/134950/10
+#EXTINF:-1 tvg-id="134950_11" tvg-name="09:00 NBA 森林狼 vs 雷霆 (线路H2)" tvg-logo="https://mat1.gtimg.com/sports/nba/logo/new/16.png" group-title="NBA",09:00 NBA 森林狼 vs 雷霆 (线路H2)
+https://stymei1.pages.dev/live/134950/11
+#EXTINF:-1 tvg-id="135156_0" tvg-name="09:15 NFL 洛杉矶公羊 vs 西雅图海鹰 (HD | Fox)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NFL",09:15 NFL 洛杉矶公羊 vs 西雅图海鹰 (HD | Fox)
+https://stymei1.pages.dev/live/135156/0
+#EXTINF:-1 tvg-id="135156_1" tvg-name="09:15 NFL 洛杉矶公羊 vs 西雅图海鹰 (SD | Fox)" tvg-logo="https://www.88kanqiu.la/static/img/default.png" group-title="NFL",09:15 NFL 洛杉矶公羊 vs 西雅图海鹰 (SD | Fox)
+https://stymei1.pages.dev/live/135156/1

@@ -1,0 +1,57 @@
+{
+  "name": "我的电视源",
+  "urls": [
+    {
+      "url": "https://9280.kstore.vip/newwex.json",
+      "name": "kstore/newwex"
+    },
+    {
+      "url": "https://raw.liucn.cc/box/m.json",
+      "name": "liucn/box"
+    },
+    {
+      "url": "https://qist.wyfc.qzz.io/jsm.json",
+      "name": "qist/jsm"
+    },
+    {
+      "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
+      "name": "qist/xiaosa"
+    },
+    {
+      "url": "https://qist.wyfc.qzz.io/fty.json",
+      "name": "qist/fty"
+    },
+    {
+      "url": "https://szyyds.cn/tv/x.json",
+      "name": "szyyds/x"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/2hacc/TVBox@main/oktv.json",
+      "name": "2hacc/oktv"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json",
+      "name": "gao/js"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/367.json",
+      "name": "qist/367"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/cluntop/tvbox@main/box.json",
+      "name": "cluntop/box"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/cluntop/tvbox@main/fun.json",
+      "name": "cluntop/fun"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/XYQ.json",
+      "name": "qist/XYQ"
+    },
+    {
+      "url": "https://ys.cxkjg.cn/api/provide/tvbox",
+      "name": "cxkjg/tvbox"
+    }
+  ]
+}
