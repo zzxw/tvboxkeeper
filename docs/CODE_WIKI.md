@@ -109,12 +109,12 @@ TVBox源/
 │   ├── tvbox.sqlite            # 源库
 │   ├── snapshots/<sid>/*.json.gz
 │   └── local-run.log           # 本地兜底任务日志
-├── output/                     # 发布产物（提交回仓库，供订阅与 Pages）
-│   ├── 多仓.json / 多仓-lite.json
-│   ├── 直播.json / 直播-lite.json / super_live.txt
-│   ├── 报告.md / 周报.md / last_diff.json
-│   ├── mirrors/<sid>.json + index.json
-│   └── site/index.html + site/source-<sid>.html
+├── output/                     # 发布产物（运行期生成；只有入口订阅与小报告提交回 main）
+│   ├── 多仓.json / 多仓-lite.json          # 提交回 main
+│   ├── 直播.json / 直播-lite.json          # 提交回 main
+│   ├── 报告.md / 周报.md / last_diff.json  # 提交回 main
+│   ├── super_live.txt + mirrors/<sid>.json + mirrors/index.json  # 推 assets 分支，不进 main
+│   └── site/index.html + site/source-<sid>.html  # 直接部署 Pages artifact，不进仓库
 ├── scripts/
 │   ├── daily-task.bat          # 本地兜底批次（必须保持纯 ASCII）
 │   └── install-task.ps1        # 注册 Windows 计划任务（每天 06:10）
@@ -802,6 +802,8 @@ richness = 多仓/混合：min(1, storehouse_count / 10)
 | `output/site/index.html` | `build_site` | 自包含看板：状态卡片、订阅卡片、趋势面板、排序/筛选/分页表格、失败主机与原因 |
 | `output/site/source-<sid>.html` | `build_source_detail` | 单源详情：元信息、内容变更、体检历史 |
 
+落地位置：`output/多仓*.json`、`直播*.json`、`报告.md`、`周报.md`、`last_diff.json`、`stats.json` 提交回 `main`；`super_live.txt` 与 `mirrors/` 每次推送到 `assets` 分支（孤儿单提交 + force push）；`site/` 直接上传为 Pages artifact，不进仓库。
+
 看板特性（全部无外部资源，可直接挂 GitHub Pages）：亮/暗主题切换（`localStorage` 记忆）、多列叠加排序（Shift 或"叠加排序"开关）、每页条数记忆、URL 一键复制（含非 HTTPS 降级方案）、趋势图三档时间范围、`prefers-reduced-motion` 适配、窄屏列按优先级逐级隐藏。
 
 ---
@@ -842,9 +844,9 @@ pip install -e ".[dev]"
 **GitHub Actions**（`.github/workflows/daily-check.yml`）
 
 - 触发：`cron: "30 21 * * *"`（UTC）= 北京时间每天 05:30；也可 `workflow_dispatch` 手动跑。
-- `run` 作业：`import → discover → hunt → check → livetest → publish → notify`，随后提交产物与源库（`chore: 每日源体检更新 [skip ci]`）。
+- `run` 作业：`import → discover → hunt → check → livetest → publish → notify`，随后只提交入口订阅与小报告（`output/*.json`、`*.md`、`*.csv`、`config/sources.yaml`，`chore: 每日源体检更新 [skip ci]`），再把运行期 `output/site` 上传为 Pages artifact、把 `mirrors/` 与 `super_live.txt` 以孤儿单提交 force push 到 `assets` 分支。
 - 失败时执行 `notify --event failed`，向已配置渠道告警。
-- `pages` 作业：先探测仓库 Pages 是否以 `workflow` 为发布源，未开通则告警跳过（不判定流水线失败），开通后部署 `output/site`。
+- `pages` 作业：先探测仓库 Pages 是否以 `workflow` 为发布源，未开通则告警跳过（不判定流水线失败），开通后部署 run 作业上传的 Pages artifact（不再检出仓库里的 `output/site`）。
 
 **Windows 本地兜底**（`scripts/install-task.ps1`）
 
@@ -855,11 +857,12 @@ pip install -e ".[dev]"
 
 ### 12.4 订阅抗失效（镜像）
 
-配置 `publish.mirror_base` 指向本仓库 `output/mirrors/` 的 raw 地址后，发布时：
+配置 `publish.mirror_base` 指向本仓库 `assets` 分支 `mirrors/` 的 raw 地址后，发布时：
 
-- 每个订阅源最后一次成功的内容快照写入 `output/mirrors/<id>.json`；
-- 多仓/直播条目改用镜像地址，原站失效时订阅依然可用（内容为最后一次成功快照）；
-- 源与原站重新一致时无需处理，下一轮快照会被覆盖。
+- 每个订阅源最后一次成功的内容快照写入 `output/mirrors/<id>.json`，发布后推送到 `assets` 分支；
+- 多仓/直播条目改用镜像地址（`.../tvboxkeeper/assets/mirrors/<id>.json`），原站失效时订阅依然可用（内容为最后一次成功快照）；
+- 源与原站重新一致时无需处理，下一轮快照会被覆盖；
+- `super_live.txt` 地址由 `mirror_base` 去掉 `/mirrors` 后缀派生为 `.../assets/super_live.txt`。
 
 ---
 

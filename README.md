@@ -62,11 +62,14 @@ git push -u origin main
 ```
 
 `.github/workflows/daily-check.yml` 会在每天北京时间 05:30 自动跑
-`import → discover → hunt → check → publish → notify` 并把产物提交回仓库。
+`import → discover → hunt → check → publish → notify`，只把入口订阅与小报告
+（`output/*.json`、`*.md`、`*.csv`、`config/sources.yaml`）提交回 `main`。
 
-- **静态看板**：Actions 自动部署到 GitHub Pages（首次需在仓库
-  Settings → Pages → Source 选 **GitHub Actions**），地址形如
-  `https://zzxw.github.io/tvboxkeeper/`；
+- **静态看板**：Actions 把运行期生成的 `output/site` 直接部署到 GitHub Pages
+  （首次需在仓库 Settings → Pages → Source 选 **GitHub Actions**），地址形如
+  `https://zzxw.github.io/tvboxkeeper/`；看板产物不进仓库；
+- **大件产物**：镜像与超级直播列表发布到独立 `assets` 分支
+  （每次孤儿提交 + force push，历史恒为 1 个提交），不进 `main` 历史；
 - **变化通知**：默认写入 Actions 运行摘要；配 Secrets 后可推送到
   Telegram（`TELEGRAM_BOT_TOKEN`/`TELEGRAM_CHAT_ID`）、国内直连的
   飞书 / 钉钉 / 企业微信机器人（`FEISHU_WEBHOOK_URL` /
@@ -96,17 +99,19 @@ git push -u origin main
 
 ## 镜像发布（订阅抗失效）
 
-配置 `publish.mirror_base`（指向本仓库 `output/mirrors/` 的 raw 地址）后，
+配置 `publish.mirror_base`（指向本仓库 `assets` 分支 `mirrors/` 的 raw 地址）后，
 `publish` 会把每个订阅源最后一次成功的内容快照写入 `output/mirrors/<id>.json`，
-多仓条目改用镜像地址——**原站失效时订阅依然可用**（内容为最后一次成功快照）。
-镜像与源 ID 的对应关系见 `output/mirrors/index.json`。
+并在发布时推送到 `assets` 分支；多仓条目改用镜像地址
+（`.../tvboxkeeper/assets/mirrors/<id>.json`）——**原站失效时订阅依然可用**
+（内容为最后一次成功快照）。镜像与源 ID 的对应关系见 `assets` 分支的
+`mirrors/index.json`。
 
 ## 直播源维护
 
 直播文件（`#genre#` txt / m3u）是一等源：`discover` 会从活跃配置的
 `lives[].url` 自动登记直播源，体检时统计频道/分组数并抽样测流（L2），
 同样参与健康分、镜像、归并。`publish` 额外生成 `output/直播.json`
-（只含直播的合集配置）与 `output/super_live.txt` **超级直播列表**
+（只含直播的合集配置）与 `output/super_live.txt` **超级直播列表**（产物在 `assets` 分支）
 （多源频道名归一合并：CCTV-1/央视一套/CCTV1综合 → 同一频道，
 多线路 `#` 互备，央视/卫视/其他分组排序）。
 

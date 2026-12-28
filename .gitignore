@@ -14,3 +14,6 @@ dist/
 .pytest-tmp*/
 # Site dashboard is deployed from Actions artifacts, not stored in git
 output/site/
+# Big artifacts live on the assets branch (single-commit force push)
+output/mirrors/
+output/super_live.txt

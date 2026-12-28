@@ -64,7 +64,8 @@ publish:
     min_health: 80
     max_sources: 8
     max_live: 5
-  mirror_base: "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/main/output/mirrors"
+  # 镜像与超级直播列表落 assets 分支（单提交 force push，仓库不累积历史）
+  mirror_base: "https://gh-proxy.com/https://raw.githubusercontent.com/zzxw/tvboxkeeper/assets/mirrors"
   # ↑ 镜像基址：有快照的源在多仓里改用本仓库镜像地址（需仓库为 Public）；
   #   若仓库是 Private 或不想启用镜像，改回 ""
 
