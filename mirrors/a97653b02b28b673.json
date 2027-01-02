@@ -1,0 +1,53 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="安娜English" group-title="抖音直播",安娜English · 快速学英语，开启线上副业
+http://pull-cold-f5.douyincdn.com/stage/stream-120719189511504725_or4/index.m3u8?expire=1799461005&sign=4baf99c6fe8c3006494162c6937dc823&volcSecret=4baf99c6fe8c3006494162c6937dc823&volcTime=1799461005&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-20270102101645DD50D195CF02AB9DBF40-RuXVJJ
+#EXTINF:-1 tvg-name="贵在术数，不在力耕" group-title="抖音直播",贵在术数，不在力耕 · 富在术数，不在力…正在直播
+http://pull-hls-c11.douyincdn.com/stage/stream-120719187898532311_or4.m3u8?expire=1799461005&sign=732af86410e408de52445b9fe5cf665d&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202701021016451CDD6DFD09EF253783C6-fjg2of
+#EXTINF:-1 tvg-name="玖辞" group-title="抖音直播",玖辞 · 别错过这场精彩直播啦
+http://pull-hls-l1.douyincdn.com/radio/stream-120719188835958818/playlist.m3u8?keeptime=00093a80&wsSecret=76d8685323f7c72541ee16c3175d5da7&wsTime=6b385e0d&exp_hrchy=w1&major_anchor_level=common&arch_hrchy=w1&t_id=037-20270102101645E3FD3EAE33E8D3A01B91-WvbiNr
+#EXTINF:-1 tvg-name="是小乔呀🎤（越剧）" group-title="抖音直播",是小乔呀🎤（越剧） · 你知道我在等你吗？
+http://pull-hls-l6.douyincdn.com/third/stream-120719192861442087_uhd/index.m3u8?k=186b27f31ef7f60a&t=1799461005&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20270102101645FB884B7B53CA22988C32-4a8RVp
+#EXTINF:-1 tvg-name="涛" group-title="抖音直播",涛 · 看我玩游戏不烧心
+http://pull-hls-t96.douyincdn.com/thirdgame/stream-697179946170450747_uhd.m3u8?expire=1799461005&sign=e397ca5b53ee6237eef321c84e686886&major_anchor_level=common&arch_hrchy=c1&exp_hrchy=c1&t_id=037-20270102101645C1BF6933C8A7A5411EF5-EXPONq
+#EXTINF:-1 tvg-name="新野际华露露" group-title="抖音直播",新野际华露露 · 服装工装制服正在直播
+http://pull-hls-t26.douyincdn.com/stage/stream-697179939530867511_or4.m3u8?expire=6b41988d&sign=5f100e9de63e186b374cef02ccd2ff61&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20270102101645892EB9CFF49AE390341D-6F2Y7z
+#EXTINF:-1 tvg-name="梁哥水产" group-title="抖音直播",梁哥水产 · 梁哥水产虾谷E1一18正在直播
+http://pull-hls-c13.douyincdn.com/stage/stream-697179940064068464_or4.m3u8?expire=1799461006&sign=138966e770b08dee936e129684ffead5&exp_hrchy=c1&major_anchor_level=common&arch_hrchy=c1&t_id=037-202701021016459AAFA826408A16204734-L1szS4
+#EXTINF:-1 tvg-name="俊懿好物" group-title="抖音直播",俊懿好物 · 俊懿好物
+http://pull-hls-l1.douyincdn.com/radio/stream-408949569556054050_or4/playlist.m3u8?keeptime=00093a80&wsSecret=899cd5690b2ff6fc3e81ba06eabaae4e&wsTime=6b385e0e&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20270102101645C4EF921CACC09C9203EA-AsccnC
+#EXTINF:-1 tvg-name="MINI歆乐趣" group-title="抖音直播",MINI歆乐趣 · mini实体展厅～坐标上海
+http://pull-hls-l26.douyincdn.com/stage/stream-697179944365326475_or4.m3u8?expire=6b41988e&sign=66a1123ae1f2a22e3cf9979bcc6b44d2&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-2027010210164657644F347902A3E0AE66-cxBlKn
+#EXTINF:-1 tvg-name="1zq" group-title="抖音直播",1zq · 河南Jett神
+http://pull-hls-t13.douyincdn.com/thirdgame/stream-120719188637778747_uhd.m3u8?expire=1799461006&sign=56171e7d5605457a8fd018bfd498d642&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202701021016465FC0F422BC5DD7E7F2A6-k5ycBP
+#EXTINF:-1 tvg-name="南阳贝德先科音响" group-title="抖音直播",南阳贝德先科音响 · 实体店轻松开播
+http://pull-hls-c1.douyincdn.com/stage/stream-120719186153702258_or4/playlist.m3u8?keeptime=00093a80&wsSecret=8e24093fbf9cce40315c7f60503b1148&wsTime=6b385e0e&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-20270102101646052226C661E60955EBFB-ZX1PjY
+#EXTINF:-1 tvg-name="7号仓库(骆仙店)" group-title="抖音直播",7号仓库(骆仙店) · 重生之我在7号仓库卖衣服
+http://pull-hls-c11.douyincdn.com/stage/stream-697179939795370455_or4.m3u8?expire=1799461006&sign=ed51e5d03fd469184bac9db3a99c5394&arch_hrchy=c1&major_anchor_level=common&exp_hrchy=c1&t_id=037-202701021016461647812BAF70AD8D611B-rb8Ids
+#EXTINF:-1 tvg-name="穗穗平安" group-title="抖音直播",穗穗平安 · 穗穗剧场正在直播
+http://pull-hs-f5.flive.douyincdn.com/game/stream-408949568013599518_or4/index.m3u8?expire=1799461006&sign=b73cad250d627b9c4ce4c262d0fc4ca7&volcSecret=b73cad250d627b9c4ce4c262d0fc4ca7&volcTime=1799461006&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20270102101646C1E5B58576AF2B785771-v0hXN3
+#EXTINF:-1 tvg-name="鸿联悦客购物超市（车站店）" group-title="抖音直播",鸿联悦客购物超市（车站店） · 鸿联悦客车站店正在直播
+http://pull-hls-c1.douyincdn.com/stage/stream-120719186897142642_or4/playlist.m3u8?keeptime=00093a80&wsSecret=4248414228b8cefd92038fa3b6f2b0b2&wsTime=6b385e0e&exp_hrchy=c1&major_anchor_level=common&arch_hrchy=c1&t_id=037-2027010210164610AD51D7E5B7714EC7FD-UYB6RI
+#EXTINF:-1 tvg-name="美希🎤" group-title="抖音直播",美希🎤 · 今天直播间这么多人
+http://pull-hls-c11.douyincdn.com/stage/stream-120719190723133911_or4.m3u8?expire=1799461006&sign=04e30ac95a25b341bfa25690781c2710&major_anchor_level=common&arch_hrchy=c1&exp_hrchy=c1&t_id=037-20270102101646AECF11D1169207C96FCA-Uf1b0F
+#EXTINF:-1 tvg-name="多肉😼" group-title="抖音直播",多肉😼 · 努力上铂金
+http://pull-hls-l11.douyincdn.com/stage/stream-697179946378068113_or4.m3u8?expire=1799461006&sign=d24bdfc59b177256b5f5f09b0a60adaa&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-2027010210164676E8D0AE00988F7A33E7-JvJ1uq
+#EXTINF:-1 tvg-name="顾染（雷霆战机）" group-title="抖音直播",顾染（雷霆战机） · 接先锋个人前三前十前五十
+http://pull-hs-f5.flive.douyincdn.com/game/stream-408949564119188254/index.m3u8?expire=1799461007&sign=30f885b4f1da8791bb9fdc88bdc4a446&volcSecret=30f885b4f1da8791bb9fdc88bdc4a446&volcTime=1799461007&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-202701021016465E893AFD7970C4765716-sYjgqr
+#EXTINF:-1 tvg-name="喜乐相伴" group-title="抖音直播",喜乐相伴 · 甘蔗甜，甘蔗脆，汁水多多好滋味
+http://pull-hls-c1.douyincdn.com/stage/stream-408949565052945266_or4/playlist.m3u8?keeptime=00093a80&wsSecret=7a5b3cd6c0afbae97da6155196b8ff33&wsTime=6b385e0f&exp_hrchy=c1&major_anchor_level=common&arch_hrchy=c1&t_id=037-20270102101647733B5A2FCA8564744C1F-5yIvWa
+#EXTINF:-1 tvg-name="穆图（动物救助）" group-title="抖音直播",穆图（动物救助） · 穆图（动物救助）正在直播
+http://pull-hls-l11.douyincdn.com/stage/stream-408949569555267729_or4.m3u8?expire=1799461007&sign=bf5f6ad90ce8695be0f27a16c6c41d8b&major_anchor_level=common&arch_hrchy=w1&exp_hrchy=w1&t_id=037-2027010210164715C054DE49BC303CBC91-imSP18
+#EXTINF:-1 tvg-name="小白菜~" group-title="抖音直播",小白菜~ · 很高兴认识你
+http://pull-hls-l11.douyincdn.com/stage/stream-120719190385754257_or4.m3u8?expire=1799461007&sign=3aa2c444f1a3c613abfcf388a3396d7f&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20270102101647B70584A46816B93D2CB4-f8fgjQ
+#EXTINF:-1 tvg-name="蜜儿堂娟娟老师" group-title="抖音直播",蜜儿堂娟娟老师 · 蜜儿堂娟娟老师正在直播
+http://pull-hls-c11.douyincdn.com/stage/stream-120719188163822039_or4.m3u8?expire=1799461007&sign=e889a1e88c513aaea5f2a653e0450975&major_anchor_level=common&arch_hrchy=c1&exp_hrchy=c1&t_id=037-2027010210164782A8DA8AD1DFB0CC251B-xWUFY1
+#EXTINF:-1 tvg-name="中国石化临沂平邑2站陈英" group-title="抖音直播",中国石化临沂平邑2站陈英 · 欢迎大家走进直播间～
+http://pull-cold-f5.douyincdn.com/stage/stream-408949561832506197_or4/index.m3u8?expire=1799461007&sign=9a6f075bb5373cc69aa8e25c0e6f639a&volcSecret=9a6f075bb5373cc69aa8e25c0e6f639a&volcTime=1799461007&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-20270102101647C858F41C4DA81B6FFF81-hQrCtY
+#EXTINF:-1 tvg-name="滕城渔具" group-title="抖音直播",滕城渔具 · 逗钓鲫鱼 卡罗钓组 喜欢就关注
+http://pull-hls-c6.douyincdn.com/stage/stream-120719191588209530_or4/index.m3u8?k=2c74c001af3ea6ed&t=1799461007&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202701021016474221A5A787479D15FC74-ZS8v74
+#EXTINF:-1 tvg-name="新疆叶子：南疆搬迁" group-title="抖音直播",新疆叶子：南疆搬迁 · 南疆定居政策
+http://pull-hls-l6.douyincdn.com/stage/stream-120719187760906271_or4/index.m3u8?k=5392459b74def80e&t=1799461007&exp_hrchy=w1&major_anchor_level=common&arch_hrchy=w1&t_id=037-2027010210164787392FD6EAADC63B4AE3-I5sLk9
+#EXTINF:-1 tvg-name="保定号外街舞工作室" group-title="抖音直播",保定号外街舞工作室 · 号外街舞工作室正在直播
+http://pull-hls-c11.douyincdn.com/stage/stream-408949566868554199_or4.m3u8?expire=1799461008&sign=ac4cc7c583cce7e14295ac7066a29e84&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-2027010210164789BEE5D0DCB7D7C68B58-RHkKNH
+#EXTINF:-1 tvg-name="7号仓库(资兴店)" group-title="抖音直播",7号仓库(资兴店) · 免费领爆米花啦
+http://pull-hls-t13.douyincdn.com/stage/stream-697179946170712887_or4.m3u8?expire=1799461007&sign=cdcf5a39fe1c631abf2bf6f7a00fa308&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-202701021016473DAC8061812E91D9E696-Hv6vQC

@@ -1,0 +1,52 @@
+{
+  "wallpaper": "",
+  "sites": [
+    {
+      "key": "asmrgay_baiJie",
+      "name": "少妇白洁（叶倩彤演播）",
+      "type": 1,
+      "api": "https://wxjy1125-star.github.io/tvbox/asmrgay_1.json",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": ""
+    },
+    {
+      "key": "asmrgay_jinLin",
+      "name": "金鳞岂是池中物（叶倩彤演播）",
+      "type": 1,
+      "api": "https://wxjy1125-star.github.io/tvbox/asmrgay_2.json",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": ""
+    }
+  ],
+  "lives": [
+    {
+      "name": "大陆与港台直播",
+      "type": 0,
+      "url": "https://wxjy1125-star.github.io/tvbox/live.txt",
+      "playerType": 1,
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "epg": "",
+      "logo": ""
+    }
+  ],
+  "parses": [],
+  "doh": [],
+  "flags": [
+    "youku",
+    "qq",
+    "iqiyi",
+    "letv",
+    "sohu",
+    "tudou",
+    "pptv",
+    "mgtv",
+    "wasu",
+    "bilibili"
+  ],
+  "ijk": [],
+  "ads": []
+}

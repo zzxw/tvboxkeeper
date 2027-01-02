@@ -1,0 +1,35 @@
+#EXTM3U
+# 大米直播 - 实时全线路源
+# 北京时间: 2027/1/2 10:16:44
+# 当前直播场次: 6 场
+
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="✈️ TG频道@stymei",☁️官网地址jsnzkpg.com
+https://tymov2.a.kwimgs.com/upic/2026/08/15/09/BMjAyNjA4MTUwOTE2MzRfNDI0MDI5NTBfMjA1NjA5Mjg4OTg3XzFfMw==_b_B664d90218f70be73e07dd3cf02d473f1.mp4
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[08:30] 魔术 VS 活塞 (高清K)",[08:30] 魔术 VS 活塞 (高清K)
+https://hello.ooo0ooo.top/live/3931929.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[08:30] 魔术 VS 活塞 (高清H)",[08:30] 魔术 VS 活塞 (高清H)
+https://hello.ooo0ooo.top/play/3931929.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[08:30] 魔术 VS 活塞 (高清B)",[08:30] 魔术 VS 活塞 (高清B)
+https://pul-tenm.gkykp.com/live/hd-en-2-3931929.m3u8?txSecret=634703ac4b0b4e4a60ec6cc20476beb8&txTime=6B39AF60
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[08:30] 快船 VS 猛龙 (高清K)",[08:30] 快船 VS 猛龙 (高清K)
+https://hello.ooo0ooo.top/live/3931930.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[08:30] 快船 VS 猛龙 (高清H)",[08:30] 快船 VS 猛龙 (高清H)
+https://hello.ooo0ooo.top/play/3931930.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[08:30] 快船 VS 猛龙 (高清B)",[08:30] 快船 VS 猛龙 (高清B)
+https://pul-tenm.gkykp.com/live/hd-en-2-3931930.m3u8?txSecret=556ea453007a3e47c293e51afc418a74&txTime=6B39AF60
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[09:00] 76人 VS 雄鹿 (高清K)",[09:00] 76人 VS 雄鹿 (高清K)
+https://hello.ooo0ooo.top/live/3931931.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[09:00] 76人 VS 雄鹿 (高清H)",[09:00] 76人 VS 雄鹿 (高清H)
+https://hello.ooo0ooo.top/play/3931931.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[09:00] 76人 VS 雄鹿 (高清B)",[09:00] 76人 VS 雄鹿 (高清B)
+https://pul-tenm.gkykp.com/live/hd-en-2-3931931.m3u8?txSecret=bc7047a8057711f908f538ca77d9861b&txTime=6B39AF60
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[09:30] 独行侠 VS 火箭 (高清K)",[09:30] 独行侠 VS 火箭 (高清K)
+https://hello.ooo0ooo.top/live/3931932.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[09:30] 独行侠 VS 火箭 (高清H)",[09:30] 独行侠 VS 火箭 (高清H)
+https://hello.ooo0ooo.top/play/3931932.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[09:30] 独行侠 VS 火箭 (高清B)",[09:30] 独行侠 VS 火箭 (高清B)
+https://pul-tenm.gkykp.com/live/hd-en-2-3931932.m3u8?txSecret=fdbdd81e7a5145ee832a9bf5e5daff99&txTime=6B39AF60
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[10:30] 凯尔特人 VS 爵士 (高清K)",[10:30] 凯尔特人 VS 爵士 (高清K)
+https://hello.ooo0ooo.top/live/3931933.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[10:30] 凯尔特人 VS 爵士 (高清B)",[10:30] 凯尔特人 VS 爵士 (高清B)
+https://pul-tenm.gkykp.com/live/hd-en-2-3931933.m3u8?txSecret=51fb4f385910d4873ea8c9813f8d25d9&txTime=6B39AF60
